@@ -3,93 +3,256 @@
   "Country": "Ukraine",
   "Culture": "uk-UA",
   "Calendar": "Gregorian",
+  "Url": "https://zakon.rada.gov.ua/laws/show/322-08",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Christmas",
       "RuleDate": "1-7",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "removed from 2023"
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas" },
+        { "Language": "French", "Name": "Noël orthodoxe" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale ortodosso" }
       ],
-      "YearEnd": 2022
+      "Tags": [
+        "removed from 2024"
+      ],
+      "YearEnd": 2023
     },
     {
       "Name": "International Women's Day",
       "RuleDate": "3-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
     },
     {
-      "Name": "Easter Monday",
-      "RuleDate": "([ORTHODOX_EASTER]) + 1",
+      "Name": "Easter Sunday",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> TUESDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "weekend compensation suspended since 2022"
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
-      "YearEnd": 2022
+      "Tags": [
+        "1 May is a Saturday: its day off takes the Monday"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Easter Sunday",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Easter Sunday",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> TUESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [
+        "1 May is a Saturday: its day off takes the Monday"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Easter Sunday",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [],
+      "YearStart": 2028,
+      "YearEnd": 2031
+    },
+    {
+      "Name": "Easter Sunday",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> TUESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [
+        "1 May is a Saturday: its day off takes the Monday"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Easter Sunday",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [],
+      "YearStart": 2033
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Victory Day",
       "RuleDate": "5-9",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "replaced from 2023"
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
       ],
-      "YearEnd": 2022
+      "Tags": [
+        "replaced from 2024"
+      ],
+      "YearEnd": 2023
     },
     {
       "Name": "Day of Remembrance and Victory",
       "RuleDate": "5-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of Remembrance and Victory" },
+        { "Language": "French", "Name": "Jour du souvenir et de la victoire" },
+        { "Language": "Spanish", "Name": "Día del Recuerdo y la Victoria" },
+        { "Language": "German", "Name": "Tag des Gedenkens und des Sieges" },
+        { "Language": "Italian", "Name": "Giorno del ricordo e della vittoria" }
+      ],
       "Tags": [],
-      "YearStart": 2023
+      "YearStart": 2024
     },
     {
       "Name": "Trinity Sunday",
       "RuleDate": "([ORTHODOX_EASTER]) + 49",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Trinity Sunday" },
+        { "Language": "French", "Name": "Trinité (Pentecôte orthodoxe)" },
+        { "Language": "Spanish", "Name": "Trinidad (Pentecostés ortodoxo)" },
+        { "Language": "German", "Name": "Dreifaltigkeitsfest (orthodoxes Pfingsten)" },
+        { "Language": "Italian", "Name": "Trinità (Pentecoste ortodossa)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Constitution Day",
       "RuleDate": "6-28",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Statehood Day",
       "RuleDate": "7-28",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Statehood Day" },
+        { "Language": "French", "Name": "Jour de l'État" },
+        { "Language": "Spanish", "Name": "Día del Estado" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit" },
+        { "Language": "Italian", "Name": "Festa dello Stato" }
+      ],
       "Tags": [
         "introduced 2022"
       ],
@@ -99,8 +262,15 @@
     {
       "Name": "Statehood Day",
       "RuleDate": "7-15",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Statehood Day" },
+        { "Language": "French", "Name": "Jour de l'État" },
+        { "Language": "Spanish", "Name": "Día del Estado" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit" },
+        { "Language": "Italian", "Name": "Festa dello Stato" }
+      ],
       "Tags": [
         "moved to 15 July from 2024"
       ],
@@ -109,15 +279,29 @@
     {
       "Name": "Independence Day",
       "RuleDate": "8-24",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Defenders Day",
       "RuleDate": "10-14",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Defenders Day" },
+        { "Language": "French", "Name": "Jour des défenseurs et défenseuses de l'Ukraine" },
+        { "Language": "Spanish", "Name": "Día de los Defensores y Defensoras de Ucrania" },
+        { "Language": "German", "Name": "Tag der Verteidiger und Verteidigerinnen der Ukraine" },
+        { "Language": "Italian", "Name": "Giorno dei difensori e delle difenditrici dell'Ucraina" }
+      ],
       "Tags": [],
       "YearStart": 2015,
       "YearEnd": 2022
@@ -125,8 +309,15 @@
     {
       "Name": "Defenders Day",
       "RuleDate": "10-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Defenders Day" },
+        { "Language": "French", "Name": "Jour des défenseurs et défenseuses de l'Ukraine" },
+        { "Language": "Spanish", "Name": "Día de los Defensores y Defensoras de Ucrania" },
+        { "Language": "German", "Name": "Tag der Verteidiger und Verteidigerinnen der Ukraine" },
+        { "Language": "Italian", "Name": "Giorno dei difensori e delle difenditrici dell'Ucraina" }
+      ],
       "Tags": [
         "moved to 1 October from 2023"
       ],
@@ -135,8 +326,15 @@
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": [],
       "YearStart": 2017
     }

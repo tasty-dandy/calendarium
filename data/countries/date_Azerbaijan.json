@@ -11,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -19,14 +25,26 @@
       "RuleDate": "1-2",
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year 2nd Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": []
     },
     {
       "Name": "Martyrs' Day",
       "RuleDate": "1-20",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Martyrs' Day" },
+        { "Language": "French", "Name": "Jour des martyrs" },
+        { "Language": "Spanish", "Name": "Día de los Mártires" },
+        { "Language": "German", "Name": "Tag der Märtyrer" },
+        { "Language": "Italian", "Name": "Giorno dei martiri" }
+      ],
       "Tags": [
         "day of mourning, not moved from a weekend"
       ]
@@ -36,7 +54,13 @@
       "RuleDate": "3-8",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
       "Tags": []
     },
     {
@@ -44,7 +68,13 @@
       "RuleDate": "3-20",
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Novruz" },
+        { "Language": "French", "Name": "Norouz" },
+        { "Language": "Spanish", "Name": "Noruz" },
+        { "Language": "German", "Name": "Nouruz" },
+        { "Language": "Italian", "Name": "Nowruz" }
+      ],
       "Tags": []
     },
     {
@@ -52,7 +82,13 @@
       "RuleDate": "3-21",
       "RuleObserved": "? SATURDAY : + 4 ; ? SUNDAY : + 5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Novruz 2nd Day" },
+        { "Language": "French", "Name": "Norouz (2e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (2.º día)" },
+        { "Language": "German", "Name": "Nouruz (2. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -60,7 +96,13 @@
       "RuleDate": "3-22",
       "RuleObserved": "? SATURDAY : + 3 ; ? SUNDAY : + 4",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Novruz 3rd Day" },
+        { "Language": "French", "Name": "Norouz (3e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (3.º día)" },
+        { "Language": "German", "Name": "Nouruz (3. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (3º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -68,7 +110,13 @@
       "RuleDate": "3-23",
       "RuleObserved": "? SATURDAY : + 2 ; ? SUNDAY : + 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Novruz 4th Day" },
+        { "Language": "French", "Name": "Norouz (4e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (4.º día)" },
+        { "Language": "German", "Name": "Nouruz (4. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (4º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -76,7 +124,13 @@
       "RuleDate": "3-24",
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Novruz 5th Day" },
+        { "Language": "French", "Name": "Norouz (5e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (5.º día)" },
+        { "Language": "German", "Name": "Nouruz (5. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (5º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -84,7 +138,13 @@
       "RuleDate": "5-9",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory over Fascism Day" },
+        { "Language": "French", "Name": "Victoire sur le fascisme" },
+        { "Language": "Spanish", "Name": "Victoria sobre el fascismo" },
+        { "Language": "German", "Name": "Tag des Sieges über den Faschismus" },
+        { "Language": "Italian", "Name": "Vittoria sul fascismo" }
+      ],
       "Tags": []
     },
     {
@@ -92,7 +152,13 @@
       "RuleDate": "5-28",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -100,7 +166,13 @@
       "RuleDate": "6-15",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Salvation Day" },
+        { "Language": "French", "Name": "Jour du salut national" },
+        { "Language": "Spanish", "Name": "Día de la Salvación Nacional" },
+        { "Language": "German", "Name": "Tag der nationalen Rettung" },
+        { "Language": "Italian", "Name": "Giorno della salvezza nazionale" }
+      ],
       "Tags": []
     },
     {
@@ -108,7 +180,13 @@
       "RuleDate": "6-26",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
       "Tags": []
     },
     {
@@ -116,7 +194,13 @@
       "RuleDate": "11-8",
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": [
         "public holiday since 2021"
       ],
@@ -127,7 +211,13 @@
       "RuleDate": "11-9",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
       "Tags": [],
       "YearEnd": 2020
     },
@@ -136,7 +226,13 @@
       "RuleDate": "11-9",
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
       "Tags": [],
       "YearStart": 2021
     },
@@ -145,7 +241,13 @@
       "RuleDate": "12-31",
       "RuleObserved": "? SATURDAY : + 4 ; ? SUNDAY : + 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Solidarity Day of Azerbaijanis" },
+        { "Language": "French", "Name": "Jour de la solidarité des Azerbaïdjanais du monde" },
+        { "Language": "Spanish", "Name": "Día de la Solidaridad de los Azerbaiyanos del Mundo" },
+        { "Language": "German", "Name": "Tag der Solidarität der Aserbaidschaner in aller Welt" },
+        { "Language": "Italian", "Name": "Giorno della solidarietà degli azeri nel mondo" }
+      ],
       "Tags": []
     },
     {
@@ -154,7 +256,13 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Holiday" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -165,7 +273,13 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Holiday 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -176,7 +290,13 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Holiday" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -187,7 +307,13 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Holiday 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -196,7 +322,13 @@
       "Name": "National Salvation Day (day in lieu)",
       "RuleDate": "6-19",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Salvation Day (day in lieu)" },
+        { "Language": "French", "Name": "Jour du salut national (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Día de la Salvación Nacional (día sustitutivo)" },
+        { "Language": "German", "Name": "Tag der nationalen Rettung (Ersatztag)" },
+        { "Language": "Italian", "Name": "Giorno della salvezza nazionale (giorno sostitutivo)" }
+      ],
       "Tags": [
         "two holidays on the same day or weekend, day in lieu"
       ],
@@ -207,7 +339,13 @@
       "Name": "Ramadan Holiday (day in lieu)",
       "RuleDate": "3-27",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Holiday (day in lieu)" },
+        { "Language": "French", "Name": "Aïd al-Fitr (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (día sustitutivo)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (Ersatztag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (giorno sostitutivo)" }
+      ],
       "Tags": [
         "two holidays on the same day or weekend, day in lieu"
       ],
@@ -218,7 +356,13 @@
       "Name": "Ramadan Holiday 2nd Day (day in lieu)",
       "RuleDate": "3-30",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Holiday 2nd Day (day in lieu)" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour) (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día) (día sustitutivo)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag) (Ersatztag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno) (giorno sostitutivo)" }
+      ],
       "Tags": [
         "two holidays on the same day or weekend, day in lieu"
       ],
@@ -229,7 +373,13 @@
       "Name": "Sacrifice Holiday (day in lieu)",
       "RuleDate": "5-29",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Holiday (day in lieu)" },
+        { "Language": "French", "Name": "Aïd al-Adha (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (día sustitutivo)" },
+        { "Language": "German", "Name": "Opferfest (Ersatztag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (giorno sostitutivo)" }
+      ],
       "Tags": [
         "two holidays on the same day or weekend, day in lieu"
       ],

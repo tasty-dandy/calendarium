@@ -3,27 +3,49 @@
   "Country": "Morocco",
   "Culture": "ar-MA",
   "Calendar": "Gregorian",
+  "Url": "https://adala.justice.gov.ma/api/uploads/2026/02/12/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.04.426%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A3%D9%8A%D8%A7%D9%85%20%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF%20%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D8%A7%D8%A9-1770895995044.pdf",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
+      "Tags": [
+        "public administrations only"
+      ]
     },
     {
       "Name": "Independence Manifesto Day",
       "RuleDate": "1-11",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Manifesto Day" },
+        { "Language": "French", "Name": "Manifeste de l'indépendance" },
+        { "Language": "Spanish", "Name": "Manifiesto de la Independencia" },
+        { "Language": "German", "Name": "Tag des Unabhängigkeitsmanifests" },
+        { "Language": "Italian", "Name": "Manifesto dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Amazigh New Year",
       "RuleDate": "1-14",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Amazigh New Year" },
+        { "Language": "French", "Name": "Nouvel An amazigh" },
+        { "Language": "Spanish", "Name": "Año Nuevo amazig" },
+        { "Language": "German", "Name": "Amazigh-Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno amazigh" }
+      ],
       "Tags": [
         "public holiday since 2024"
       ],
@@ -33,49 +55,107 @@
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Throne Day",
       "RuleDate": "7-30",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Throne Day" },
+        { "Language": "French", "Name": "Fête du Trône" },
+        { "Language": "Spanish", "Name": "Fiesta del Trono" },
+        { "Language": "German", "Name": "Thronfest" },
+        { "Language": "Italian", "Name": "Festa del Trono" }
+      ],
       "Tags": []
     },
     {
       "Name": "Oued Ed-Dahab Day",
       "RuleDate": "8-14",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Oued Ed-Dahab Day" },
+        { "Language": "French", "Name": "Récupération de Oued Ed-Dahab" },
+        { "Language": "Spanish", "Name": "Recuperación de Oued Ed-Dahab" },
+        { "Language": "German", "Name": "Tag der Rückgewinnung von Oued Ed-Dahab" },
+        { "Language": "Italian", "Name": "Recupero di Oued Ed-Dahab" }
+      ],
       "Tags": []
     },
     {
       "Name": "Revolution of the King and the People",
       "RuleDate": "8-20",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Revolution of the King and the People" },
+        { "Language": "French", "Name": "Révolution du roi et du peuple" },
+        { "Language": "Spanish", "Name": "Revolución del Rey y del Pueblo" },
+        { "Language": "German", "Name": "Revolution des Königs und des Volkes" },
+        { "Language": "Italian", "Name": "Rivoluzione del re e del popolo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Youth Day",
       "RuleDate": "8-21",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Youth Day" },
+        { "Language": "French", "Name": "Fête de la jeunesse" },
+        { "Language": "Spanish", "Name": "Día de la Juventud" },
+        { "Language": "German", "Name": "Tag der Jugend" },
+        { "Language": "Italian", "Name": "Festa della gioventù" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Unity Day",
+      "RuleDate": "10-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Unity Day" },
+        { "Language": "French", "Name": "Jour de l'unité" },
+        { "Language": "Spanish", "Name": "Día de la Unidad" },
+        { "Language": "German", "Name": "Tag der Einheit" },
+        { "Language": "Italian", "Name": "Giorno dell'unità" }
+      ],
+      "Tags": [
+        "added by decree 2.26.14"
+      ],
+      "YearStart": 2026
     },
     {
       "Name": "Green March Day",
       "RuleDate": "11-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Green March Day" },
+        { "Language": "French", "Name": "Anniversaire de la Marche verte" },
+        { "Language": "Spanish", "Name": "Aniversario de la Marcha Verde" },
+        { "Language": "German", "Name": "Jahrestag des Grünen Marsches" },
+        { "Language": "Italian", "Name": "Anniversario della Marcia verde" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "11-18",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -83,7 +163,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -93,7 +179,13 @@
       "RuleDate": "3-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -102,10 +194,18 @@
       "Name": "Prophet's Birthday 2nd Day",
       "RuleDate": "3-13",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday 2nd Day" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid) (2e jour)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid) (2.º día)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid) (2. Tag)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid) (2º giorno)" }
+      ],
       "Tags": [
-        "tabular Islamic calendar; may differ by one day"
+        "tabular Islamic calendar; may differ by one day",
+        "public administrations only"
       ]
     },
     {
@@ -113,7 +213,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -123,7 +229,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -133,7 +245,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -143,7 +261,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

@@ -1,0 +1,12 @@
+# source: https://www.mtsp.gov.mk/programa-za-nerabotni-denovi.nspx (labour ministry, yearly programmes of non-working days and holiday law; the programme of 2023 and the law are on cms.mtsp.gov.mk)
+# source: https://www.mtsp.gov.mk/pocetna-ns_article-sreda-15-juli-e-neraboten-den-za-site-gragjani.nspx (15 July 2020, election day, non-working for all citizens)
+# source: https://www.mse.mk/mk/news/12/4/2024/april-24%2C-2024-(wednesday)-and-may-08%2C-2024-(wednesday)-non-working-and-non-trading-days (stock exchange notice quoting the government conclusions: 24 April and 8 May 2024, election days, non-working)
+# read: search
+# note: every year is derived from the law (a holiday on a Sunday moves to Monday); the full text of the yearly programmes was not visible in the search results.
+# note: the law text found on the ministry site is an old version (1998); the present list of days for all citizens was only seen in part (programmes, notices).
+# note: days for one community only (Orthodox, Muslim, Catholic, Jewish...) are not free.
+2020: 01-01 01-07 04-20 05-01 ~05-25 07-15 08-03 09-08 10-12 10-23 12-08
+2023: 01-02 01-07 04-17 ~04-21 05-01 05-24 08-02 09-08 10-11 10-23 12-08
+2024: 01-01 01-08 ~04-10 04-24 05-01 05-06 05-08 05-24 08-02 09-09 10-11 10-23 12-09
+2025: 01-01 01-07 ~03-31 04-21 05-01 05-24 08-02 09-08 10-11 10-23 12-08
+2026: 01-01 01-07 ~03-20 04-13 05-01 05-25 08-03 09-08 10-12 10-23 12-08

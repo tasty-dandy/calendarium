@@ -1,0 +1,11 @@
+# source: https://placng.org/lawsofnigeria/print.php?sn=467 (Public Holidays Act)
+# source: https://interior.gov.ng/?p=1458 (15 July 2025, Ministry of Interior)
+# source: https://interior.gov.ng/?p=1661 (public holiday notice, Ministry of Interior)
+# read: search
+# note: 2026 follows the notices of the Ministry of Interior; the Islamic days of the other years and all of 2027 are derived from the Act.
+# note: the Act gives no substitute day, but the government declares the next Monday (and Tuesday) by notice each time; this is modelled.
+# note: 29 May 2023 (presidential inauguration) and 15 July 2025 (state funeral) are one-off days. Islamic dates come from the legal Hijri days and may differ by one day.
+2023: 01-02 04-07 04-10 ~04-21 ~04-22 05-01 05-29 06-12 ~06-28 ~06-29 ~09-27 10-02 12-25 12-26
+2025: 01-01 ~03-31 ~04-01 04-18 04-21 05-01 ~06-06 ~06-07 06-12 07-15 ~09-05 10-01 12-25 12-26
+2026: 01-01 ~03-19 ~03-20 04-03 04-06 05-01 ~05-27 ~05-28 06-12 ~08-25 10-01 12-25 12-28
+2027: 01-01 ~03-10 ~03-11 03-26 03-29 05-03 ~05-17 ~05-18 06-14 ~08-15 10-01 12-27 12-28

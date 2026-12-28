@@ -1,0 +1,8 @@
+# source: https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2429.pdf (law 2429 on national and general holidays)
+# read: search
+# note: derived from the law; 2027 feast dates from the Diyanet calendar (https://vakithesaplama.diyanet.gov.tr), the others converted by the writer.
+# note: 19 May 2027 is both the Youth Day and the 4th day of the Sacrifice Feast (16-19 May); the tolerance covers the feast, computed one day later.
+# note: 28 October and the eve of both feasts are half days from 13:00: not counted.
+2025: 01-01 ~03-30 ~03-31 ~04-01 04-23 05-01 05-19 ~06-06 ~06-07 ~06-08 ~06-09 07-15 08-30 10-29
+2026: 01-01 ~03-20 ~03-21 ~03-22 04-23 05-01 05-19 ~05-27 ~05-28 ~05-29 ~05-30 07-15 08-30 10-29
+2027: 01-01 ~03-09 ~03-10 ~03-11 04-23 05-01 ~05-16 ~05-17 ~05-18 ~05-19 07-15 08-30 10-29

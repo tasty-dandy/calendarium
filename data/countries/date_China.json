@@ -3,14 +3,20 @@
   "Country": "China",
   "Culture": "zh-CN",
   "Calendar": "Gregorian",
-  "Url": "https://www.gov.cn/",
+  "Url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,7 +24,13 @@
       "RuleDate": "(1-1) - 1",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year's Eve" },
+        { "Language": "French", "Name": "Veille du Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Víspera del Año Nuevo lunar" },
+        { "Language": "German", "Name": "Vorabend des Mondneujahrs" },
+        { "Language": "Italian", "Name": "Vigilia del Capodanno lunare" }
+      ],
       "Tags": [
         "statutory since 2025; previously granted via the annual arrangement"
       ],
@@ -29,7 +41,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
       "Tags": []
     },
     {
@@ -37,7 +55,13 @@
       "RuleDate": "1-2",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year 2nd Day" },
+        { "Language": "French", "Name": "Nouvel An lunaire (2e jour)" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar (2.º día)" },
+        { "Language": "German", "Name": "Mondneujahr (2. Tag)" },
+        { "Language": "Italian", "Name": "Capodanno lunare (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -45,28 +69,52 @@
       "RuleDate": "1-3",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year 3rd Day" },
+        { "Language": "French", "Name": "Nouvel An lunaire (3e jour)" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar (3.º día)" },
+        { "Language": "German", "Name": "Mondneujahr (3. Tag)" },
+        { "Language": "Italian", "Name": "Capodanno lunare (3º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Qingming Festival",
       "RuleDate": "[QINGMING]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Qingming Festival" },
+        { "Language": "French", "Name": "Fête de Qingming, jour des morts" },
+        { "Language": "Spanish", "Name": "Festival de Qingming" },
+        { "Language": "German", "Name": "Qingming-Fest" },
+        { "Language": "Italian", "Name": "Festa di Qingming" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day 2nd Day",
       "RuleDate": "5-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
       "Tags": [
         "statutory since 2025"
       ],
@@ -77,7 +125,13 @@
       "RuleDate": "5-5",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Dragon Boat Festival" },
+        { "Language": "French", "Name": "Fête des bateaux-dragons" },
+        { "Language": "Spanish", "Name": "Festival del Bote del Dragón" },
+        { "Language": "German", "Name": "Drachenbootfest" },
+        { "Language": "Italian", "Name": "Festa delle barche drago" }
+      ],
       "Tags": []
     },
     {
@@ -85,28 +139,52 @@
       "RuleDate": "8-15",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Mid-Autumn Festival" },
+        { "Language": "French", "Name": "Fête de la mi-automne" },
+        { "Language": "Spanish", "Name": "Festival del Medio Otoño" },
+        { "Language": "German", "Name": "Mittherbstfest" },
+        { "Language": "Italian", "Name": "Festa di metà autunno" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day",
       "RuleDate": "10-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day 2nd Day",
       "RuleDate": "10-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day 3rd Day",
       "RuleDate": "10-3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day 3rd Day" },
+        { "Language": "French", "Name": "Fête nationale (3e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (3.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (3. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (3º giorno)" }
+      ],
       "Tags": []
     }
   ]

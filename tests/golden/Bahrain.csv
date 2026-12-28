@@ -11,6 +11,7 @@ date;name;observed;free;regions
 2024-06-16;Arafat Day;2024-06-16;true;
 2024-06-17;Eid al-Adha;2024-06-17;true;
 2024-06-18;Eid al-Adha 2nd Day;2024-06-18;true;
+2024-06-19;Eid al-Adha 3rd Day;2024-06-19;true;
 2024-07-08;Islamic New Year;2024-07-08;true;
 2024-07-16;Tasua;2024-07-16;true;
 2024-07-17;Ashura;2024-07-17;true;
@@ -25,6 +26,7 @@ date;name;observed;free;regions
 2025-06-06;Arafat Day;2025-06-06;true;
 2025-06-07;Eid al-Adha;2025-06-07;true;
 2025-06-08;Eid al-Adha 2nd Day;2025-06-08;true;
+2025-06-09;Eid al-Adha 3rd Day;2025-06-09;true;
 2025-06-27;Islamic New Year;2025-06-27;true;
 2025-07-05;Tasua;2025-07-05;true;
 2025-07-06;Ashura;2025-07-06;true;
@@ -35,10 +37,11 @@ date;name;observed;free;regions
 2026-03-20;Eid al-Fitr;2026-03-20;true;
 2026-03-21;Eid al-Fitr 2nd Day;2026-03-21;true;
 2026-03-22;Eid al-Fitr 3rd Day;2026-03-22;true;
-2026-05-01;Labour Day;2026-05-01;true;
+2026-05-01;Labour Day;2026-05-03;true;
 2026-05-26;Arafat Day;2026-05-26;true;
 2026-05-27;Eid al-Adha;2026-05-27;true;
 2026-05-28;Eid al-Adha 2nd Day;2026-05-28;true;
+2026-05-29;Eid al-Adha 3rd Day;2026-05-29;true;
 2026-06-17;Islamic New Year;2026-06-17;true;
 2026-06-25;Tasua;2026-06-25;true;
 2026-06-26;Ashura;2026-06-26;true;

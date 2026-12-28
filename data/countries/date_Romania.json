@@ -3,6 +3,7 @@
   "Country": "Romania",
   "Culture": "ro-RO",
   "Calendar": "Gregorian",
+  "Url": "https://legislatie.just.ro/public/detaliidocument/128647",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,12 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Anul Nou"
-        }
+        { "Language": "Romanian", "Name": "Anul Nou" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,10 +25,12 @@
       "RuleDate": "1-2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Anul Nou"
-        }
+        { "Language": "Romanian", "Name": "Anul Nou" },
+        { "Language": "English", "Name": "Day after New Year" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
       ],
       "Tags": []
     },
@@ -34,10 +39,12 @@
       "RuleDate": "1-6",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Bobotează"
-        }
+        { "Language": "Romanian", "Name": "Bobotează" },
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
       ],
       "Tags": [
         "public holiday since 2024"
@@ -49,10 +56,12 @@
       "RuleDate": "1-7",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Sfântul Ion"
-        }
+        { "Language": "Romanian", "Name": "Sfântul Ion" },
+        { "Language": "English", "Name": "St. John the Baptist" },
+        { "Language": "French", "Name": "Saint-Jean-Baptiste" },
+        { "Language": "Spanish", "Name": "San Juan Bautista" },
+        { "Language": "German", "Name": "Johannes der Täufer" },
+        { "Language": "Italian", "Name": "San Giovanni Battista" }
       ],
       "Tags": [
         "public holiday since 2024"
@@ -64,10 +73,12 @@
       "RuleDate": "1-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Unirea Principatelor Române"
-        }
+        { "Language": "Romanian", "Name": "Unirea Principatelor Române" },
+        { "Language": "English", "Name": "Union Day" },
+        { "Language": "French", "Name": "Jour de l'Union" },
+        { "Language": "Spanish", "Name": "Día de la Unión" },
+        { "Language": "German", "Name": "Tag der Vereinigung" },
+        { "Language": "Italian", "Name": "Giorno dell'Unione" }
       ],
       "Tags": []
     },
@@ -76,10 +87,12 @@
       "RuleDate": "([ORTHODOX_EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Vinerea Mare"
-        }
+        { "Language": "Romanian", "Name": "Vinerea Mare" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": [],
       "YearStart": 2018
@@ -89,10 +102,12 @@
       "RuleDate": "[ORTHODOX_EASTER]",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Paștele"
-        }
+        { "Language": "Romanian", "Name": "Paștele" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -101,10 +116,12 @@
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Paștele"
-        }
+        { "Language": "Romanian", "Name": "Paștele" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -113,10 +130,12 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Ziua Muncii"
-        }
+        { "Language": "Romanian", "Name": "Ziua Muncii" },
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -125,10 +144,12 @@
       "RuleDate": "6-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Ziua Copilului"
-        }
+        { "Language": "Romanian", "Name": "Ziua Copilului" },
+        { "Language": "English", "Name": "Children's Day" },
+        { "Language": "French", "Name": "Jour des enfants" },
+        { "Language": "Spanish", "Name": "Día del Niño" },
+        { "Language": "German", "Name": "Kindertag" },
+        { "Language": "Italian", "Name": "Giornata dei bambini" }
       ],
       "Tags": [],
       "YearStart": 2017
@@ -138,10 +159,12 @@
       "RuleDate": "([ORTHODOX_EASTER]) + 49",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Rusaliile"
-        }
+        { "Language": "Romanian", "Name": "Rusaliile" },
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
       ],
       "Tags": []
     },
@@ -150,10 +173,12 @@
       "RuleDate": "([ORTHODOX_EASTER]) + 50",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Rusaliile"
-        }
+        { "Language": "Romanian", "Name": "Rusaliile" },
+        { "Language": "English", "Name": "Whit Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
       ],
       "Tags": []
     },
@@ -162,10 +187,12 @@
       "RuleDate": "8-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Adormirea Maicii Domnului"
-        }
+        { "Language": "Romanian", "Name": "Adormirea Maicii Domnului" },
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
       ],
       "Tags": []
     },
@@ -174,10 +201,12 @@
       "RuleDate": "11-30",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Sfântul Andrei"
-        }
+        { "Language": "Romanian", "Name": "Sfântul Andrei" },
+        { "Language": "English", "Name": "St. Andrew's Day" },
+        { "Language": "French", "Name": "Saint-André" },
+        { "Language": "Spanish", "Name": "San Andrés" },
+        { "Language": "German", "Name": "Andreastag" },
+        { "Language": "Italian", "Name": "Sant'Andrea" }
       ],
       "Tags": []
     },
@@ -186,10 +215,12 @@
       "RuleDate": "12-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Ziua Națională"
-        }
+        { "Language": "Romanian", "Name": "Ziua Națională" },
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
       ],
       "Tags": []
     },
@@ -198,10 +229,12 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Crăciunul"
-        }
+        { "Language": "Romanian", "Name": "Crăciunul" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -210,10 +243,12 @@
       "RuleDate": "12-26",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Romania",
-          "Name": "Crăciunul"
-        }
+        { "Language": "Romanian", "Name": "Crăciunul" },
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     }

@@ -3,55 +3,495 @@
   "Country": "Oman",
   "Culture": "ar-OM",
   "Calendar": "Gregorian",
+  "Url": "https://qanoon.om/p/2022/l2022088/",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
+      "Tags": [
+        "not in the decree on official holidays"
+      ]
+    },
+    {
+      "Name": "Accession Day",
+      "RuleDate": "1-11",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Accession Day" },
+        { "Language": "French", "Name": "Jour de l'accession au trône" },
+        { "Language": "Spanish", "Name": "Día de la ascensión al trono" },
+        { "Language": "German", "Name": "Tag der Thronbesteigung" },
+        { "Language": "Italian", "Name": "Giorno dell'ascesa al trono" }
+      ],
+      "Tags": [],
+      "YearStart": 2023,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Accession Day",
+      "RuleDate": "1-11",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Accession Day" },
+        { "Language": "French", "Name": "Jour de l'accession au trône" },
+        { "Language": "Spanish", "Name": "Día de la ascensión al trono" },
+        { "Language": "German", "Name": "Tag der Thronbesteigung" },
+        { "Language": "Italian", "Name": "Giorno dell'ascesa al trono" }
+      ],
+      "Tags": [
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Accession Day",
+      "RuleDate": "1-11",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Accession Day" },
+        { "Language": "French", "Name": "Jour de l'accession au trône" },
+        { "Language": "Spanish", "Name": "Día de la ascensión al trono" },
+        { "Language": "German", "Name": "Tag der Thronbesteigung" },
+        { "Language": "Italian", "Name": "Giorno dell'ascesa al trono" }
+      ],
+      "Tags": [],
+      "YearStart": 2028
     },
     {
       "Name": "National Day",
       "RuleDate": "11-18",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
+      "Tags": [],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "National Day",
+      "RuleDate": "11-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
+      "Tags": [
+        "date set each year by the government"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "National Day",
+      "RuleDate": "11-18",
+      "RuleObserved": ">> WEDNESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
+      "Tags": [
+        "date set each year by the government"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "National Day",
+      "RuleDate": "11-20",
+      "RuleObserved": ">> WEDNESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
+      "Tags": [
+        "date set each year by the government"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "National Day",
+      "RuleDate": "11-20",
+      "RuleObserved": "? FRIDAY : >> SUNDAY ; ? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2028
     },
     {
       "Name": "National Day 2nd Day",
       "RuleDate": "11-19",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "National Day 2nd Day",
+      "RuleDate": "12-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
+      "Tags": [
+        "date set each year by the government"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "National Day 2nd Day",
+      "RuleDate": "11-19",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
+      "Tags": [
+        "date set each year by the government"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "National Day 2nd Day",
+      "RuleDate": "11-21",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
+      "Tags": [
+        "date set each year by the government"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "National Day 2nd Day",
+      "RuleDate": "11-21",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2028
     },
     {
       "Name": "Islamic New Year",
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
-      ]
+      ],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Islamic New Year",
+      "RuleDate": "1-1",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day",
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Islamic New Year",
+      "RuleDate": "6-6",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
+      "Tags": [
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Islamic New Year",
+      "RuleDate": "1-1",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2028
     },
     {
       "Name": "Isra and Miraj",
       "RuleDate": "7-27",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
-      ]
+      ],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Isra and Miraj",
+      "RuleDate": "7-27",
+      "RuleObserved": ">> SUNDAY",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day",
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Isra and Miraj",
+      "RuleDate": "1-13",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
+      "Tags": [
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Isra and Miraj",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
+      "Tags": [
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Isra and Miraj",
+      "RuleDate": "7-27",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2028
     },
     {
       "Name": "Prophet's Birthday",
       "RuleDate": "3-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Prophet's Birthday",
+      "RuleDate": "3-12",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day",
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Prophet's Birthday",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
+      "Tags": [
+        "date set by the Council of Ministers"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Prophet's Birthday",
+      "RuleDate": "3-12",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2028
+    },
+    {
+      "Name": "Eid al-Fitr Eve (29 Ramadan)",
+      "RuleDate": "9-29",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr Eve (29 Ramadan)" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Fitr (29 ramadan)" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Fitr (29 de ramadán)" },
+        { "Language": "German", "Name": "Vorabend des Fastenbrechens (29. Ramadan)" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Fitr (29 ramadan)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ]
+    },
+    {
+      "Name": "Eid al-Fitr Eve (30 Ramadan)",
+      "RuleDate": "(9-29) + 1",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr Eve (30 Ramadan)" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Fitr (30 ramadan)" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Fitr (30 de ramadán)" },
+        { "Language": "German", "Name": "Vorabend des Fastenbrechens (30. Ramadan)" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Fitr (30 ramadan)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -61,7 +501,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -71,7 +517,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -81,7 +533,13 @@
       "RuleDate": "10-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -91,7 +549,13 @@
       "RuleDate": "12-9",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Arafat Day" },
+        { "Language": "French", "Name": "Jour d'Arafat" },
+        { "Language": "Spanish", "Name": "Día de Arafat" },
+        { "Language": "German", "Name": "Arafat-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Arafat" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -101,7 +565,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -111,7 +581,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -121,7 +597,13 @@
       "RuleDate": "12-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

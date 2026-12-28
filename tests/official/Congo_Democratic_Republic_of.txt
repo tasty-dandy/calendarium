@@ -1,0 +1,13 @@
+# source: https://acp.cd/nation/combat-de-simon-kimbangu-le-6-avril-decrete-jour-ferie-legal-en-rdc/ (Ordinance 23/042 of 30 March 2023, list of legal holidays, Congolese Press Agency)
+# source: https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=118102 (record of the ordinance, ILO NATLEX)
+# source: https://acp.cd/nation/qualification-des-leopards-rdc-le-mercredi-1er-avril-declare-chome-et-paye/ (1 April 2026)
+# read: search
+# note: all years are derived from the ordinance; 6 April from 2023; 1 April 2026 is a one-off day declared by the Ministry of Labour.
+# note: a holiday on a Sunday is taken the day before: the rule was in the 1979 ordinance and the press cites it for the present one; the text of article 2 was not read. It is assumed for 2022 too.
+# note: the ministry announcements often differ from this rule (6 April 2025 given on Friday 4, days of January, May and August 2026 given on a Monday).
+# note: 1 January 2023 was a Sunday, so its day off is 31 December 2022.
+2022: 01-01 01-04 01-15 01-17 04-30 05-17 06-30 08-01 12-24 12-31
+2023: 01-04 01-16 01-17 04-06 05-01 05-17 06-30 08-01 12-25
+2025: 01-01 01-04 01-16 01-17 04-05 05-01 05-17 06-30 08-01 12-25
+2026: 01-01 01-03 01-16 01-17 04-01 04-06 05-01 05-16 06-30 08-01 12-25
+2027: 01-01 01-04 01-16 04-06 05-01 05-17 06-30 07-31 12-25

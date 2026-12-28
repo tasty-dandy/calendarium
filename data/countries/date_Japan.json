@@ -3,6 +3,7 @@
   "Country": "Japan",
   "Culture": "ja-JP",
   "Calendar": "Gregorian",
+  "Url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
   "Regions": [],
   "Periods": [
     {
@@ -10,14 +11,28 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Coming of Age Day",
       "RuleDate": "(1-8) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Coming of Age Day" },
+        { "Language": "French", "Name": "Jour de la majorité" },
+        { "Language": "Spanish", "Name": "Día de la Mayoría de Edad" },
+        { "Language": "German", "Name": "Tag der Volljährigkeit" },
+        { "Language": "Italian", "Name": "Giorno della maggiore età" }
+      ],
       "Tags": [
         "second Monday of January"
       ]
@@ -27,7 +42,14 @@
       "RuleDate": "2-11",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
       "Tags": []
     },
     {
@@ -35,7 +57,14 @@
       "RuleDate": "2-23",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Emperor's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de l'empereur" },
+        { "Language": "Spanish", "Name": "Cumpleaños del emperador" },
+        { "Language": "German", "Name": "Geburtstag des Kaisers" },
+        { "Language": "Italian", "Name": "Compleanno dell'imperatore" }
+      ],
       "Tags": [],
       "YearStart": 2020
     },
@@ -44,7 +73,14 @@
       "RuleDate": "[VERNAL_EQUINOX_JAPAN]",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Vernal Equinox Day" },
+        { "Language": "French", "Name": "Équinoxe de printemps" },
+        { "Language": "Spanish", "Name": "Equinoccio de primavera" },
+        { "Language": "German", "Name": "Frühlingsanfang" },
+        { "Language": "Italian", "Name": "Equinozio di primavera" }
+      ],
       "Tags": []
     },
     {
@@ -52,7 +88,14 @@
       "RuleDate": "4-29",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Showa Day" },
+        { "Language": "French", "Name": "Jour de Shōwa" },
+        { "Language": "Spanish", "Name": "Día de Shōwa" },
+        { "Language": "German", "Name": "Shōwa-Tag" },
+        { "Language": "Italian", "Name": "Giorno Shōwa" }
+      ],
       "Tags": []
     },
     {
@@ -60,7 +103,14 @@
       "RuleDate": "5-3",
       "RuleObserved": "? SUNDAY : + 3",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Memorial Day" },
+        { "Language": "French", "Name": "Jour commémoratif de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Verfassungsgedenktag" },
+        { "Language": "Italian", "Name": "Anniversario della Costituzione" }
+      ],
       "Tags": [
         "furikae within Golden Week"
       ]
@@ -70,7 +120,14 @@
       "RuleDate": "5-4",
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Greenery Day" },
+        { "Language": "French", "Name": "Jour de la verdure" },
+        { "Language": "Spanish", "Name": "Día de la Naturaleza" },
+        { "Language": "German", "Name": "Tag des Grüns" },
+        { "Language": "Italian", "Name": "Giorno del verde" }
+      ],
       "Tags": [
         "furikae within Golden Week"
       ]
@@ -80,7 +137,14 @@
       "RuleDate": "5-5",
       "RuleObserved": "? SUNDAY : + 1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Children's Day" },
+        { "Language": "French", "Name": "Jour des enfants" },
+        { "Language": "Spanish", "Name": "Día del Niño" },
+        { "Language": "German", "Name": "Kindertag" },
+        { "Language": "Italian", "Name": "Giornata dei bambini" }
+      ],
       "Tags": [
         "furikae within Golden Week"
       ]
@@ -89,54 +153,348 @@
       "Name": "Marine Day",
       "RuleDate": "(7-15) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Marine Day" },
+        { "Language": "French", "Name": "Jour de la mer" },
+        { "Language": "Spanish", "Name": "Día del Mar" },
+        { "Language": "German", "Name": "Tag des Meeres" },
+        { "Language": "Italian", "Name": "Giorno del mare" }
+      ],
       "Tags": [
         "third Monday of July"
-      ]
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Marine Day",
+      "RuleDate": "7-23",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Marine Day" },
+        { "Language": "French", "Name": "Jour de la mer" },
+        { "Language": "Spanish", "Name": "Día del Mar" },
+        { "Language": "German", "Name": "Tag des Meeres" },
+        { "Language": "Italian", "Name": "Giorno del mare" }
+      ],
+      "Tags": [
+        "moved for the Tokyo Olympic Games"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Marine Day",
+      "RuleDate": "7-22",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Marine Day" },
+        { "Language": "French", "Name": "Jour de la mer" },
+        { "Language": "Spanish", "Name": "Día del Mar" },
+        { "Language": "German", "Name": "Tag des Meeres" },
+        { "Language": "Italian", "Name": "Giorno del mare" }
+      ],
+      "Tags": [
+        "moved for the Tokyo Olympic Games"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Marine Day",
+      "RuleDate": "(7-15) >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Marine Day" },
+        { "Language": "French", "Name": "Jour de la mer" },
+        { "Language": "Spanish", "Name": "Día del Mar" },
+        { "Language": "German", "Name": "Tag des Meeres" },
+        { "Language": "Italian", "Name": "Giorno del mare" }
+      ],
+      "Tags": [
+        "third Monday of July"
+      ],
+      "YearStart": 2022
     },
     {
       "Name": "Mountain Day",
       "RuleDate": "8-11",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mountain Day" },
+        { "Language": "French", "Name": "Jour de la montagne" },
+        { "Language": "Spanish", "Name": "Día de la Montaña" },
+        { "Language": "German", "Name": "Tag des Berges" },
+        { "Language": "Italian", "Name": "Giorno della montagna" }
+      ],
       "Tags": [],
-      "YearStart": 2016
+      "YearStart": 2016,
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Mountain Day",
+      "RuleDate": "8-10",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mountain Day" },
+        { "Language": "French", "Name": "Jour de la montagne" },
+        { "Language": "Spanish", "Name": "Día de la Montaña" },
+        { "Language": "German", "Name": "Tag des Berges" },
+        { "Language": "Italian", "Name": "Giorno della montagna" }
+      ],
+      "Tags": [
+        "moved for the Tokyo Olympic Games"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Mountain Day",
+      "RuleDate": "8-8",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mountain Day" },
+        { "Language": "French", "Name": "Jour de la montagne" },
+        { "Language": "Spanish", "Name": "Día de la Montaña" },
+        { "Language": "German", "Name": "Tag des Berges" },
+        { "Language": "Italian", "Name": "Giorno della montagna" }
+      ],
+      "Tags": [
+        "moved for the Tokyo Olympic Games"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Mountain Day",
+      "RuleDate": "8-11",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mountain Day" },
+        { "Language": "French", "Name": "Jour de la montagne" },
+        { "Language": "Spanish", "Name": "Día de la Montaña" },
+        { "Language": "German", "Name": "Tag des Berges" },
+        { "Language": "Italian", "Name": "Giorno della montagna" }
+      ],
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "Respect for the Aged Day",
       "RuleDate": "(9-15) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Respect for the Aged Day" },
+        { "Language": "French", "Name": "Jour du respect des personnes âgées" },
+        { "Language": "Spanish", "Name": "Día del Respeto a los Ancianos" },
+        { "Language": "German", "Name": "Tag der Achtung vor dem Alter" },
+        { "Language": "Italian", "Name": "Giornata del rispetto per gli anziani" }
+      ],
       "Tags": [
         "third Monday of September"
       ]
+    },
+    {
+      "Name": "Citizens' Holiday",
+      "RuleDate": "9-22",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Citizens' Holiday" },
+        { "Language": "French", "Name": "Jour férié du peuple" },
+        { "Language": "Spanish", "Name": "Festivo nacional" },
+        { "Language": "German", "Name": "Bürgerfeiertag" },
+        { "Language": "Italian", "Name": "Festività dei cittadini" }
+      ],
+      "Tags": [
+        "weekday between two national holidays"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Citizens' Holiday",
+      "RuleDate": "9-21",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Citizens' Holiday" },
+        { "Language": "French", "Name": "Jour férié du peuple" },
+        { "Language": "Spanish", "Name": "Festivo nacional" },
+        { "Language": "German", "Name": "Bürgerfeiertag" },
+        { "Language": "Italian", "Name": "Festività dei cittadini" }
+      ],
+      "Tags": [
+        "weekday between two national holidays"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Citizens' Holiday",
+      "RuleDate": "9-22",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Citizens' Holiday" },
+        { "Language": "French", "Name": "Jour férié du peuple" },
+        { "Language": "Spanish", "Name": "Festivo nacional" },
+        { "Language": "German", "Name": "Bürgerfeiertag" },
+        { "Language": "Italian", "Name": "Festività dei cittadini" }
+      ],
+      "Tags": [
+        "weekday between two national holidays"
+      ],
+      "YearStart": 2037,
+      "YearEnd": 2037
+    },
+    {
+      "Name": "Citizens' Holiday",
+      "RuleDate": "9-22",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Citizens' Holiday" },
+        { "Language": "French", "Name": "Jour férié du peuple" },
+        { "Language": "Spanish", "Name": "Festivo nacional" },
+        { "Language": "German", "Name": "Bürgerfeiertag" },
+        { "Language": "Italian", "Name": "Festività dei cittadini" }
+      ],
+      "Tags": [
+        "weekday between two national holidays"
+      ],
+      "YearStart": 2043,
+      "YearEnd": 2043
+    },
+    {
+      "Name": "Citizens' Holiday",
+      "RuleDate": "9-21",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Citizens' Holiday" },
+        { "Language": "French", "Name": "Jour férié du peuple" },
+        { "Language": "Spanish", "Name": "Festivo nacional" },
+        { "Language": "German", "Name": "Bürgerfeiertag" },
+        { "Language": "Italian", "Name": "Festività dei cittadini" }
+      ],
+      "Tags": [
+        "weekday between two national holidays"
+      ],
+      "YearStart": 2049,
+      "YearEnd": 2049
     },
     {
       "Name": "Autumnal Equinox Day",
       "RuleDate": "[AUTUMNAL_EQUINOX_JAPAN]",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Autumnal Equinox Day" },
+        { "Language": "French", "Name": "Équinoxe d'automne" },
+        { "Language": "Spanish", "Name": "Equinoccio de otoño" },
+        { "Language": "German", "Name": "Herbstanfang" },
+        { "Language": "Italian", "Name": "Equinozio d'autunno" }
+      ],
       "Tags": [
-        "a Citizens' Holiday can arise before it in some years; not expressible"
+        "a Citizens' Holiday falls before it in some years"
       ]
     },
     {
       "Name": "Sports Day",
       "RuleDate": "(10-8) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Sports Day" },
+        { "Language": "French", "Name": "Jour du sport" },
+        { "Language": "Spanish", "Name": "Día del Deporte" },
+        { "Language": "German", "Name": "Tag des Sports" },
+        { "Language": "Italian", "Name": "Giornata dello sport" }
+      ],
       "Tags": [
         "second Monday of October"
-      ]
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Sports Day",
+      "RuleDate": "7-24",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Sports Day" },
+        { "Language": "French", "Name": "Jour du sport" },
+        { "Language": "Spanish", "Name": "Día del Deporte" },
+        { "Language": "German", "Name": "Tag des Sports" },
+        { "Language": "Italian", "Name": "Giornata dello sport" }
+      ],
+      "Tags": [
+        "moved for the Tokyo Olympic Games"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Sports Day",
+      "RuleDate": "7-23",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Sports Day" },
+        { "Language": "French", "Name": "Jour du sport" },
+        { "Language": "Spanish", "Name": "Día del Deporte" },
+        { "Language": "German", "Name": "Tag des Sports" },
+        { "Language": "Italian", "Name": "Giornata dello sport" }
+      ],
+      "Tags": [
+        "moved for the Tokyo Olympic Games"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Sports Day",
+      "RuleDate": "(10-8) >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Sports Day" },
+        { "Language": "French", "Name": "Jour du sport" },
+        { "Language": "Spanish", "Name": "Día del Deporte" },
+        { "Language": "German", "Name": "Tag des Sports" },
+        { "Language": "Italian", "Name": "Giornata dello sport" }
+      ],
+      "Tags": [
+        "second Monday of October"
+      ],
+      "YearStart": 2022
     },
     {
       "Name": "Culture Day",
       "RuleDate": "11-3",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Culture Day" },
+        { "Language": "French", "Name": "Jour de la culture" },
+        { "Language": "Spanish", "Name": "Día de la Cultura" },
+        { "Language": "German", "Name": "Tag der Kultur" },
+        { "Language": "Italian", "Name": "Giornata della cultura" }
+      ],
       "Tags": []
     },
     {
@@ -144,7 +502,14 @@
       "RuleDate": "11-23",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Thanksgiving Day" },
+        { "Language": "French", "Name": "Fête du travail et de la gratitude" },
+        { "Language": "Spanish", "Name": "Día de Acción de Gracias por el Trabajo" },
+        { "Language": "German", "Name": "Tag des Dankes für die Arbeit" },
+        { "Language": "Italian", "Name": "Festa del ringraziamento per il lavoro" }
+      ],
       "Tags": []
     }
   ]

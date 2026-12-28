@@ -5,10 +5,10 @@
 date;name;observed;free;regions
 2024-01-01;New Year's Day;2024-01-01;true;
 2024-01-02;New Year 2nd Day;2024-01-02;true;
-2024-01-07;Orthodox Christmas;2024-01-07;false;FBiH
-2024-01-07;Orthodox Christmas;2024-01-07;true;RS
+2024-01-07;Orthodox Christmas;2024-01-07;false;FBiH|RS
 2024-01-09;Day of Republika Srpska;2024-01-09;true;RS
 2024-03-01;Independence Day;2024-03-01;true;FBiH
+2024-03-08;Day of the Establishment of the Brčko District;2024-03-08;true;BRC
 2024-04-10;Eid al-Fitr;2024-04-10;false;FBiH
 2024-05-01;Labour Day;2024-05-01;true;
 2024-05-02;Labour Day 2nd Day;2024-05-02;true;
@@ -20,10 +20,10 @@ date;name;observed;free;regions
 2024-12-25;Catholic Christmas;2024-12-25;false;FBiH
 2025-01-01;New Year's Day;2025-01-01;true;
 2025-01-02;New Year 2nd Day;2025-01-02;true;
-2025-01-07;Orthodox Christmas;2025-01-07;false;FBiH
-2025-01-07;Orthodox Christmas;2025-01-07;true;RS
+2025-01-07;Orthodox Christmas;2025-01-07;false;FBiH|RS
 2025-01-09;Day of Republika Srpska;2025-01-09;true;RS
 2025-03-01;Independence Day;2025-03-01;true;FBiH
+2025-03-08;Day of the Establishment of the Brčko District;2025-03-08;true;BRC
 2025-03-31;Eid al-Fitr;2025-03-31;false;FBiH
 2025-04-18;Orthodox Good Friday;2025-04-18;false;RS
 2025-05-01;Labour Day;2025-05-01;true;
@@ -35,10 +35,10 @@ date;name;observed;free;regions
 2025-12-25;Catholic Christmas;2025-12-25;false;FBiH
 2026-01-01;New Year's Day;2026-01-01;true;
 2026-01-02;New Year 2nd Day;2026-01-02;true;
-2026-01-07;Orthodox Christmas;2026-01-07;false;FBiH
-2026-01-07;Orthodox Christmas;2026-01-07;true;RS
+2026-01-07;Orthodox Christmas;2026-01-07;false;FBiH|RS
 2026-01-09;Day of Republika Srpska;2026-01-09;true;RS
 2026-03-01;Independence Day;2026-03-01;true;FBiH
+2026-03-08;Day of the Establishment of the Brčko District;2026-03-09;true;BRC
 2026-03-20;Eid al-Fitr;2026-03-20;false;FBiH
 2026-04-10;Orthodox Good Friday;2026-04-10;false;RS
 2026-05-01;Labour Day;2026-05-01;true;

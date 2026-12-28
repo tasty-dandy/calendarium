@@ -3,47 +3,91 @@
   "Country": "Ireland",
   "Culture": "en-IE",
   "Calendar": "Gregorian",
-  "Url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/public-holidays/",
+  "Url": "https://www.irishstatutebook.ie/eli/1997/act/20/schedule/2/enacted/en/html",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "St Brigid's Day",
-      "RuleDate": "(2-1) >> MONDAY",
+      "RuleDate": "2-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY | TUESDAY | WEDNESDAY | THURSDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St Brigid's Day" },
+        { "Language": "French", "Name": "Sainte-Brigitte" },
+        { "Language": "Spanish", "Name": "Santa Brígida" },
+        { "Language": "German", "Name": "Brigidatag" },
+        { "Language": "Italian", "Name": "Santa Brigida" }
+      ],
       "Tags": [
-        "first Monday of February (or 1 Feb when a Friday; not expressible)"
+        "first Monday of February, or 1 February when it is a Friday"
       ],
       "YearStart": 2023
     },
     {
+      "Name": "Day of Remembrance and Recognition",
+      "RuleDate": "3-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of Remembrance and Recognition" },
+        { "Language": "French", "Name": "Jour du souvenir et de la reconnaissance" },
+        { "Language": "Spanish", "Name": "Día del Recuerdo y el Reconocimiento" },
+        { "Language": "German", "Name": "Tag des Gedenkens und der Anerkennung" },
+        { "Language": "Italian", "Name": "Giorno del ricordo e del riconoscimento" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
       "Name": "St Patrick's Day",
       "RuleDate": "3-17",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St Patrick's Day" },
+        { "Language": "French", "Name": "Saint-Patrick" },
+        { "Language": "Spanish", "Name": "San Patricio" },
+        { "Language": "German", "Name": "St. Patricks Tag" },
+        { "Language": "Italian", "Name": "San Patrizio" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "May Day",
       "RuleDate": "(5-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "May Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": [
         "first Monday of May"
       ]
@@ -52,7 +96,13 @@
       "Name": "June Bank Holiday",
       "RuleDate": "(6-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "June Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de juin" },
+        { "Language": "Spanish", "Name": "Festivo de junio" },
+        { "Language": "German", "Name": "Juni-Feiertag" },
+        { "Language": "Italian", "Name": "Festività di giugno" }
+      ],
       "Tags": [
         "first Monday of June"
       ]
@@ -61,7 +111,13 @@
       "Name": "August Bank Holiday",
       "RuleDate": "(8-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "August Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié d'août" },
+        { "Language": "Spanish", "Name": "Festivo de agosto" },
+        { "Language": "German", "Name": "August-Feiertag" },
+        { "Language": "Italian", "Name": "Festività di agosto" }
+      ],
       "Tags": [
         "first Monday of August"
       ]
@@ -70,7 +126,13 @@
       "Name": "October Bank Holiday",
       "RuleDate": "(10-31) << MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "October Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié d'octobre" },
+        { "Language": "Spanish", "Name": "Festivo de octubre" },
+        { "Language": "German", "Name": "Oktober-Feiertag" },
+        { "Language": "Italian", "Name": "Festività di ottobre" }
+      ],
       "Tags": [
         "last Monday of October"
       ]
@@ -78,17 +140,27 @@
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
-      "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "St Stephen's Day",
       "RuleDate": "12-26",
-      "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St Stephen's Day" },
+        { "Language": "French", "Name": "Saint-Étienne" },
+        { "Language": "Spanish", "Name": "San Esteban" },
+        { "Language": "German", "Name": "Stephanstag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     }
   ]

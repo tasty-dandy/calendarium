@@ -190,7 +190,12 @@ mod tests {
         assert_eq!(christmas["optional"], true);
         let new_year = parse(day("Macao_S_A_R", "", "2026-01-01"));
         assert_eq!(new_year["optional"], false);
-        assert_eq!(parse(year("France", "", 2026))["optional"], json!([]));
+        // only the 1st of May is mandatory, but in Alsace and Moselle
+        let france = |region| parse(year("France", region, 2026));
+        let counts =
+            |region| ["free", "optional"].map(|k| france(region)[k].as_array().unwrap().len());
+        assert_eq!(counts(""), [11, 10]);
+        assert_eq!(counts("67"), [13, 0]);
     }
 
     #[test]

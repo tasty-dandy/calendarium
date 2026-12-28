@@ -11,10 +11,12 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Naujieji metai"
-        }
+        { "Language": "Lithuanian", "Name": "Naujieji metai" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -23,10 +25,12 @@
       "RuleDate": "2-16",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Valstybės atkūrimo diena"
-        }
+        { "Language": "Lithuanian", "Name": "Valstybės atkūrimo diena" },
+        { "Language": "English", "Name": "State Restoration Day" },
+        { "Language": "French", "Name": "Rétablissement de l'État lituanien" },
+        { "Language": "Spanish", "Name": "Restablecimiento del Estado de Lituania" },
+        { "Language": "German", "Name": "Tag der Wiederherstellung des Staates Litauen" },
+        { "Language": "Italian", "Name": "Ripristino dello Stato lituano" }
       ],
       "Tags": []
     },
@@ -35,10 +39,12 @@
       "RuleDate": "3-11",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Nepriklausomybės atkūrimo diena"
-        }
+        { "Language": "Lithuanian", "Name": "Nepriklausomybės atkūrimo diena" },
+        { "Language": "English", "Name": "Independence Restoration Day" },
+        { "Language": "French", "Name": "Restauration de l'indépendance" },
+        { "Language": "Spanish", "Name": "Restauración de la Independencia" },
+        { "Language": "German", "Name": "Wiederherstellung der Unabhängigkeit" },
+        { "Language": "Italian", "Name": "Restaurazione dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -47,10 +53,12 @@
       "RuleDate": "[EASTER]",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Velykos"
-        }
+        { "Language": "Lithuanian", "Name": "Velykos" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -59,10 +67,12 @@
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Antroji Velykų diena"
-        }
+        { "Language": "Lithuanian", "Name": "Antroji Velykų diena" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -71,10 +81,12 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Darbo diena"
-        }
+        { "Language": "Lithuanian", "Name": "Darbo diena" },
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -83,10 +95,12 @@
       "RuleDate": "(5-1) >> SUNDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Motinos diena"
-        }
+        { "Language": "Lithuanian", "Name": "Motinos diena" },
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
       ],
       "Tags": [
         "first Sunday of May"
@@ -97,10 +111,12 @@
       "RuleDate": "(6-1) >> SUNDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Tėvo diena"
-        }
+        { "Language": "Lithuanian", "Name": "Tėvo diena" },
+        { "Language": "English", "Name": "Father's Day" },
+        { "Language": "French", "Name": "Fête des pères" },
+        { "Language": "Spanish", "Name": "Día del Padre" },
+        { "Language": "German", "Name": "Vatertag" },
+        { "Language": "Italian", "Name": "Festa del papà" }
       ],
       "Tags": [
         "first Sunday of June"
@@ -111,10 +127,12 @@
       "RuleDate": "6-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Joninės"
-        }
+        { "Language": "Lithuanian", "Name": "Joninės" },
+        { "Language": "English", "Name": "St. John's Day" },
+        { "Language": "French", "Name": "Saint-Jean" },
+        { "Language": "Spanish", "Name": "San Juan" },
+        { "Language": "German", "Name": "Johannistag" },
+        { "Language": "Italian", "Name": "San Giovanni" }
       ],
       "Tags": []
     },
@@ -123,10 +141,12 @@
       "RuleDate": "7-6",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Valstybės diena"
-        }
+        { "Language": "Lithuanian", "Name": "Valstybės diena" },
+        { "Language": "English", "Name": "Statehood Day" },
+        { "Language": "French", "Name": "Jour de l'État" },
+        { "Language": "Spanish", "Name": "Día del Estado" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit" },
+        { "Language": "Italian", "Name": "Festa dello Stato" }
       ],
       "Tags": []
     },
@@ -135,10 +155,12 @@
       "RuleDate": "8-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Žolinė"
-        }
+        { "Language": "Lithuanian", "Name": "Žolinė" },
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
       ],
       "Tags": []
     },
@@ -147,10 +169,12 @@
       "RuleDate": "11-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Visų šventųjų diena"
-        }
+        { "Language": "Lithuanian", "Name": "Visų šventųjų diena" },
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
       ],
       "Tags": []
     },
@@ -159,10 +183,12 @@
       "RuleDate": "11-2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Vėlinės"
-        }
+        { "Language": "Lithuanian", "Name": "Vėlinės" },
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
       ],
       "Tags": [
         "public holiday since 2020"
@@ -174,10 +200,12 @@
       "RuleDate": "12-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Kūčios"
-        }
+        { "Language": "Lithuanian", "Name": "Kūčios" },
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": []
     },
@@ -186,10 +214,12 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Kalėdos"
-        }
+        { "Language": "Lithuanian", "Name": "Kalėdos" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -198,10 +228,12 @@
       "RuleDate": "12-26",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Lithuanian",
-          "Name": "Antroji Kalėdų diena"
-        }
+        { "Language": "Lithuanian", "Name": "Antroji Kalėdų diena" },
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     }

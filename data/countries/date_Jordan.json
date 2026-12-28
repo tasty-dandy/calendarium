@@ -3,34 +3,107 @@
   "Country": "Jordan",
   "Culture": "ar-JO",
   "Calendar": "Gregorian",
+  "Url": "https://www.pm.gov.jo/Ar/Pages/PublicNoticeDetails/2746",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
+      "RuleObserved": "? MONDAY : - 1 ; ? WEDNESDAY : + 1 ; ? FRIDAY : - 1",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "joined to the nearest weekend by the Prime Minister's yearly circular"
+      ]
     },
     {
       "Name": "Independence Day",
       "RuleDate": "5-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Crown Prince's Wedding",
+      "RuleDate": "6-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Crown Prince's Wedding" },
+        { "Language": "French", "Name": "Mariage du prince héritier" },
+        { "Language": "Spanish", "Name": "Boda del príncipe heredero" },
+        { "Language": "German", "Name": "Hochzeit des Kronprinzen" },
+        { "Language": "Italian", "Name": "Matrimonio del principe ereditario" }
+      ],
+      "Tags": [],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Silver Jubilee of the King's Accession",
+      "RuleDate": "6-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Silver Jubilee of the King's Accession" },
+        { "Language": "French", "Name": "Jubilé d'argent de l'accession du roi" },
+        { "Language": "Spanish", "Name": "25.º aniversario de la ascensión del rey al trono" },
+        { "Language": "German", "Name": "Silbernes Thronjubiläum des Königs" },
+        { "Language": "Italian", "Name": "Giubileo d'argento dell'ascesa al trono del re" }
+      ],
+      "Tags": [],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Parliamentary Election Day",
+      "RuleDate": "9-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Parliamentary Election Day" },
+        { "Language": "French", "Name": "Élections législatives" },
+        { "Language": "Spanish", "Name": "Elecciones parlamentarias" },
+        { "Language": "German", "Name": "Parlamentswahl" },
+        { "Language": "Italian", "Name": "Elezioni parlamentari" }
+      ],
+      "Tags": [],
+      "YearStart": 2024,
+      "YearEnd": 2024
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -38,7 +111,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -48,7 +127,13 @@
       "RuleDate": "3-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -58,7 +143,13 @@
       "RuleDate": "7-27",
       "Free": false,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -68,7 +159,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -78,7 +175,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -88,7 +191,29 @@
       "RuleDate": "10-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ]
+    },
+    {
+      "Name": "Eid al-Fitr 4th Day",
+      "RuleDate": "10-4",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 4th Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (4e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (4.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (4. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (4º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -98,7 +223,13 @@
       "RuleDate": "12-9",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Arafat Day" },
+        { "Language": "French", "Name": "Jour d'Arafat" },
+        { "Language": "Spanish", "Name": "Día de Arafat" },
+        { "Language": "German", "Name": "Arafat-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Arafat" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -108,7 +239,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -118,7 +255,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -128,10 +271,50 @@
       "RuleDate": "12-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
+    },
+    {
+      "Name": "Eid al-Adha 4th Day",
+      "RuleDate": "12-13",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 4th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (4e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (4.º día)" },
+        { "Language": "German", "Name": "Opferfest (4. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (4º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ]
+    },
+    {
+      "Name": "Eid al-Adha 5th Day",
+      "RuleDate": "12-14",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 5th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (5e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (5.º día)" },
+        { "Language": "German", "Name": "Opferfest (5. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (5º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
     }
   ]
 }

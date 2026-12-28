@@ -1,0 +1,16 @@
+# source: https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=74319 (Regulations on public holidays of government offices, as amended 2026-04-30: holidays and substitute days)
+# source: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156402021 (temporary holiday 2020-08-17; see also newsId=156588468 for 2023-10-02, news/policyNewsView.do?newsId=148933400 for 2024-10-01, newsId=156670135 for 2025-01-27)
+# read: direct for the regulations, search for the temporary holidays and the labour law
+# note: all the years are derived from the regulations; the number of substitute days of 2027 (7) agrees with press reports of the official 2027 calendar (search).
+# note: substitute days: Seollal, Chuseok and Children's Day before 2021; Liberation, National Foundation and Hangul days since August 2021; 1 March since 2022; Buddha's Birthday and Christmas since 2023; Labour Day and Constitution Day since 2026.
+# note: article 55(2) of the Labour Standards Act makes these days paid holidays in private firms: 300 employees or more in 2020, 30 or more in 2021, 5 or more since 2022. Firms with fewer than 5 employees are not bound. Treated as mandatory for all years.
+# note: 1 May was a paid holiday of employees only (Workers' Day) until 2025; it is a public holiday since 2026.
+# note: 2025-06-03 (early presidential election) was made a temporary holiday: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156683036 (search). For the election days of 2020, 2022 and 2024 no official page was seen: the regulations make them holidays, the dates are common knowledge. That of 2026 was seen in the press only. Future election days are not in the data.
+2020: 01-01 01-24 01-25 01-27 03-01 04-15 04-30 05-01 05-05 06-06 08-15 08-17 09-30 10-01 10-02 10-03 10-09 12-25
+2021: 01-01 02-11 02-12 02-13 03-01 05-01 05-05 05-19 06-06 08-16 09-20 09-21 09-22 10-04 10-11 12-25
+2022: 01-01 01-31 02-01 02-02 03-01 03-09 05-01 05-05 05-08 06-01 06-06 08-15 09-09 09-10 09-12 10-03 10-10 12-25
+2023: 01-01 01-21 01-23 01-24 03-01 05-01 05-05 05-29 06-06 08-15 09-28 09-29 09-30 10-02 10-03 10-09 12-25
+2024: 01-01 02-09 02-10 02-12 03-01 04-10 05-01 05-06 05-15 06-06 08-15 09-16 09-17 09-18 10-01 10-03 10-09 12-25
+2025: 01-01 01-27 01-28 01-29 01-30 03-03 05-01 05-05 05-06 06-03 06-06 08-15 10-03 10-06 10-07 10-08 10-09 12-25
+2026: 01-01 02-16 02-17 02-18 03-02 05-01 05-05 05-25 06-03 06-06 07-17 08-17 09-24 09-25 09-26 10-05 10-09 12-25
+2027: 01-01 02-06 02-08 02-09 03-01 05-03 05-05 05-13 06-06 07-19 08-16 09-14 09-15 09-16 10-04 10-11 12-27

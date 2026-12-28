@@ -164,6 +164,7 @@ impl Calendarium {
         rules.insert((country.clone(), String::new()), national.clone());
 
         // regions: own periods, those copied with `From`, then the national ones
+        // that the region does not redefine under the same name
         for region in &configuration.regions {
             let mut compiled = compile(&region.periods)?;
             if let Some(from) = &region.from_region {
@@ -178,7 +179,9 @@ impl Calendarium {
                     })?;
                 compiled.extend(compile(&source.periods)?);
             }
-            compiled.extend(national.iter().cloned());
+            let own: BTreeSet<String> = compiled.iter().map(|c| c.period.name.clone()).collect();
+            let inherited = national.iter().filter(|c| !own.contains(&c.period.name));
+            compiled.extend(inherited.cloned());
             rules.insert((country.clone(), region.key.clone()), compiled);
         }
         Ok(rules)

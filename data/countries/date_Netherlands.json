@@ -3,18 +3,21 @@
   "Country": "Netherlands",
   "Culture": "nl-NL",
   "Calendar": "Gregorian",
-  "Url": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/vraag-en-antwoord/officiele-feestdagen",
+  "Url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Nieuwjaarsdag"
-        }
+        { "Language": "Dutch", "Name": "Nieuwjaarsdag" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,11 +25,14 @@
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Goede Vrijdag"
-        }
+        { "Language": "Dutch", "Name": "Goede Vrijdag" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": [
         "day off for government and schools, not all sectors"
@@ -36,11 +42,14 @@
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Eerste Paasdag"
-        }
+        { "Language": "Dutch", "Name": "Eerste Paasdag" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -48,11 +57,14 @@
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Tweede Paasdag"
-        }
+        { "Language": "Dutch", "Name": "Tweede Paasdag" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -61,11 +73,14 @@
       "RuleDate": "4-27",
       "RuleObserved": "? SUNDAY : - 1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Koningsdag"
-        }
+        { "Language": "Dutch", "Name": "Koningsdag" },
+        { "Language": "English", "Name": "King's Day" },
+        { "Language": "French", "Name": "Anniversaire du Roi" },
+        { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+        { "Language": "German", "Name": "Geburtstag des Königs" },
+        { "Language": "Italian", "Name": "Compleanno del re" }
       ],
       "Tags": []
     },
@@ -74,10 +89,12 @@
       "RuleDate": "5-4",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Dodenherdenking"
-        }
+        { "Language": "Dutch", "Name": "Dodenherdenking" },
+        { "Language": "English", "Name": "Remembrance Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día del Recuerdo" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno del ricordo" }
       ],
       "Tags": []
     },
@@ -85,11 +102,14 @@
       "Name": "Liberation Day",
       "RuleDate": "5-5",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Bevrijdingsdag"
-        }
+        { "Language": "Dutch", "Name": "Bevrijdingsdag" },
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
       ],
       "Tags": [
         "day off for most sectors every 5 years (lustrum)"
@@ -99,11 +119,14 @@
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Hemelvaartsdag"
-        }
+        { "Language": "Dutch", "Name": "Hemelvaartsdag" },
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
       ],
       "Tags": []
     },
@@ -111,11 +134,14 @@
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Eerste Pinksterdag"
-        }
+        { "Language": "Dutch", "Name": "Eerste Pinksterdag" },
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
       ],
       "Tags": []
     },
@@ -123,11 +149,14 @@
       "Name": "Whit Monday",
       "RuleDate": "([EASTER]) + 50",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Tweede Pinksterdag"
-        }
+        { "Language": "Dutch", "Name": "Tweede Pinksterdag" },
+        { "Language": "English", "Name": "Whit Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
       ],
       "Tags": []
     },
@@ -136,10 +165,12 @@
       "RuleDate": "12-5",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Sinterklaasavond"
-        }
+        { "Language": "Dutch", "Name": "Sinterklaasavond" },
+        { "Language": "English", "Name": "St. Nicholas' Eve" },
+        { "Language": "French", "Name": "Veille de la Saint-Nicolas" },
+        { "Language": "Spanish", "Name": "Víspera de San Nicolás" },
+        { "Language": "German", "Name": "Nikolausabend" },
+        { "Language": "Italian", "Name": "Vigilia di San Nicola" }
       ],
       "Tags": []
     },
@@ -147,11 +178,14 @@
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Eerste Kerstdag"
-        }
+        { "Language": "Dutch", "Name": "Eerste Kerstdag" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -159,11 +193,14 @@
       "Name": "Boxing Day",
       "RuleDate": "12-26",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Dutch",
-          "Name": "Tweede Kerstdag"
-        }
+        { "Language": "Dutch", "Name": "Tweede Kerstdag" },
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     }

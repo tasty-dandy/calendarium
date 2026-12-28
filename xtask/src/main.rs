@@ -3,6 +3,8 @@
 //! They read the files of `data/countries/`, not the copy embedded in the
 //! library.
 
+mod names;
+
 use std::error::Error;
 use std::fs;
 use std::path::{Path, PathBuf};
@@ -49,6 +51,12 @@ enum Task {
         #[arg(long, conflicts_with = "countries")]
         all_checked: bool,
     },
+    /// Write the names of data/names.csv in the country files
+    ///
+    /// Every festivity gets its name in the five languages of the glossary; a
+    /// line with a country is the official name used there. The names in other
+    /// languages, written in the country files, are kept.
+    FillNames,
     /// Regenerate the TOCs of the verified countries
     ///
     /// Writes toc.txt (URIs relative to the TOC location) and toc.full.txt
@@ -69,6 +77,10 @@ fn main() -> ExitCode {
             countries,
             all_checked,
         } => update_golden(countries, all_checked),
+        Task::FillNames => names::fill(
+            &root().join("data/names.csv"),
+            &[data_directory(), data_directory().join("not_checked")],
+        ),
         Task::UpdateToc => update_toc(),
         Task::BuildSite => build_site(),
     };

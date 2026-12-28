@@ -3,6 +3,7 @@
   "Country": "Turkey",
   "Culture": "tr-TR",
   "Calendar": "Gregorian",
+  "Url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2429.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "English",
-          "Name": "New Year's Day"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -21,28 +23,52 @@
       "Name": "National Sovereignty and Children's Day",
       "RuleDate": "4-23",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Sovereignty and Children's Day" },
+        { "Language": "French", "Name": "Fête de la souveraineté nationale et des enfants" },
+        { "Language": "Spanish", "Name": "Día de la Soberanía Nacional y del Niño" },
+        { "Language": "German", "Name": "Tag der nationalen Souveränität und des Kindes" },
+        { "Language": "Italian", "Name": "Festa della sovranità nazionale e dei bambini" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour and Solidarity Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour and Solidarity Day" },
+        { "Language": "French", "Name": "Fête du travail et de la solidarité" },
+        { "Language": "Spanish", "Name": "Día del Trabajo y la Solidaridad" },
+        { "Language": "German", "Name": "Tag der Arbeit und der Solidarität" },
+        { "Language": "Italian", "Name": "Festa del lavoro e della solidarietà" }
+      ],
       "Tags": []
     },
     {
       "Name": "Ataturk Commemoration and Youth Day",
       "RuleDate": "5-19",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ataturk Commemoration and Youth Day" },
+        { "Language": "French", "Name": "Commémoration d'Atatürk, fête de la jeunesse et des sports" },
+        { "Language": "Spanish", "Name": "Conmemoración de Atatürk, Día de la Juventud y los Deportes" },
+        { "Language": "German", "Name": "Atatürk-Gedenktag, Tag der Jugend und des Sports" },
+        { "Language": "Italian", "Name": "Commemorazione di Atatürk, festa della gioventù e dello sport" }
+      ],
       "Tags": []
     },
     {
       "Name": "Democracy and National Unity Day",
       "RuleDate": "7-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Democracy and National Unity Day" },
+        { "Language": "French", "Name": "Jour de la démocratie et de l'unité nationale" },
+        { "Language": "Spanish", "Name": "Día de la Democracia y la Unidad Nacional" },
+        { "Language": "German", "Name": "Tag der Demokratie und der nationalen Einheit" },
+        { "Language": "Italian", "Name": "Giorno della democrazia e dell'unità nazionale" }
+      ],
       "Tags": [
         "public holiday since 2017"
       ],
@@ -52,14 +78,26 @@
       "Name": "Victory Day",
       "RuleDate": "8-30",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Republic Day Eve",
       "RuleDate": "10-28",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day Eve" },
+        { "Language": "French", "Name": "Veille de la fête de la République" },
+        { "Language": "Spanish", "Name": "Víspera del Día de la República" },
+        { "Language": "German", "Name": "Vorabend des Tags der Republik" },
+        { "Language": "Italian", "Name": "Vigilia della Festa della Repubblica" }
+      ],
       "Tags": [
         "half day from 13:00"
       ]
@@ -68,7 +106,13 @@
       "Name": "Republic Day",
       "RuleDate": "10-29",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day" },
+        { "Language": "French", "Name": "Fête de la République" },
+        { "Language": "Spanish", "Name": "Día de la República" },
+        { "Language": "German", "Name": "Tag der Republik" },
+        { "Language": "Italian", "Name": "Festa della Repubblica" }
+      ],
       "Tags": []
     },
     {
@@ -76,7 +120,13 @@
       "RuleDate": "9-29",
       "Free": false,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Feast Eve" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Fitr" },
+        { "Language": "German", "Name": "Vorabend des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Fitr" }
+      ],
       "Tags": [
         "arife, half day",
         "tabular Islamic calendar; may differ by one day"
@@ -87,7 +137,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Feast" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -97,7 +153,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Feast 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -107,7 +169,13 @@
       "RuleDate": "10-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ramadan Feast 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -117,7 +185,13 @@
       "RuleDate": "12-9",
       "Free": false,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Feast Eve" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Adha" },
+        { "Language": "German", "Name": "Vorabend des Opferfests" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Adha" }
+      ],
       "Tags": [
         "arife, half day",
         "tabular Islamic calendar; may differ by one day"
@@ -128,7 +202,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Feast" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -138,7 +218,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Feast 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -148,7 +234,13 @@
       "RuleDate": "12-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Feast 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -158,7 +250,13 @@
       "RuleDate": "12-13",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sacrifice Feast 4th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (4e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (4.º día)" },
+        { "Language": "German", "Name": "Opferfest (4. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (4º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

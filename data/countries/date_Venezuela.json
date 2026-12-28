@@ -3,6 +3,7 @@
   "Country": "Venezuela",
   "Culture": "es-VE",
   "Calendar": "Gregorian",
+  "Url": "https://www.mpppst.gob.ve/mpppstweb/wp-content/uploads/2014/03/LEY_ORGANICA_DEL_TRABAJO_LOS_TRABAJADORES_Y_LAS_TRABAJADORAS.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,10 +24,11 @@
       "RuleDate": "([EASTER]) - 48",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
       ],
       "Tags": []
     },
@@ -34,10 +37,11 @@
       "RuleDate": "([EASTER]) - 47",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
       ],
       "Tags": []
     },
@@ -46,10 +50,11 @@
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Jueves Santo"
-        }
+        { "Language": "English", "Name": "Maundy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
       ],
       "Tags": []
     },
@@ -58,10 +63,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -70,10 +76,11 @@
       "RuleDate": "4-19",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Declaración de la Independencia"
-        }
+        { "Language": "English", "Name": "Declaration of Independence" },
+        { "Language": "French", "Name": "Déclaration d'indépendance" },
+        { "Language": "Spanish", "Name": "Declaración de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitserklärung" },
+        { "Language": "Italian", "Name": "Dichiarazione d'indipendenza" }
       ],
       "Tags": []
     },
@@ -82,10 +89,11 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajador"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajador" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -94,10 +102,11 @@
       "RuleDate": "6-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Batalla de Carabobo"
-        }
+        { "Language": "English", "Name": "Battle of Carabobo" },
+        { "Language": "French", "Name": "Bataille de Carabobo" },
+        { "Language": "Spanish", "Name": "Batalla de Carabobo" },
+        { "Language": "German", "Name": "Schlacht von Carabobo" },
+        { "Language": "Italian", "Name": "Battaglia di Carabobo" }
       ],
       "Tags": []
     },
@@ -106,10 +115,11 @@
       "RuleDate": "7-5",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -118,10 +128,11 @@
       "RuleDate": "7-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Natalicio de Simón Bolívar"
-        }
+        { "Language": "English", "Name": "Simon Bolivar's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de Simón Bolívar" },
+        { "Language": "Spanish", "Name": "Natalicio de Simón Bolívar" },
+        { "Language": "German", "Name": "Geburtstag von Simón Bolívar" },
+        { "Language": "Italian", "Name": "Anniversario della nascita di Simón Bolívar" }
       ],
       "Tags": []
     },
@@ -130,25 +141,27 @@
       "RuleDate": "10-12",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Resistencia Indígena"
-        }
+        { "Language": "English", "Name": "Indigenous Resistance Day" },
+        { "Language": "French", "Name": "Jour de la résistance indigène" },
+        { "Language": "Spanish", "Name": "Día de la Resistencia Indígena" },
+        { "Language": "German", "Name": "Tag des indigenen Widerstands" },
+        { "Language": "Italian", "Name": "Giorno della resistenza indigena" }
       ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": false,
+      "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Nochebuena"
-        }
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": [
-        "non-working for many sectors"
+        "LOTTT, art. 184"
       ]
     },
     {
@@ -156,26 +169,73 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": false,
+      "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Fin de año"
-        }
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Fin de año" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
       ],
       "Tags": [
-        "non-working for many sectors"
+        "LOTTT, art. 184"
       ]
+    },
+    {
+      "Name": "Canonization Holiday",
+      "RuleDate": "10-19",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Canonization Holiday" },
+        { "Language": "French", "Name": "Jour férié de la canonisation" },
+        { "Language": "Spanish", "Name": "Feriado por la canonización" },
+        { "Language": "German", "Name": "Feiertag zur Heiligsprechung" },
+        { "Language": "Italian", "Name": "Festività per la canonizzazione" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Canonization Holiday",
+      "RuleDate": "10-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Canonization Holiday" },
+        { "Language": "French", "Name": "Jour férié de la canonisation" },
+        { "Language": "Spanish", "Name": "Feriado por la canonización" },
+        { "Language": "German", "Name": "Feiertag zur Heiligsprechung" },
+        { "Language": "Italian", "Name": "Festività per la canonizzazione" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Day of National Jubilation",
+      "RuleDate": "3-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of National Jubilation" },
+        { "Language": "French", "Name": "Jour de liesse nationale" },
+        { "Language": "Spanish", "Name": "Día de Júbilo Nacional" },
+        { "Language": "German", "Name": "Tag des nationalen Jubels" },
+        { "Language": "Italian", "Name": "Giorno di giubilo nazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

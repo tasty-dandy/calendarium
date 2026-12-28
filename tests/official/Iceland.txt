@@ -1,0 +1,9 @@
+# source: https://www.althingi.is/lagas/nuna/1971088.html (Act 88/1971 on the 40-hour working week, article 6)
+# source: https://www.althingi.is/lagas/nuna/1997032.html (Act 32/1997, article 2: holy days of the national church)
+# read: search
+# note: the first Monday of August comes from Act 94/1982, quoted in Act 88/1971.
+# note: 24 and 31 December are days off from 13:00 only: half days, not counted.
+# note: all dates are derived from the law, not from a published calendar.
+2025: 01-01 04-17 04-18 04-20 04-21 04-24 05-01 05-29 06-08 06-09 06-17 08-04 12-25 12-26
+2026: 01-01 04-02 04-03 04-05 04-06 04-23 05-01 05-14 05-24 05-25 06-17 08-03 12-25 12-26
+2027: 01-01 03-25 03-26 03-28 03-29 04-22 05-01 05-06 05-16 05-17 06-17 08-02 12-25 12-26

@@ -1,0 +1,11 @@
+# source: https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2025/11/24/0896/01619.html (staff regulation of the Roman Curia, article 52, in force on 1 January 2026)
+# source: https://www.vatican.va/roman_curia/labour_office/docs/documents/ulsa_b18_7_it.html (staff regulation of the Governorate, article 27)
+# read: search
+# note: there is no general law on public holidays: these are the days off of the staff of the State and of the Holy See, who are nearly all its workers.
+# note: the regulations give the holy days of obligation of canon 1246 (Ascension and Corpus Christi on their Thursday) and ten more items. For the Governorate only the first six items could be read; the others come from the text of the Curia.
+# note: the anniversary of the election and the name day follow the reigning Pope: 13 March and 23 April for Francis, 8 May and 17 September (Vatican News) for Leo XIV. The Holy See was vacant on 23 April 2025.
+# note: Sundays are days off too; Easter Sunday is not written. All dates are derived from the regulations.
+2024: 01-01 01-06 02-11 03-13 03-19 03-28 03-29 03-30 04-01 04-02 04-23 05-01 05-09 05-30 06-29 08-14 08-15 08-16 11-01 11-02 12-08 12-24 12-25 12-26 12-27 12-31
+2025: 01-01 01-06 02-11 03-13 03-19 04-17 04-18 04-19 04-21 04-22 05-01 05-29 06-19 06-29 08-14 08-15 08-16 09-17 11-01 11-02 12-08 12-24 12-25 12-26 12-27 12-31
+2026: 01-01 01-06 02-11 03-19 04-02 04-03 04-04 04-06 04-07 05-01 05-08 05-14 06-04 06-29 08-14 08-15 08-16 09-17 11-01 11-02 12-08 12-24 12-25 12-26 12-27 12-31
+2027: 01-01 01-06 02-11 03-19 03-25 03-26 03-27 03-29 03-30 05-01 05-06 05-08 05-27 06-29 08-14 08-15 08-16 09-17 11-01 11-02 12-08 12-24 12-25 12-26 12-27 12-31

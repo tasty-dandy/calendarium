@@ -1,0 +1,14 @@
+# source: https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html (Cabinet Office, national holidays and text of the law)
+# source: https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv (Cabinet Office, list of the days 1955-2027)
+# read: direct (the optional quote: search)
+# optional: https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/001772772.pdf "「国民の祝日」に関する法律は、会社が従業員へ休日付与義務を課すものではなく、また、労働基準法の休日とも異なるものです。" (Tokyo Labour Bureau: the holiday law imposes no duty on companies to give the day)
+# note: 2020 to 2027 are the published lists. A holiday on a Sunday is replaced here by its substitute day (article 3-2).
+# note: the equinoxes and the Citizens' Holidays (2026, 2032, 2037, 2043, 2049) after 2027 are computed.
+2020: 01-01? 01-13? 02-11? 02-24? 03-20? 04-29? 05-04? 05-05? 05-06? 07-23? 07-24? 08-10? 09-21? 09-22? 11-03? 11-23?
+2021: 01-01? 01-11? 02-11? 02-23? 03-20? 04-29? 05-03? 05-04? 05-05? 07-22? 07-23? 08-09? 09-20? 09-23? 11-03? 11-23?
+2022: 01-01? 01-10? 02-11? 02-23? 03-21? 04-29? 05-03? 05-04? 05-05? 07-18? 08-11? 09-19? 09-23? 10-10? 11-03? 11-23?
+2023: 01-02? 01-09? 02-11? 02-23? 03-21? 04-29? 05-03? 05-04? 05-05? 07-17? 08-11? 09-18? 09-23? 10-09? 11-03? 11-23?
+2024: 01-01? 01-08? 02-12? 02-23? 03-20? 04-29? 05-03? 05-04? 05-06? 07-15? 08-12? 09-16? 09-23? 10-14? 11-04? 11-23?
+2025: 01-01? 01-13? 02-11? 02-24? 03-20? 04-29? 05-03? 05-05? 05-06? 07-21? 08-11? 09-15? 09-23? 10-13? 11-03? 11-24?
+2026: 01-01? 01-12? 02-11? 02-23? 03-20? 04-29? 05-04? 05-05? 05-06? 07-20? 08-11? 09-21? 09-22? 09-23? 10-12? 11-03? 11-23?
+2027: 01-01? 01-11? 02-11? 02-23? 03-22? 04-29? 05-03? 05-04? 05-05? 07-19? 08-11? 09-20? 09-23? 10-11? 11-03? 11-23?

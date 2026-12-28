@@ -5,34 +5,67 @@
 date;name;observed;free;regions
 2024-01-01;New Year's Day;2024-01-01;true;
 2024-01-02;Day after New Year's Day;2024-01-02;true;
+2024-01-22;Wellington Anniversary Day;2024-01-22;true;MWT|WGN
+2024-01-29;Auckland Anniversary Day;2024-01-29;true;AUK|BOP|GIS|NTL|WKO
+2024-01-29;Nelson Anniversary Day;2024-01-29;true;NSN|TAS
 2024-02-06;Waitangi Day;2024-02-06;true;
+2024-03-11;Taranaki Anniversary Day;2024-03-11;true;TKI
+2024-03-25;Otago Anniversary Day;2024-03-25;true;OTA
 2024-03-29;Good Friday;2024-03-29;true;
 2024-04-01;Easter Monday;2024-04-01;true;
+2024-04-02;Southland Anniversary Day;2024-04-02;true;STL
 2024-04-25;Anzac Day;2024-04-25;true;
 2024-06-03;King's Birthday;2024-06-03;true;
 2024-06-28;Matariki;2024-06-28;true;
+2024-10-25;Hawke's Bay Anniversary Day;2024-10-25;true;HKB
 2024-10-28;Labour Day;2024-10-28;true;
+2024-11-04;Marlborough Anniversary Day;2024-11-04;true;MBH
+2024-11-15;Canterbury Anniversary Day;2024-11-15;true;CAN
+2024-12-02;Chatham Islands Anniversary Day;2024-12-02;true;CIT
+2024-12-02;Westland Anniversary Day;2024-12-02;true;WTC
 2024-12-25;Christmas Day;2024-12-25;true;
 2024-12-26;Boxing Day;2024-12-26;true;
 2025-01-01;New Year's Day;2025-01-01;true;
 2025-01-02;Day after New Year's Day;2025-01-02;true;
+2025-01-20;Wellington Anniversary Day;2025-01-20;true;MWT|WGN
+2025-01-27;Auckland Anniversary Day;2025-01-27;true;AUK|BOP|GIS|NTL|WKO
+2025-02-03;Nelson Anniversary Day;2025-02-03;true;NSN|TAS
 2025-02-06;Waitangi Day;2025-02-06;true;
+2025-03-10;Taranaki Anniversary Day;2025-03-10;true;TKI
+2025-03-24;Otago Anniversary Day;2025-03-24;true;OTA
 2025-04-18;Good Friday;2025-04-18;true;
 2025-04-21;Easter Monday;2025-04-21;true;
+2025-04-22;Southland Anniversary Day;2025-04-22;true;STL
 2025-04-25;Anzac Day;2025-04-25;true;
 2025-06-02;King's Birthday;2025-06-02;true;
 2025-06-20;Matariki;2025-06-20;true;
+2025-10-24;Hawke's Bay Anniversary Day;2025-10-24;true;HKB
 2025-10-27;Labour Day;2025-10-27;true;
+2025-11-03;Marlborough Anniversary Day;2025-11-03;true;MBH
+2025-11-14;Canterbury Anniversary Day;2025-11-14;true;CAN
+2025-12-01;Chatham Islands Anniversary Day;2025-12-01;true;CIT
+2025-12-01;Westland Anniversary Day;2025-12-01;true;WTC
 2025-12-25;Christmas Day;2025-12-25;true;
 2025-12-26;Boxing Day;2025-12-26;true;
 2026-01-01;New Year's Day;2026-01-01;true;
 2026-01-02;Day after New Year's Day;2026-01-02;true;
+2026-01-19;Wellington Anniversary Day;2026-01-19;true;MWT|WGN
+2026-01-26;Auckland Anniversary Day;2026-01-26;true;AUK|BOP|GIS|NTL|WKO
+2026-02-02;Nelson Anniversary Day;2026-02-02;true;NSN|TAS
 2026-02-06;Waitangi Day;2026-02-06;true;
+2026-03-09;Taranaki Anniversary Day;2026-03-09;true;TKI
+2026-03-23;Otago Anniversary Day;2026-03-23;true;OTA
 2026-04-03;Good Friday;2026-04-03;true;
 2026-04-06;Easter Monday;2026-04-06;true;
+2026-04-07;Southland Anniversary Day;2026-04-07;true;STL
 2026-04-25;Anzac Day;2026-04-27;true;
 2026-06-01;King's Birthday;2026-06-01;true;
 2026-07-10;Matariki;2026-07-10;true;
+2026-10-23;Hawke's Bay Anniversary Day;2026-10-23;true;HKB
 2026-10-26;Labour Day;2026-10-26;true;
+2026-11-02;Marlborough Anniversary Day;2026-11-02;true;MBH
+2026-11-13;Canterbury Anniversary Day;2026-11-13;true;CAN
+2026-11-30;Chatham Islands Anniversary Day;2026-11-30;true;CIT
+2026-11-30;Westland Anniversary Day;2026-11-30;true;WTC
 2026-12-25;Christmas Day;2026-12-25;true;
 2026-12-26;Boxing Day;2026-12-28;true;

@@ -1,0 +1,11 @@
+# source: https://new.kenyalaw.org/akn/ke/act/1912/21/eng@2024-04-26 (Public Holidays Act, cap. 110, Kenya Law)
+# read: search
+# note: derived from the Act (Sunday goes to the next day that is not a holiday), plus the days declared by gazette notice.
+# note: Eid al-Adha is for Muslims only in the Act; it was gazetted for everyone each year from 2021 to 2026. 2027 has no notice yet and is not counted.
+# note: the 2020 Eid al-Adha notice was not confirmed, so 2020 is left out. Islamic dates come from the legal Hijri days and may differ by one day.
+2022: 01-01 04-15 04-18 04-29 05-02 ~05-03 06-01 ~07-11 08-09 09-13 10-10 10-20 12-12 12-26 12-27
+2023: 01-02 04-07 04-10 ~04-21 05-01 06-01 ~06-28 10-10 10-20 11-13 12-12 12-25 12-26
+2024: 01-01 03-29 04-01 ~04-10 05-01 05-10 06-01 ~06-17 10-10 10-21 11-01 12-12 12-25 12-26
+2025: 01-01 ~03-31 04-18 04-21 05-01 06-02 ~06-06 10-10 10-17 10-20 12-12 12-25 12-26
+2026: 01-01 ~03-20 04-03 04-06 05-01 ~05-27 06-01 10-10 10-20 12-12 12-25 12-26
+2027: 01-01 ~03-10 03-26 03-29 05-01 06-01 10-11 10-20 12-13 12-25 12-27

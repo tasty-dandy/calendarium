@@ -1,0 +1,9 @@
+# source: https://www.gov.cn/zhengce/content/202411/content_6986380.htm (State Council decree 795: text of the Measures on national festivals and memorial days, in force 2025-01-01)
+# read: direct
+# note: the decree fixes the festivals; the dates of all years are derived from it. 2 May and Lunar New Year's Eve are added from 2025.
+# note: article 6 gives a day in lieu on a working day when a festival falls on a Saturday or Sunday, and article 7 lets the government regroup days off with worked weekends: both are set by a yearly notice, so neither is modelled. The Sunday or Saturday itself is listed.
+# note: women's, youth, children's and army days (article 3) are half days for a part of the citizens: not listed. Holidays of the autonomous regions (article 4) are not listed: Guangxi gives two days for the 3rd of the 3rd lunar month, on dates notified each year.
+2024: 01-01 02-10 02-11 02-12 04-04 05-01 06-10 09-17 10-01 10-02 10-03
+2025: 01-01 01-28 01-29 01-30 01-31 04-04 05-01 05-02 05-31 10-01 10-02 10-03 10-06
+2026: 01-01 02-16 02-17 02-18 02-19 04-05 05-01 05-02 06-19 09-25 10-01 10-02 10-03
+2027: 01-01 02-05 02-06 02-07 02-08 04-05 05-01 05-02 06-09 09-15 10-01 10-02 10-03

@@ -1,0 +1,12 @@
+# source: https://www.retsinformation.dk/eli/lta/2023/214 (law 214 of 6 March 2023; its section 7 lists the public holidays in the Shops Act)
+# read: direct
+# optional: https://www.retsinformation.dk/api/pdf/234455 "Der er fastsat særlige løn- og ansættelsesvilkår på helligdage [...] i mange kollektive overenskomster, ligesom det er almindeligt at aftale særlige vilkår på helligdage mellem arbejdsgiver og lønmodtager [...] Det kan fx være vilkår om fri på helligdage"
+# note: that text is the government's description of the law in force (bill L 13, 2.1.1): days off come from collective agreements, contracts and custom. The Shops Act does close most shops on these days.
+# note: Great Prayer Day was abolished from 1 January 2024 (order 270 of 7 March 2023, https://www.retsinformation.dk/eli/lta/2023/270).
+# note: Constitution Day and Christmas Eve only close the shops; they are not public holidays.
+# note: all dates are derived from the law, not from a published calendar.
+2023: 01-01? 04-06? 04-07? 04-09? 04-10? 05-05? 05-18? 05-28? 05-29? 12-25? 12-26?
+2024: 01-01? 03-28? 03-29? 03-31? 04-01? 05-09? 05-19? 05-20? 12-25? 12-26?
+2025: 01-01? 04-17? 04-18? 04-20? 04-21? 05-29? 06-08? 06-09? 12-25? 12-26?
+2026: 01-01? 04-02? 04-03? 04-05? 04-06? 05-14? 05-24? 05-25? 12-25? 12-26?
+2027: 01-01? 03-25? 03-26? 03-28? 03-29? 05-06? 05-16? 05-17? 12-25? 12-26?

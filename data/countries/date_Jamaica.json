@@ -3,6 +3,7 @@
   "Country": "Jamaica",
   "Culture": "en-JM",
   "Calendar": "Gregorian",
+  "Url": "https://jis.gov.jm/information/get-the-facts/jamaican-public-holidays-2017/",
   "Regions": [],
   "Periods": [
     {
@@ -10,36 +11,66 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Ash Wednesday",
       "RuleDate": "([EASTER]) - 46",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ash Wednesday" },
+        { "Language": "French", "Name": "Mercredi des Cendres" },
+        { "Language": "Spanish", "Name": "Miércoles de Ceniza" },
+        { "Language": "German", "Name": "Aschermittwoch" },
+        { "Language": "Italian", "Name": "Mercoledì delle Ceneri" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-23",
-      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -47,7 +78,13 @@
       "RuleDate": "8-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Emancipation Day" },
+        { "Language": "French", "Name": "Jour de l'émancipation" },
+        { "Language": "Spanish", "Name": "Día de la Emancipación" },
+        { "Language": "German", "Name": "Tag der Emanzipation" },
+        { "Language": "Italian", "Name": "Giorno dell'emancipazione" }
+      ],
       "Tags": []
     },
     {
@@ -55,14 +92,26 @@
       "RuleDate": "8-6",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Heroes Day",
       "RuleDate": "(10-15) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Heroes Day" },
+        { "Language": "French", "Name": "Jour des héros nationaux" },
+        { "Language": "Spanish", "Name": "Día de los Héroes Nacionales" },
+        { "Language": "German", "Name": "Tag der Nationalhelden" },
+        { "Language": "Italian", "Name": "Giorno degli eroi nazionali" }
+      ],
       "Tags": [
         "third Monday of October"
       ]
@@ -72,7 +121,13 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -80,7 +135,13 @@
       "RuleDate": "12-26",
       "RuleObserved": "? SUNDAY : >> MONDAY ; ? MONDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     }
   ]

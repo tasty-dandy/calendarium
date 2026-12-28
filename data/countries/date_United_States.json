@@ -11,14 +11,28 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SATURDAY : << FRIDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Martin Luther King Jr. Day",
       "RuleDate": "(1-15) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Martin Luther King Jr. Day" },
+        { "Language": "French", "Name": "Jour de Martin Luther King" },
+        { "Language": "Spanish", "Name": "Día de Martin Luther King" },
+        { "Language": "German", "Name": "Martin-Luther-King-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Martin Luther King" }
+      ],
       "Tags": [
         "third Monday of January"
       ]
@@ -27,7 +41,14 @@
       "Name": "Washington's Birthday",
       "RuleDate": "(2-15) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Washington's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de George Washington" },
+        { "Language": "Spanish", "Name": "Natalicio de George Washington" },
+        { "Language": "German", "Name": "Geburtstag von George Washington" },
+        { "Language": "Italian", "Name": "Anniversario della nascita di George Washington" }
+      ],
       "Tags": [
         "third Monday of February; commonly called Presidents' Day"
       ]
@@ -36,7 +57,14 @@
       "Name": "Memorial Day",
       "RuleDate": "(5-31) << MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Memorial Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día de los Caídos" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno della memoria" }
+      ],
       "Tags": [
         "last Monday of May"
       ]
@@ -46,7 +74,14 @@
       "RuleDate": "6-19",
       "RuleObserved": "? SATURDAY : << FRIDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Juneteenth National Independence Day" },
+        { "Language": "French", "Name": "Juneteenth, fin de l'esclavage" },
+        { "Language": "Spanish", "Name": "Juneteenth, fin de la esclavitud" },
+        { "Language": "German", "Name": "Juneteenth, Ende der Sklaverei" },
+        { "Language": "Italian", "Name": "Juneteenth, fine della schiavitù" }
+      ],
       "Tags": [
         "federal holiday since 2021"
       ],
@@ -57,14 +92,28 @@
       "RuleDate": "7-4",
       "RuleObserved": "? SATURDAY : << FRIDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labor Day",
       "RuleDate": "(9-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": [
         "first Monday of September"
       ]
@@ -73,7 +122,14 @@
       "Name": "Columbus Day",
       "RuleDate": "(10-8) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Columbus Day" },
+        { "Language": "French", "Name": "Jour de Christophe Colomb" },
+        { "Language": "Spanish", "Name": "Día de Cristóbal Colón" },
+        { "Language": "German", "Name": "Kolumbustag" },
+        { "Language": "Italian", "Name": "Giorno di Colombo" }
+      ],
       "Tags": [
         "second Monday of October"
       ]
@@ -83,14 +139,28 @@
       "RuleDate": "11-11",
       "RuleObserved": "? SATURDAY : << FRIDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Veterans Day" },
+        { "Language": "French", "Name": "Jour des anciens combattants" },
+        { "Language": "Spanish", "Name": "Día de los Veteranos" },
+        { "Language": "German", "Name": "Tag der Veteranen" },
+        { "Language": "Italian", "Name": "Giorno dei veterani" }
+      ],
       "Tags": []
     },
     {
       "Name": "Thanksgiving Day",
       "RuleDate": "(11-22) >> THURSDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Thanksgiving Day" },
+        { "Language": "French", "Name": "Action de grâce" },
+        { "Language": "Spanish", "Name": "Acción de Gracias" },
+        { "Language": "German", "Name": "Erntedankfest" },
+        { "Language": "Italian", "Name": "Festa del Ringraziamento" }
+      ],
       "Tags": [
         "fourth Thursday of November"
       ]
@@ -100,7 +170,14 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SATURDAY : << FRIDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     }
   ]

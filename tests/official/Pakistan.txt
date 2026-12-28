@@ -1,0 +1,9 @@
+# source: https://cabinet.gov.pk/Detail/OTE2ODBiYmItZmI0MS00NDAwLWE5NGUtYmE1MGVjYzllMzAz (Cabinet Division, public and optional holidays, with the notification of each feast)
+# read: search
+# note: seen in Cabinet Division notifications: Kashmir Day, Eid-ul-Azha, Ashura, Eid Milad-un-Nabi and Iqbal Day 2026; Kashmir Day, Eid-ul-Fitr, Eid-ul-Azha (four days, 6-9 June), Ashura and Eid Milad-un-Nabi 2025. The fixed days come from the yearly circular as reported by the press.
+# note: Eid-ul-Fitr 2026 had two days only, 20-21 March (notification reported by Dawn, https://www.dawn.com/news/1982359).
+# note: Eid-ul-Azha 2026 was given from 26 to 28 May, so its last day is also Youm-e-Takbeer; the tolerance covers the feast, computed one day later.
+# note: Iqbal Day was restored in 2022 and Youm-e-Takbeer added in 2024 by notification; 8 February 2024 was a public holiday for the election (Election Commission). No full official list was seen for 2021-2024, so these years are left out; the 2027 circular was not found.
+# note: bank holidays (1 January, 1 Ramadan, 1 July) and the optional holidays of civil servants are not counted.
+2025: 02-05 03-23 ~03-31 ~04-01 ~04-02 05-01 05-28 ~06-06 ~06-07 ~06-08 ~06-09 ~07-05 ~07-06 08-14 ~09-06 11-09 12-25
+2026: 02-05 ~03-20 ~03-21 03-23 05-01 ~05-26 ~05-27 ~05-28 ~06-25 ~06-26 08-14 ~08-26 11-09 12-25

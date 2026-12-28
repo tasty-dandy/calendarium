@@ -3,7 +3,7 @@
   "Country": "Brazil",
   "Culture": "pt-BR",
   "Calendar": "Gregorian",
-  "Url": "https://www.gov.br/",
+  "Url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026",
   "Regions": [],
   "Periods": [
     {
@@ -11,10 +11,12 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Confraternização Universal"
-        }
+        { "Language": "Portuguese", "Name": "Confraternização Universal" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -23,10 +25,12 @@
       "RuleDate": "([EASTER]) - 48",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Carnaval"
-        }
+        { "Language": "Portuguese", "Name": "Carnaval" },
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Lunes de Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
       ],
       "Tags": [
         "ponto facultativo; holiday in several states"
@@ -37,10 +41,12 @@
       "RuleDate": "([EASTER]) - 47",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Carnaval"
-        }
+        { "Language": "Portuguese", "Name": "Carnaval" },
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Martes de Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
       ],
       "Tags": [
         "ponto facultativo; holiday in several states"
@@ -51,10 +57,12 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Sexta-feira Santa"
-        }
+        { "Language": "Portuguese", "Name": "Sexta-feira Santa" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -63,10 +71,12 @@
       "RuleDate": "4-21",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Tiradentes"
-        }
+        { "Language": "Portuguese", "Name": "Tiradentes" },
+        { "Language": "English", "Name": "Tiradentes" },
+        { "Language": "French", "Name": "Jour de Tiradentes" },
+        { "Language": "Spanish", "Name": "Día de Tiradentes" },
+        { "Language": "German", "Name": "Tiradentes-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Tiradentes" }
       ],
       "Tags": []
     },
@@ -75,10 +85,12 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia do Trabalhador"
-        }
+        { "Language": "Portuguese", "Name": "Dia do Trabalhador" },
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -87,10 +99,12 @@
       "RuleDate": "([EASTER]) + 60",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Corpus Christi"
-        }
+        { "Language": "Portuguese", "Name": "Corpus Christi" },
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
       ],
       "Tags": [
         "ponto facultativo; holiday in many cities"
@@ -101,10 +115,12 @@
       "RuleDate": "9-7",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Independência do Brasil"
-        }
+        { "Language": "Portuguese", "Name": "Independência do Brasil" },
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -113,10 +129,12 @@
       "RuleDate": "10-12",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Nossa Senhora Aparecida"
-        }
+        { "Language": "Portuguese", "Name": "Nossa Senhora Aparecida" },
+        { "Language": "English", "Name": "Our Lady of Aparecida" },
+        { "Language": "French", "Name": "Notre-Dame d'Aparecida" },
+        { "Language": "Spanish", "Name": "Nuestra Señora Aparecida" },
+        { "Language": "German", "Name": "Unsere Liebe Frau von Aparecida" },
+        { "Language": "Italian", "Name": "Nostra Signora di Aparecida" }
       ],
       "Tags": []
     },
@@ -125,10 +143,12 @@
       "RuleDate": "11-2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Finados"
-        }
+        { "Language": "Portuguese", "Name": "Finados" },
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
       ],
       "Tags": []
     },
@@ -137,10 +157,12 @@
       "RuleDate": "11-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Proclamação da República"
-        }
+        { "Language": "Portuguese", "Name": "Proclamação da República" },
+        { "Language": "English", "Name": "Republic Proclamation Day" },
+        { "Language": "French", "Name": "Proclamation de la République" },
+        { "Language": "Spanish", "Name": "Proclamación de la República" },
+        { "Language": "German", "Name": "Tag der Ausrufung der Republik" },
+        { "Language": "Italian", "Name": "Proclamazione della Repubblica" }
       ],
       "Tags": []
     },
@@ -149,10 +171,12 @@
       "RuleDate": "11-20",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia da Consciência Negra"
-        }
+        { "Language": "Portuguese", "Name": "Dia da Consciência Negra" },
+        { "Language": "English", "Name": "Black Consciousness Day" },
+        { "Language": "French", "Name": "Jour de la conscience noire" },
+        { "Language": "Spanish", "Name": "Día de la Conciencia Negra" },
+        { "Language": "German", "Name": "Tag des schwarzen Bewusstseins" },
+        { "Language": "Italian", "Name": "Giornata della coscienza nera" }
       ],
       "Tags": [
         "national holiday since 2024"
@@ -164,12 +188,303 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Natal"
-        }
+        { "Language": "Portuguese", "Name": "Natal" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2028,
+      "YearEnd": 2028
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2030,
+      "YearEnd": 2030
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2034,
+      "YearEnd": 2034
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2036,
+      "YearEnd": 2036
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2038,
+      "YearEnd": 2038
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2042,
+      "YearEnd": 2042
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2044,
+      "YearEnd": 2044
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2046,
+      "YearEnd": 2046
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2048,
+      "YearEnd": 2048
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(10-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2050,
+      "YearEnd": 2050
+    },
+    {
+      "Name": "Election Day, Second Round",
+      "RuleDate": "10-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day, Second Round" },
+        { "Language": "French", "Name": "Second tour des élections" },
+        { "Language": "Spanish", "Name": "Segunda vuelta de las elecciones" },
+        { "Language": "German", "Name": "Stichwahl" },
+        { "Language": "Italian", "Name": "Secondo turno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Election Day, Second Round",
+      "RuleDate": "10-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day, Second Round" },
+        { "Language": "French", "Name": "Second tour des élections" },
+        { "Language": "Spanish", "Name": "Segunda vuelta de las elecciones" },
+        { "Language": "German", "Name": "Stichwahl" },
+        { "Language": "Italian", "Name": "Secondo turno delle elezioni" }
+      ],
+      "Tags": [
+        "Código Eleitoral, art. 380"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

@@ -9,143 +9,268 @@
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
+      "Tags": [
+        "no longer a holiday since the law of 18 December 1990 n.152"
+      ]
     },
     {
       "Name": "Corpus Christi",
       "RuleDate": "([EASTER]) + 60",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Epiphany",
       "RuleDate": "1-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
+      ],
       "Tags": []
     },
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
+      "Tags": [
+        "no longer a holiday since the law of 18 December 1990 n.152"
+      ]
     },
     {
       "Name": "St. Stephen's Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Stephen's Day" },
+        { "Language": "French", "Name": "Saint-Étienne" },
+        { "Language": "Spanish", "Name": "San Esteban" },
+        { "Language": "German", "Name": "Stephanstag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Anniversary of St. Agatha and Liberation of San Marino",
       "RuleDate": "2-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Anniversary of St. Agatha and Liberation of San Marino" },
+        { "Language": "French", "Name": "Sainte-Agathe et libération de Saint-Marin" },
+        { "Language": "Spanish", "Name": "Santa Águeda y liberación de San Marino" },
+        { "Language": "German", "Name": "Heilige Agatha und Befreiung San Marinos" },
+        { "Language": "Italian", "Name": "Festa di Sant'Agata e della Liberazione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Anniversary of the Arengo",
       "RuleDate": "3-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Anniversary of the Arengo" },
+        { "Language": "French", "Name": "Anniversaire de l'Arengo" },
+        { "Language": "Spanish", "Name": "Aniversario del Arengo" },
+        { "Language": "German", "Name": "Jahrestag des Arengo" },
+        { "Language": "Italian", "Name": "Anniversario dell'Arengo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Investiture of the Captains-Regent",
       "RuleDate": "10-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Investiture of the Captains-Regent" },
+        { "Language": "French", "Name": "Investiture des capitaines-régents" },
+        { "Language": "Spanish", "Name": "Investidura de los capitanes regentes" },
+        { "Language": "German", "Name": "Amtseinführung der Regierenden Kapitäne" },
+        { "Language": "Italian", "Name": "Ingresso degli Ecc.mi Capitani Reggenti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Investiture of the Captains-Regent",
       "RuleDate": "04-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Investiture of the Captains-Regent" },
+        { "Language": "French", "Name": "Investiture des capitaines-régents" },
+        { "Language": "Spanish", "Name": "Investidura de los capitanes regentes" },
+        { "Language": "German", "Name": "Amtseinführung der Regierenden Kapitäne" },
+        { "Language": "Italian", "Name": "Ingresso degli Ecc.mi Capitani Reggenti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Liberation Day",
       "RuleDate": "7-28",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Anniversario della caduta del fascismo e festa della libertà" }
+      ],
       "Tags": []
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Anniversary of the Foundation of San Marino",
       "RuleDate": "9-3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Anniversary of the Foundation of San Marino" },
+        { "Language": "French", "Name": "Saint-Marin et fondation de la République" },
+        { "Language": "Spanish", "Name": "San Marino y fundación de la República" },
+        { "Language": "German", "Name": "Heiliger Marinus und Gründung der Republik" },
+        { "Language": "Italian", "Name": "Festa di San Marino e fondazione della Repubblica" }
+      ],
       "Tags": []
     }
   ],
   "Culture": "it-SM",
-  "Calendar": "Gregorian"
+  "Calendar": "Gregorian",
+  "Url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021104.html"
 }

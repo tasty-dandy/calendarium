@@ -1,0 +1,8 @@
+# source: https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021104.html (Law 152 of 18 December 1990, calendar of holidays)
+# read: direct
+# note: article 3 of the law ended the holidays of 24 and 31 December.
+# note: Easter Sunday is written because the law makes every Sunday a holiday.
+# note: derived from the law; the school calendars (delegated decrees 25/2025 and 30/2026) give the same dates from September 2025 to July 2027.
+2025: 01-01 01-06 02-05 03-25 04-01 04-20 04-21 05-01 06-19 07-28 08-15 09-03 10-01 11-01 11-02 12-08 12-25 12-26
+2026: 01-01 01-06 02-05 03-25 04-01 04-05 04-06 05-01 06-04 07-28 08-15 09-03 10-01 11-01 11-02 12-08 12-25 12-26
+2027: 01-01 01-06 02-05 03-25 03-28 03-29 04-01 05-01 05-27 07-28 08-15 09-03 10-01 11-01 11-02 12-08 12-25 12-26

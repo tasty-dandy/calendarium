@@ -3,14 +3,362 @@
   "Country": "New_Zealand",
   "Culture": "en-NZ",
   "Calendar": "Gregorian",
-  "Regions": [],
+  "Url": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+  "Regions": [
+    {
+      "Key": "AUK",
+      "Periods": [
+        {
+          "Name": "Auckland Anniversary Day",
+          "RuleDate": "(1-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Auckland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Auckland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Auckland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Auckland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Auckland)" }
+          ],
+          "Tags": [
+            "Monday nearest to 29 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "BOP",
+      "Periods": [
+        {
+          "Name": "Auckland Anniversary Day",
+          "RuleDate": "(1-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Auckland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Auckland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Auckland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Auckland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Auckland)" }
+          ],
+          "Tags": [
+            "Monday nearest to 29 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "CAN",
+      "Periods": [
+        {
+          "Name": "Canterbury Anniversary Day",
+          "RuleDate": "((11-1) >> TUESDAY) + 10",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canterbury Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Canterbury)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Canterbury)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Canterbury)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Canterbury)" }
+          ],
+          "Tags": [
+            "second Friday after the first Tuesday of November; South Canterbury: fourth Monday of September"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "CIT",
+      "Periods": [
+        {
+          "Name": "Chatham Islands Anniversary Day",
+          "RuleDate": "(11-27) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Chatham Islands Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Chatham Islands)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Chatham Islands)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Chatham Islands)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Chatham Islands)" }
+          ],
+          "Tags": [
+            "Monday nearest to 30 November"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "GIS",
+      "Periods": [
+        {
+          "Name": "Auckland Anniversary Day",
+          "RuleDate": "(1-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Auckland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Auckland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Auckland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Auckland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Auckland)" }
+          ],
+          "Tags": [
+            "Monday nearest to 29 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "HKB",
+      "Periods": [
+        {
+          "Name": "Hawke's Bay Anniversary Day",
+          "RuleDate": "((10-22) >> MONDAY) - 3",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Hawke's Bay Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Hawke's Bay)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Hawke's Bay)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Hawke's Bay)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Hawke's Bay)" }
+          ],
+          "Tags": [
+            "Friday before Labour Day"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "MBH",
+      "Periods": [
+        {
+          "Name": "Marlborough Anniversary Day",
+          "RuleDate": "((10-22) >> MONDAY) + 7",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Marlborough Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Marlborough)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Marlborough)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Marlborough)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Marlborough)" }
+          ],
+          "Tags": [
+            "first Monday after Labour Day"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "MWT",
+      "Periods": [
+        {
+          "Name": "Wellington Anniversary Day",
+          "RuleDate": "(1-19) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Wellington Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Wellington)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Wellington)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Wellington)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Wellington)" }
+          ],
+          "Tags": [
+            "Monday nearest to 22 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NSN",
+      "Periods": [
+        {
+          "Name": "Nelson Anniversary Day",
+          "RuleDate": "(1-29) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Nelson Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Nelson)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Nelson)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Nelson)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Nelson)" }
+          ],
+          "Tags": [
+            "Monday nearest to 1 February"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NTL",
+      "Periods": [
+        {
+          "Name": "Auckland Anniversary Day",
+          "RuleDate": "(1-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Auckland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Auckland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Auckland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Auckland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Auckland)" }
+          ],
+          "Tags": [
+            "Monday nearest to 29 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "OTA",
+      "Periods": [
+        {
+          "Name": "Otago Anniversary Day",
+          "RuleDate": "(3-20) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Otago Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Otago)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Otago)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Otago)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Otago)" }
+          ],
+          "Tags": [
+            "Monday nearest to 23 March"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "STL",
+      "Periods": [
+        {
+          "Name": "Southland Anniversary Day",
+          "RuleDate": "([EASTER]) + 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Southland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Southland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Southland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Southland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Southland)" }
+          ],
+          "Tags": [
+            "Easter Tuesday"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "TAS",
+      "Periods": [
+        {
+          "Name": "Nelson Anniversary Day",
+          "RuleDate": "(1-29) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Nelson Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Nelson)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Nelson)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Nelson)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Nelson)" }
+          ],
+          "Tags": [
+            "Monday nearest to 1 February"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "TKI",
+      "Periods": [
+        {
+          "Name": "Taranaki Anniversary Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Taranaki Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Taranaki)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Taranaki)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Taranaki)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Taranaki)" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "WGN",
+      "Periods": [
+        {
+          "Name": "Wellington Anniversary Day",
+          "RuleDate": "(1-19) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Wellington Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Wellington)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Wellington)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Wellington)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Wellington)" }
+          ],
+          "Tags": [
+            "Monday nearest to 22 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "WKO",
+      "Periods": [
+        {
+          "Name": "Auckland Anniversary Day",
+          "RuleDate": "(1-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Auckland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Auckland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Auckland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Auckland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Auckland)" }
+          ],
+          "Tags": [
+            "Monday nearest to 29 January"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "WTC",
+      "Periods": [
+        {
+          "Name": "Westland Anniversary Day",
+          "RuleDate": "(11-28) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Westland Anniversary Day" },
+            { "Language": "French", "Name": "Fête provinciale (Westland)" },
+            { "Language": "Spanish", "Name": "Fiesta provincial (Westland)" },
+            { "Language": "German", "Name": "Provinzfeiertag (Westland)" },
+            { "Language": "Italian", "Name": "Festa provinciale (Westland)" }
+          ],
+          "Tags": [
+            "Monday nearest to 1 December"
+          ]
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,7 +366,13 @@
       "RuleDate": "1-2",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day after New Year's Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": []
     },
     {
@@ -26,7 +380,13 @@
       "RuleDate": "2-6",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Waitangi Day" },
+        { "Language": "French", "Name": "Jour de Waitangi" },
+        { "Language": "Spanish", "Name": "Día de Waitangi" },
+        { "Language": "German", "Name": "Waitangi-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Waitangi" }
+      ],
       "Tags": [
         "Mondayised since 2014"
       ]
@@ -35,14 +395,26 @@
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
@@ -50,7 +422,13 @@
       "RuleDate": "4-25",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Anzac Day" },
+        { "Language": "French", "Name": "Jour de l'ANZAC" },
+        { "Language": "Spanish", "Name": "Día del ANZAC" },
+        { "Language": "German", "Name": "ANZAC-Tag" },
+        { "Language": "Italian", "Name": "Giorno dell'ANZAC" }
+      ],
       "Tags": [
         "Mondayised since 2014"
       ]
@@ -59,7 +437,13 @@
       "Name": "King's Birthday",
       "RuleDate": "(6-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "King's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du Roi" },
+        { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+        { "Language": "German", "Name": "Geburtstag des Königs" },
+        { "Language": "Italian", "Name": "Compleanno del re" }
+      ],
       "Tags": [
         "first Monday of June"
       ]
@@ -68,7 +452,13 @@
       "Name": "Matariki",
       "RuleDate": "[MATARIKI]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Matariki" },
+        { "Language": "French", "Name": "Matariki, Nouvel An maori" },
+        { "Language": "Spanish", "Name": "Matariki, Año Nuevo maorí" },
+        { "Language": "German", "Name": "Matariki, Neujahrsfest der Māori" },
+        { "Language": "Italian", "Name": "Matariki, Capodanno maori" }
+      ],
       "Tags": [
         "gazetted dates; table encoded through 2030"
       ],
@@ -79,7 +469,13 @@
       "Name": "Labour Day",
       "RuleDate": "(10-22) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": [
         "fourth Monday of October"
       ]
@@ -89,7 +485,13 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -97,8 +499,31 @@
       "RuleDate": "12-26",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Queen Elizabeth II Memorial Day",
+      "RuleDate": "9-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Queen Elizabeth II Memorial Day" },
+        { "Language": "French", "Name": "Hommage à la reine Élisabeth II" },
+        { "Language": "Spanish", "Name": "Homenaje a la reina Isabel II" },
+        { "Language": "German", "Name": "Gedenktag für Königin Elisabeth II." },
+        { "Language": "Italian", "Name": "Commemorazione della regina Elisabetta II" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
     }
   ]
 }

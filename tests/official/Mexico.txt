@@ -1,0 +1,12 @@
+# source: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf (federal labour law, art. 74)
+# source: https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf (electoral law, art. 22: the day of ordinary federal elections is non-working in the whole country)
+# read: direct
+# note: all years are derived from the laws. The extraordinary judicial election of 1 June 2025 and ordinary local elections are not listed.
+# note: 1 October is a holiday every six years, when the president takes office (2024, 2030).
+2021: 01-01 02-01 03-15 05-01 06-06 09-16 11-15 12-25
+2023: 01-01 02-06 03-20 05-01 09-16 11-20 12-25
+2024: 01-01 02-05 03-18 05-01 06-02 09-16 10-01 11-18 12-25
+2025: 01-01 02-03 03-17 05-01 09-16 11-17 12-25
+2026: 01-01 02-02 03-16 05-01 09-16 11-16 12-25
+2027: 01-01 02-01 03-15 05-01 06-06 09-16 11-15 12-25
+2030: 01-01 02-04 03-18 05-01 06-02 09-16 10-01 11-18 12-25

@@ -1,0 +1,4 @@
+# source: https://www.gov.mo/en/public-holidays/year-2027/ (public holidays of the year, Macao government)
+# read: direct
+# optional: labour law 7/2008, article 44, lists the ten mandatory holidays of private employers
+2026: 01-01 02-17 02-18 02-19 04-03? 04-04? 04-05 05-01 05-24? 06-19? 09-26 10-01 10-02? 10-18 11-02? 12-08? 12-20 12-22? 12-24? 12-25?

@@ -1,0 +1,10 @@
+# source: https://www.cysec.gov.cy/en-GB/cysec/about-us/public-holidays/ (public holidays, Securities and Exchange Commission)
+# source: https://www.visitcyprus.com/useful-info/time-working-hours-holidays/ (public holidays, Deputy Ministry of Tourism: fixed days, and movable days up to 2029)
+# read: search
+# optional: https://mlsi.gov.cy/mlsi/dlr/dlr.nsf/All/1FB2DB4D3B402584C22586E10038357B?OpenDocument= "Public holidays are regulated by agreements between employers and employees or by collective agreements, except for employees in shops, catering services/establishments and hotels for which paid holidays are set in the relevant laws."
+# note: in shops, catering and hotels the law does impose paid holidays; everywhere else it does not, hence every day is optional.
+# note: 24 December is in both official lists, although the banks are open. Easter Tuesday is a bank holiday only. Easter Sunday is not in the lists.
+# note: the movable dates of 2025, 2026 and 2027 are published; the fixed days are the same every year.
+2025: 01-01? 01-06? 03-03? 03-25? 04-01? 04-18? 04-21? 05-01? 06-09? 08-15? 10-01? 10-28? 12-24? 12-25? 12-26?
+2026: 01-01? 01-06? 02-23? 03-25? 04-01? 04-10? 04-13? 05-01? 06-01? 08-15? 10-01? 10-28? 12-24? 12-25? 12-26?
+2027: 01-01? 01-06? 03-15? 03-25? 04-01? 04-30? 05-01? 05-03? 06-21? 08-15? 10-01? 10-28? 12-24? 12-25? 12-26?

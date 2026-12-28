@@ -1,0 +1,10 @@
+# source: https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_2026/ (Bank of Albania, official holidays and substitute days of 2026; the 2027 page is Kalendari_i_festave_zyrtare_per_vitin_2027)
+# read: direct
+# note: 2026 and 2027 are published calendars; 2024 is derived from the same rules (a holiday on a Saturday or Sunday moves to the next working day or days).
+# note: 22 November (Alphabet Day) is a holiday since 2024: vote of parliament of February 2024, reported by the state news agency ata.gov.al (seen in search results; law number not found).
+# note: 1 May and Orthodox Easter fall on 1 and 2 May in 2021, 2027 and 2032: the days off are Monday and Tuesday.
+# note: 2023 and 2025 are left out: the computed Eid is one day late and falls on a Saturday, so its substitute day is three days off.
+# note: 3 January 2025 is not in the data: a rest day for the staff of the state administration only, to be worked back.
+2024: 01-01 01-02 03-14 03-22 04-01 ~04-10 05-01 05-06 ~06-17 09-05 11-22 11-28 11-29 12-09 12-25
+2026: 01-01 01-02 03-16 ~03-20 03-23 04-06 04-13 05-01 ~05-27 09-07 11-23 11-30 12-01 12-08 12-25
+2027: 01-01 01-04 ~03-09 03-15 03-22 03-29 05-03 05-04 ~05-17 09-06 11-22 11-29 11-30 12-08 12-27

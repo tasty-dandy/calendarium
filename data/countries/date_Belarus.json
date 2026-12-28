@@ -3,20 +3,33 @@
   "Country": "Belarus",
   "Culture": "be-BY",
   "Calendar": "Gregorian",
+  "Url": "https://pravo.by/document/?guid=3871&p0=P39800157",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year 2nd Day",
       "RuleDate": "1-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year 2nd Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": [
         "public holiday since 2020"
       ],
@@ -26,56 +39,104 @@
       "Name": "Orthodox Christmas",
       "RuleDate": "1-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas" },
+        { "Language": "French", "Name": "Noël orthodoxe" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale ortodosso" }
+      ],
       "Tags": []
     },
     {
       "Name": "International Women's Day",
       "RuleDate": "3-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
       "Tags": []
     },
     {
       "Name": "Radunitsa",
       "RuleDate": "([ORTHODOX_EASTER]) + 9",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Radunitsa" },
+        { "Language": "French", "Name": "Radonitsa, jour des morts" },
+        { "Language": "Spanish", "Name": "Rádonitsa, día de los difuntos" },
+        { "Language": "German", "Name": "Radoniza, Totengedenktag" },
+        { "Language": "Italian", "Name": "Radonica, giorno dei defunti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Victory Day",
       "RuleDate": "5-9",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "7-3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "October Revolution Day",
       "RuleDate": "11-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "October Revolution Day" },
+        { "Language": "French", "Name": "Révolution d'octobre" },
+        { "Language": "Spanish", "Name": "Revolución de Octubre" },
+        { "Language": "German", "Name": "Tag der Oktoberrevolution" },
+        { "Language": "Italian", "Name": "Rivoluzione di ottobre" }
+      ],
       "Tags": []
     },
     {
       "Name": "Catholic Christmas",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Catholic Christmas" },
+        { "Language": "French", "Name": "Noël catholique" },
+        { "Language": "Spanish", "Name": "Navidad católica" },
+        { "Language": "German", "Name": "Katholisches Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale cattolico" }
+      ],
       "Tags": []
     }
   ]

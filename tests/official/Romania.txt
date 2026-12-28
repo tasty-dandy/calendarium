@@ -1,0 +1,10 @@
+# source: https://legislatie.just.ro/public/detaliidocument/128647 (Labour Code, article 139)
+# source: https://reges.inspectiamuncii.ro/informatii-utile/codul-muncii/ (labour inspectorate, present text with 6 and 7 January, added by law 52/2023)
+# read: search
+# note: derived from the law. A holiday on a weekend is not moved. Bridge days given to the public sector are not listed.
+# note: employees of another religion take Good Friday, Easter and Whitsun at the dates of their own church; the Orthodox dates are used.
+2023: 01-01 01-02 01-24 04-14 04-16 04-17 05-01 06-01 06-04 06-05 08-15 11-30 12-01 12-25 12-26
+2024: 01-01 01-02 01-06 01-07 01-24 05-01 05-03 05-05 05-06 06-01 06-23 06-24 08-15 11-30 12-01 12-25 12-26
+2025: 01-01 01-02 01-06 01-07 01-24 04-18 04-20 04-21 05-01 06-01 06-08 06-09 08-15 11-30 12-01 12-25 12-26
+2026: 01-01 01-02 01-06 01-07 01-24 04-10 04-12 04-13 05-01 05-31 06-01 08-15 11-30 12-01 12-25 12-26
+2027: 01-01 01-02 01-06 01-07 01-24 04-30 05-01 05-02 05-03 06-01 06-20 06-21 08-15 11-30 12-01 12-25 12-26

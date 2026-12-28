@@ -1,0 +1,9 @@
+# source: https://www.mpppst.gob.ve/mpppstweb/wp-content/uploads/2014/03/LEY_ORGANICA_DEL_TRABAJO_LOS_TRABAJADORES_Y_LAS_TRABAJADORAS.pdf (labour law LOTTT, art. 184)
+# read: search
+# note: all years are derived from the law, which lists 24, 25 and 31 December, plus the days declared by the government.
+# note: 19 and 20 October 2025: decree 5.170, public and private sectors. 18 March 2026: announced as a non-working day for all except essential services; the gazette text was not found.
+# note: up to three days a year can be declared by the government; none is known for 2027. Holy Week days given to the public sector only are not listed.
+2024: 01-01 02-12 02-13 03-28 03-29 04-19 05-01 06-24 07-05 07-24 10-12 12-24 12-25 12-31
+2025: 01-01 03-03 03-04 04-17 04-18 04-19 05-01 06-24 07-05 07-24 10-12 10-19 10-20 12-24 12-25 12-31
+2026: 01-01 02-16 02-17 03-18 04-02 04-03 04-19 05-01 06-24 07-05 07-24 10-12 12-24 12-25 12-31
+2027: 01-01 02-08 02-09 03-25 03-26 04-19 05-01 06-24 07-05 07-24 10-12 12-24 12-25 12-31

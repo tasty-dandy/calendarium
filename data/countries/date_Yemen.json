@@ -3,41 +3,77 @@
   "Country": "Yemen",
   "Culture": "ar-YE",
   "Calendar": "Gregorian",
+  "Url": "https://yemen-nic.info/db/laws_ye/detail.php?ID=11675",
   "Regions": [],
   "Periods": [
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Unity Day",
       "RuleDate": "5-22",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Unity Day" },
+        { "Language": "French", "Name": "Jour de l'unité" },
+        { "Language": "Spanish", "Name": "Día de la Unidad" },
+        { "Language": "German", "Name": "Tag der Einheit" },
+        { "Language": "Italian", "Name": "Giorno dell'unità" }
+      ],
       "Tags": []
     },
     {
       "Name": "Revolution Day",
       "RuleDate": "9-26",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day" },
+        { "Language": "French", "Name": "Jour de la Révolution" },
+        { "Language": "Spanish", "Name": "Día de la Revolución" },
+        { "Language": "German", "Name": "Tag der Revolution" },
+        { "Language": "Italian", "Name": "Giorno della rivoluzione" }
+      ],
       "Tags": []
     },
     {
       "Name": "October Revolution Day",
       "RuleDate": "10-14",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "October Revolution Day" },
+        { "Language": "French", "Name": "Révolution d'octobre" },
+        { "Language": "Spanish", "Name": "Revolución de Octubre" },
+        { "Language": "German", "Name": "Tag der Oktoberrevolution" },
+        { "Language": "Italian", "Name": "Rivoluzione di ottobre" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "11-30",
+      "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -45,7 +81,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -53,9 +95,48 @@
     {
       "Name": "Prophet's Birthday",
       "RuleDate": "3-12",
+      "Free": false,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day",
+        "celebrated without a day off (law 2 of 2000)"
+      ]
+    },
+    {
+      "Name": "Eid al-Fitr Eve (29 Ramadan)",
+      "RuleDate": "9-29",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr Eve (29 Ramadan)" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Fitr (29 ramadan)" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Fitr (29 de ramadán)" },
+        { "Language": "German", "Name": "Vorabend des Fastenbrechens (29. Ramadan)" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Fitr (29 ramadan)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ]
+    },
+    {
+      "Name": "Eid al-Fitr Eve (30 Ramadan)",
+      "RuleDate": "(9-29) + 1",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr Eve (30 Ramadan)" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Fitr (30 ramadan)" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Fitr (30 de ramadán)" },
+        { "Language": "German", "Name": "Vorabend des Fastenbrechens (30. Ramadan)" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Fitr (30 ramadan)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -65,7 +146,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -75,7 +162,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -85,7 +178,13 @@
       "RuleDate": "10-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -95,7 +194,13 @@
       "RuleDate": "12-9",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Arafat Day" },
+        { "Language": "French", "Name": "Jour d'Arafat" },
+        { "Language": "Spanish", "Name": "Día de Arafat" },
+        { "Language": "German", "Name": "Arafat-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Arafat" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -105,7 +210,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -115,7 +226,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -125,7 +242,29 @@
       "RuleDate": "12-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ]
+    },
+    {
+      "Name": "Eid al-Adha 4th Day",
+      "RuleDate": "12-13",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 4th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (4e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (4.º día)" },
+        { "Language": "German", "Name": "Opferfest (4. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (4º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

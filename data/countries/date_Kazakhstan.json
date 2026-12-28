@@ -3,98 +3,206 @@
   "Country": "Kazakhstan",
   "Culture": "kk-KZ",
   "Calendar": "Gregorian",
-  "Url": "https://www.gov.kz/",
+  "Url": "https://adilet.zan.kz/rus/docs/Z010000267_",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year 2nd Day",
       "RuleDate": "1-2",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year 2nd Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Christmas",
       "RuleDate": "1-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas" },
+        { "Language": "French", "Name": "Noël orthodoxe" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale ortodosso" }
+      ],
       "Tags": []
     },
     {
       "Name": "International Women's Day",
       "RuleDate": "3-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Constitution Day",
+      "RuleDate": "3-15",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
+      "Tags": [
+        "moved from 30 August by the law of 11 June 2026, in force on 1 July 2026"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Nauryz",
       "RuleDate": "3-21",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nauryz" },
+        { "Language": "French", "Name": "Norouz (Naouryz)" },
+        { "Language": "Spanish", "Name": "Noruz (Nauryz)" },
+        { "Language": "German", "Name": "Nouruz (Naurys)" },
+        { "Language": "Italian", "Name": "Nowruz (Nauryz)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Nauryz 2nd Day",
       "RuleDate": "3-22",
+      "RuleObserved": "? SATURDAY : + 2 ; ? SUNDAY : + 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nauryz 2nd Day" },
+        { "Language": "French", "Name": "Norouz (Naouryz) (2e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (Nauryz) (2.º día)" },
+        { "Language": "German", "Name": "Nouruz (Naurys) (2. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (Nauryz) (2º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Nauryz 3rd Day",
       "RuleDate": "3-23",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nauryz 3rd Day" },
+        { "Language": "French", "Name": "Norouz (Naouryz) (3e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (Nauryz) (3.º día)" },
+        { "Language": "German", "Name": "Nouruz (Naurys) (3. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (Nauryz) (3º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Unity Day",
       "RuleDate": "5-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Unity Day" },
+        { "Language": "French", "Name": "Jour de l'unité" },
+        { "Language": "Spanish", "Name": "Día de la Unidad" },
+        { "Language": "German", "Name": "Tag der Einheit" },
+        { "Language": "Italian", "Name": "Giorno dell'unità" }
+      ],
       "Tags": []
     },
     {
       "Name": "Defender of the Fatherland Day",
       "RuleDate": "5-7",
+      "RuleObserved": "? SATURDAY : + 3 ; ? SUNDAY : + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Defender of the Fatherland Day" },
+        { "Language": "French", "Name": "Jour du défenseur de la patrie" },
+        { "Language": "Spanish", "Name": "Día del Defensor de la Patria" },
+        { "Language": "German", "Name": "Tag des Verteidigers des Vaterlandes" },
+        { "Language": "Italian", "Name": "Giorno del difensore della patria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Victory Day",
       "RuleDate": "5-9",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Capital Day",
       "RuleDate": "7-6",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Capital Day" },
+        { "Language": "French", "Name": "Jour de la capitale" },
+        { "Language": "Spanish", "Name": "Día de la Capital" },
+        { "Language": "German", "Name": "Tag der Hauptstadt" },
+        { "Language": "Italian", "Name": "Giornata della capitale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Constitution Day",
       "RuleDate": "8-30",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
+      "Tags": [],
+      "YearEnd": 2025
     },
     {
       "Name": "Republic Day",
       "RuleDate": "10-25",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day" },
+        { "Language": "French", "Name": "Fête de la République" },
+        { "Language": "Spanish", "Name": "Día de la República" },
+        { "Language": "German", "Name": "Tag der Republik" },
+        { "Language": "Italian", "Name": "Festa della Repubblica" }
+      ],
       "Tags": [
         "restored in 2022"
       ],
@@ -104,7 +212,13 @@
       "Name": "First President Day",
       "RuleDate": "12-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "First President Day" },
+        { "Language": "French", "Name": "Jour du premier président" },
+        { "Language": "Spanish", "Name": "Día del Primer Presidente" },
+        { "Language": "German", "Name": "Tag des Ersten Präsidenten" },
+        { "Language": "Italian", "Name": "Giorno del primo presidente" }
+      ],
       "Tags": [
         "abolished after 2021"
       ],
@@ -114,16 +228,45 @@
     {
       "Name": "Independence Day",
       "RuleDate": "12-16",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Independence Day 2nd Day",
+      "RuleDate": "12-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day 2nd Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance (2e jour)" },
+        { "Language": "Spanish", "Name": "Día de la Independencia (2.º día)" },
+        { "Language": "German", "Name": "Unabhängigkeitstag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza (2º giorno)" }
+      ],
+      "Tags": [
+        "abolished by the law of 29 September 2022"
+      ],
+      "YearEnd": 2021
     },
     {
       "Name": "Kurban Ait",
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Kurban Ait" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

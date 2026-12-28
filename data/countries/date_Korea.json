@@ -3,13 +3,20 @@
   "Country": "Korea",
   "Culture": "ko-KR",
   "Calendar": "Gregorian",
+  "Url": "https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=74319",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,7 +25,13 @@
       "RuleObserved": "? SUNDAY : + 3",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Seollal Eve" },
+        { "Language": "French", "Name": "Veille de Seollal" },
+        { "Language": "Spanish", "Name": "Víspera de Seollal" },
+        { "Language": "German", "Name": "Vorabend von Seollal" },
+        { "Language": "Italian", "Name": "Vigilia di Seollal" }
+      ],
       "Tags": []
     },
     {
@@ -27,7 +40,13 @@
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Seollal" },
+        { "Language": "French", "Name": "Seollal, Nouvel An coréen" },
+        { "Language": "Spanish", "Name": "Seollal, Año Nuevo coreano" },
+        { "Language": "German", "Name": "Seollal, koreanisches Neujahr" },
+        { "Language": "Italian", "Name": "Seollal, Capodanno coreano" }
+      ],
       "Tags": []
     },
     {
@@ -36,16 +55,60 @@
       "RuleObserved": "? SUNDAY : + 1",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Seollal 2nd Day" },
+        { "Language": "French", "Name": "Seollal, Nouvel An coréen (2e jour)" },
+        { "Language": "Spanish", "Name": "Seollal, Año Nuevo coreano (2.º día)" },
+        { "Language": "German", "Name": "Seollal, koreanisches Neujahr (2. Tag)" },
+        { "Language": "Italian", "Name": "Seollal, Capodanno coreano (2º giorno)" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Independence Movement Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Movement Day" },
+        { "Language": "French", "Name": "Jour du mouvement d'indépendance" },
+        { "Language": "Spanish", "Name": "Día del Movimiento de Independencia" },
+        { "Language": "German", "Name": "Tag der Unabhängigkeitsbewegung" },
+        { "Language": "Italian", "Name": "Giorno del movimento d'indipendenza" }
+      ],
+      "Tags": [],
+      "YearEnd": 2021
     },
     {
       "Name": "Independence Movement Day",
       "RuleDate": "3-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Independence Movement Day" },
+        { "Language": "French", "Name": "Jour du mouvement d'indépendance" },
+        { "Language": "Spanish", "Name": "Día del Movimiento de Independencia" },
+        { "Language": "German", "Name": "Tag der Unabhängigkeitsbewegung" },
+        { "Language": "Italian", "Name": "Giorno del movimento d'indipendenza" }
+      ],
+      "Tags": [
+        "substitute day since 2022"
+      ],
+      "YearStart": 2022
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [],
+      "YearEnd": 2022
     },
     {
       "Name": "Buddha's Birthday",
@@ -53,35 +116,281 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
       "Tags": [
         "substitute day since 2023"
-      ]
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "RuleObserved": "? MONDAY : + 1",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day since 2023",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day since 2023"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2035
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "RuleObserved": "? SATURDAY : + 3",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day since 2023",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2036,
+      "YearEnd": 2036
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day since 2023"
+      ],
+      "YearStart": 2037,
+      "YearEnd": 2043
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "RuleObserved": "? THURSDAY : + 1",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day since 2023",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2044,
+      "YearEnd": 2044
+    },
+    {
+      "Name": "Buddha's Birthday",
+      "RuleDate": "4-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day since 2023"
+      ],
+      "YearStart": 2045
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "paid holiday of employees (Workers' Day), not a government office holiday"
+      ],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "public holiday since 2026"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2038
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "public holiday since 2026",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2039,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "public holiday since 2026"
+      ],
+      "YearStart": 2040
     },
     {
       "Name": "Children's Day",
       "RuleDate": "5-5",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Children's Day" },
+        { "Language": "French", "Name": "Jour des enfants" },
+        { "Language": "Spanish", "Name": "Día del Niño" },
+        { "Language": "German", "Name": "Kindertag" },
+        { "Language": "Italian", "Name": "Giornata dei bambini" }
+      ],
       "Tags": []
     },
     {
       "Name": "Memorial Day",
       "RuleDate": "6-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Memorial Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día de los Caídos" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno della memoria" }
+      ],
       "Tags": [
         "no substitute day"
       ]
+    },
+    {
+      "Name": "Constitution Day",
+      "RuleDate": "7-17",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
+      "Tags": [
+        "public holiday again since 2026"
+      ],
+      "YearStart": 2026
+    },
+    {
+      "Name": "Liberation Day",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
     },
     {
       "Name": "Liberation Day",
       "RuleDate": "8-15",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2021
     },
     {
       "Name": "Chuseok Eve",
@@ -89,7 +398,13 @@
       "RuleObserved": "? SUNDAY : + 3",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chuseok Eve" },
+        { "Language": "French", "Name": "Veille de Chuseok" },
+        { "Language": "Spanish", "Name": "Víspera de Chuseok" },
+        { "Language": "German", "Name": "Vorabend von Chuseok" },
+        { "Language": "Italian", "Name": "Vigilia di Chuseok" }
+      ],
       "Tags": []
     },
     {
@@ -98,7 +413,13 @@
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chuseok" },
+        { "Language": "French", "Name": "Chuseok" },
+        { "Language": "Spanish", "Name": "Chuseok" },
+        { "Language": "German", "Name": "Chuseok" },
+        { "Language": "Italian", "Name": "Chuseok" }
+      ],
       "Tags": []
     },
     {
@@ -107,34 +428,461 @@
       "RuleObserved": "? SUNDAY : + 1",
       "Free": true,
       "Calendar": "KoreanLunisolar",
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Chuseok 2nd Day" },
+        { "Language": "French", "Name": "Chuseok (2e jour)" },
+        { "Language": "Spanish", "Name": "Chuseok (2.º día)" },
+        { "Language": "German", "Name": "Chuseok (2. Tag)" },
+        { "Language": "Italian", "Name": "Chuseok (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearEnd": 2035
+    },
+    {
+      "Name": "Chuseok 2nd Day",
+      "RuleDate": "8-16",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Chuseok 2nd Day" },
+        { "Language": "French", "Name": "Chuseok (2e jour)" },
+        { "Language": "Spanish", "Name": "Chuseok (2.º día)" },
+        { "Language": "German", "Name": "Chuseok (2. Tag)" },
+        { "Language": "Italian", "Name": "Chuseok (2º giorno)" }
+      ],
+      "Tags": [
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2036,
+      "YearEnd": 2036
+    },
+    {
+      "Name": "Chuseok 2nd Day",
+      "RuleDate": "8-16",
+      "RuleObserved": "? SUNDAY : + 1",
+      "Free": true,
+      "Calendar": "KoreanLunisolar",
+      "Translations": [
+        { "Language": "English", "Name": "Chuseok 2nd Day" },
+        { "Language": "French", "Name": "Chuseok (2e jour)" },
+        { "Language": "Spanish", "Name": "Chuseok (2.º día)" },
+        { "Language": "German", "Name": "Chuseok (2. Tag)" },
+        { "Language": "Italian", "Name": "Chuseok (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2037
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
     },
     {
       "Name": "National Foundation Day",
       "RuleDate": "10-3",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? TUESDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2028,
+      "YearEnd": 2028
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2029,
+      "YearEnd": 2035
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? FRIDAY : + 3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2036,
+      "YearEnd": 2036
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2037,
+      "YearEnd": 2038
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? MONDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2039,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2046
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? THURSDAY : + 4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021",
+        "substitute day moved past another public holiday, or overlap"
+      ],
+      "YearStart": 2047,
+      "YearEnd": 2047
+    },
+    {
+      "Name": "National Foundation Day",
+      "RuleDate": "10-3",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Foundation Day" },
+        { "Language": "French", "Name": "Jour de la fondation de la nation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación Nacional" },
+        { "Language": "German", "Name": "Tag der Staatsgründung" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della nazione" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2048
+    },
+    {
+      "Name": "Hangul Day",
+      "RuleDate": "10-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Hangul Day" },
+        { "Language": "French", "Name": "Jour du hangeul" },
+        { "Language": "Spanish", "Name": "Día del Hangul" },
+        { "Language": "German", "Name": "Hangeul-Tag" },
+        { "Language": "Italian", "Name": "Giorno dell'hangeul" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
     },
     {
       "Name": "Hangul Day",
       "RuleDate": "10-9",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Hangul Day" },
+        { "Language": "French", "Name": "Jour du hangeul" },
+        { "Language": "Spanish", "Name": "Día del Hangul" },
+        { "Language": "German", "Name": "Hangeul-Tag" },
+        { "Language": "Italian", "Name": "Giorno dell'hangeul" }
+      ],
+      "Tags": [
+        "substitute day since 2021"
+      ],
+      "YearStart": 2021
+    },
+    {
+      "Name": "Christmas Day",
+      "RuleDate": "12-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
+      "Tags": [],
+      "YearEnd": 2022
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": [
         "substitute day since 2023"
-      ]
+      ],
+      "YearStart": 2023
+    },
+    {
+      "Name": "National Assembly Election Day",
+      "RuleDate": "4-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Assembly Election Day" },
+        { "Language": "French", "Name": "Élections à l'Assemblée nationale" },
+        { "Language": "Spanish", "Name": "Elecciones a la Asamblea Nacional" },
+        { "Language": "German", "Name": "Wahl zur Nationalversammlung" },
+        { "Language": "Italian", "Name": "Elezioni dell'Assemblea nazionale" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "National Assembly Election Day",
+      "RuleDate": "4-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Assembly Election Day" },
+        { "Language": "French", "Name": "Élections à l'Assemblée nationale" },
+        { "Language": "Spanish", "Name": "Elecciones a la Asamblea Nacional" },
+        { "Language": "German", "Name": "Wahl zur Nationalversammlung" },
+        { "Language": "Italian", "Name": "Elezioni dell'Assemblea nazionale" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Presidential Election Day",
+      "RuleDate": "3-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Election Day" },
+        { "Language": "French", "Name": "Élection présidentielle" },
+        { "Language": "Spanish", "Name": "Elecciones presidenciales" },
+        { "Language": "German", "Name": "Präsidentschaftswahl" },
+        { "Language": "Italian", "Name": "Elezioni presidenziali" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Local Elections Day",
+      "RuleDate": "6-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Local Elections Day" },
+        { "Language": "French", "Name": "Élections locales" },
+        { "Language": "Spanish", "Name": "Elecciones locales" },
+        { "Language": "German", "Name": "Kommunalwahl" },
+        { "Language": "Italian", "Name": "Elezioni locali" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Local Elections Day",
+      "RuleDate": "6-3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Local Elections Day" },
+        { "Language": "French", "Name": "Élections locales" },
+        { "Language": "Spanish", "Name": "Elecciones locales" },
+        { "Language": "German", "Name": "Kommunalwahl" },
+        { "Language": "Italian", "Name": "Elezioni locali" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Temporary Public Holiday",
+      "RuleDate": "8-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Temporary Public Holiday" },
+        { "Language": "French", "Name": "Jour férié exceptionnel" },
+        { "Language": "Spanish", "Name": "Festivo temporal" },
+        { "Language": "German", "Name": "Einmaliger Feiertag" },
+        { "Language": "Italian", "Name": "Festività straordinaria" }
+      ],
+      "Tags": [
+        "temporary public holiday"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Temporary Public Holiday",
+      "RuleDate": "10-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Temporary Public Holiday" },
+        { "Language": "French", "Name": "Jour férié exceptionnel" },
+        { "Language": "Spanish", "Name": "Festivo temporal" },
+        { "Language": "German", "Name": "Einmaliger Feiertag" },
+        { "Language": "Italian", "Name": "Festività straordinaria" }
+      ],
+      "Tags": [
+        "temporary public holiday"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Armed Forces Day",
+      "RuleDate": "10-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [
+        "temporary public holiday"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Temporary Public Holiday",
+      "RuleDate": "1-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Temporary Public Holiday" },
+        { "Language": "French", "Name": "Jour férié exceptionnel" },
+        { "Language": "Spanish", "Name": "Festivo temporal" },
+        { "Language": "German", "Name": "Einmaliger Feiertag" },
+        { "Language": "Italian", "Name": "Festività straordinaria" }
+      ],
+      "Tags": [
+        "temporary public holiday"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Presidential Election Day",
+      "RuleDate": "6-3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Election Day" },
+        { "Language": "French", "Name": "Élection présidentielle" },
+        { "Language": "Spanish", "Name": "Elecciones presidenciales" },
+        { "Language": "German", "Name": "Präsidentschaftswahl" },
+        { "Language": "Italian", "Name": "Elezioni presidenziali" }
+      ],
+      "Tags": [
+        "temporary public holiday"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
     }
   ]
 }

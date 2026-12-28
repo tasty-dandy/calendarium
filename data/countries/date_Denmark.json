@@ -3,18 +3,21 @@
   "Country": "Denmark",
   "Culture": "da-DK",
   "Calendar": "Gregorian",
-  "Url": "https://www.retsinformation.dk/",
+  "Url": "https://www.retsinformation.dk/eli/lta/2023/214",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Nytårsdag"
-        }
+        { "Language": "Danish", "Name": "Nytårsdag" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,11 +25,14 @@
       "Name": "Maundy Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Skærtorsdag"
-        }
+        { "Language": "Danish", "Name": "Skærtorsdag" },
+        { "Language": "English", "Name": "Maundy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
       ],
       "Tags": []
     },
@@ -34,11 +40,14 @@
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Langfredag"
-        }
+        { "Language": "Danish", "Name": "Langfredag" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -46,11 +55,14 @@
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Påskedag"
-        }
+        { "Language": "Danish", "Name": "Påskedag" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -58,11 +70,14 @@
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "2. påskedag"
-        }
+        { "Language": "Danish", "Name": "2. påskedag" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -70,11 +85,14 @@
       "Name": "Great Prayer Day",
       "RuleDate": "([EASTER]) + 26",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Store bededag"
-        }
+        { "Language": "Danish", "Name": "Store bededag" },
+        { "Language": "English", "Name": "Great Prayer Day" },
+        { "Language": "French", "Name": "Grand jour de prière" },
+        { "Language": "Spanish", "Name": "Gran Día de Oración" },
+        { "Language": "German", "Name": "Großer Bettag" },
+        { "Language": "Italian", "Name": "Grande giorno di preghiera" }
       ],
       "Tags": [
         "abolished from 2024"
@@ -85,11 +103,14 @@
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Kristi himmelfartsdag"
-        }
+        { "Language": "Danish", "Name": "Kristi himmelfartsdag" },
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
       ],
       "Tags": []
     },
@@ -97,11 +118,14 @@
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Pinsedag"
-        }
+        { "Language": "Danish", "Name": "Pinsedag" },
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
       ],
       "Tags": []
     },
@@ -109,11 +133,14 @@
       "Name": "Whit Monday",
       "RuleDate": "([EASTER]) + 50",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "2. pinsedag"
-        }
+        { "Language": "Danish", "Name": "2. pinsedag" },
+        { "Language": "English", "Name": "Whit Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
       ],
       "Tags": []
     },
@@ -122,10 +149,12 @@
       "RuleDate": "6-5",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Grundlovsdag"
-        }
+        { "Language": "Danish", "Name": "Grundlovsdag" },
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
       ],
       "Tags": [
         "not statutory; day off in many sectors"
@@ -136,10 +165,12 @@
       "RuleDate": "12-24",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Juleaften"
-        }
+        { "Language": "Danish", "Name": "Juleaften" },
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": [
         "not statutory; day off in many sectors"
@@ -149,11 +180,14 @@
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Juledag"
-        }
+        { "Language": "Danish", "Name": "Juledag" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -161,11 +195,14 @@
       "Name": "Christmas 2nd Day",
       "RuleDate": "12-26",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "2. juledag"
-        }
+        { "Language": "Danish", "Name": "2. juledag" },
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     },
@@ -174,10 +211,12 @@
       "RuleDate": "12-31",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Danish",
-          "Name": "Nytårsaften"
-        }
+        { "Language": "Danish", "Name": "Nytårsaften" },
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
       ],
       "Tags": [
         "not statutory; day off in many sectors"

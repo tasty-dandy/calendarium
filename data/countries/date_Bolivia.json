@@ -3,7 +3,361 @@
   "Country": "Bolivia",
   "Culture": "es-BO",
   "Calendar": "Gregorian",
-  "Regions": [],
+  "Url": "https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf",
+  "Regions": [
+    {
+      "Key": "B",
+      "Periods": [
+        {
+          "Name": "Beni Day",
+          "RuleDate": "11-18",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Beni Day" },
+            { "Language": "French", "Name": "Fête du Beni" },
+            { "Language": "Spanish", "Name": "Día del Beni" },
+            { "Language": "German", "Name": "Tag des Departamento Beni" },
+            { "Language": "Italian", "Name": "Festa del Beni" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "4-22",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    },
+    {
+      "Key": "C",
+      "Periods": [
+        {
+          "Name": "Cochabamba Day",
+          "RuleDate": "9-14",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Cochabamba Day" },
+            { "Language": "French", "Name": "Fête de Cochabamba" },
+            { "Language": "Spanish", "Name": "Día de Cochabamba" },
+            { "Language": "German", "Name": "Tag des Departamento Cochabamba" },
+            { "Language": "Italian", "Name": "Festa di Cochabamba" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "11-14",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    },
+    {
+      "Key": "H",
+      "Periods": [
+        {
+          "Name": "Chuquisaca Day",
+          "RuleDate": "5-25",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Chuquisaca Day" },
+            { "Language": "French", "Name": "Fête de Chuquisaca" },
+            { "Language": "Spanish", "Name": "Día de Chuquisaca" },
+            { "Language": "German", "Name": "Tag des Departamento Chuquisaca" },
+            { "Language": "Italian", "Name": "Festa di Chuquisaca" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "9-29",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    },
+    {
+      "Key": "L",
+      "Periods": [
+        {
+          "Name": "La Paz Day",
+          "RuleDate": "7-16",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "La Paz Day" },
+            { "Language": "French", "Name": "Fête de La Paz" },
+            { "Language": "Spanish", "Name": "Día de La Paz" },
+            { "Language": "German", "Name": "Tag des Departamento La Paz" },
+            { "Language": "Italian", "Name": "Festa di La Paz" }
+          ],
+          "Tags": [],
+          "YearEnd": 2023
+        },
+        {
+          "Name": "La Paz Day",
+          "RuleDate": "7-16",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "La Paz Day" },
+            { "Language": "French", "Name": "Fête de La Paz" },
+            { "Language": "Spanish", "Name": "Día de La Paz" },
+            { "Language": "German", "Name": "Tag des Departamento La Paz" },
+            { "Language": "Italian", "Name": "Festa di La Paz" }
+          ],
+          "Tags": [],
+          "YearStart": 2024
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "11-14",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    },
+    {
+      "Key": "N",
+      "Periods": [
+        {
+          "Name": "Pando Day",
+          "RuleDate": "9-24",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Pando Day" },
+            { "Language": "French", "Name": "Fête du Pando" },
+            { "Language": "Spanish", "Name": "Día de Pando" },
+            { "Language": "German", "Name": "Tag des Departamento Pando" },
+            { "Language": "Italian", "Name": "Festa di Pando" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "2-9",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "Additional Departmental Holiday",
+          "RuleDate": "9-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional Departmental Holiday" },
+            { "Language": "French", "Name": "Jour férié départemental supplémentaire" },
+            { "Language": "Spanish", "Name": "Feriado departamental adicional" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag des Departamento" },
+            { "Language": "Italian", "Name": "Festività dipartimentale aggiuntiva" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        }
+      ]
+    },
+    {
+      "Key": "O",
+      "Periods": [
+        {
+          "Name": "Oruro Day",
+          "RuleDate": "2-10",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Oruro Day" },
+            { "Language": "French", "Name": "Fête d'Oruro" },
+            { "Language": "Spanish", "Name": "Día de Oruro" },
+            { "Language": "German", "Name": "Tag des Departamento Oruro" },
+            { "Language": "Italian", "Name": "Festa di Oruro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "10-6",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    },
+    {
+      "Key": "P",
+      "Periods": [
+        {
+          "Name": "Potosi Day",
+          "RuleDate": "11-10",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Potosi Day" },
+            { "Language": "French", "Name": "Fête de Potosí" },
+            { "Language": "Spanish", "Name": "Día de Potosí" },
+            { "Language": "German", "Name": "Tag des Departamento Potosí" },
+            { "Language": "Italian", "Name": "Festa di Potosí" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "4-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    },
+    {
+      "Key": "S",
+      "Periods": [
+        {
+          "Name": "Santa Cruz Day",
+          "RuleDate": "9-24",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Santa Cruz Day" },
+            { "Language": "French", "Name": "Fête de Santa Cruz" },
+            { "Language": "Spanish", "Name": "Día de Santa Cruz" },
+            { "Language": "German", "Name": "Tag des Departamento Santa Cruz" },
+            { "Language": "Italian", "Name": "Festa di Santa Cruz" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "2-14",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "Additional Departmental Holiday",
+          "RuleDate": "9-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional Departmental Holiday" },
+            { "Language": "French", "Name": "Jour férié départemental supplémentaire" },
+            { "Language": "Spanish", "Name": "Feriado departamental adicional" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag des Departamento" },
+            { "Language": "Italian", "Name": "Festività dipartimentale aggiuntiva" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        }
+      ]
+    },
+    {
+      "Key": "T",
+      "Periods": [
+        {
+          "Name": "Tarija Day",
+          "RuleDate": "4-15",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Tarija Day" },
+            { "Language": "French", "Name": "Fête de Tarija" },
+            { "Language": "Spanish", "Name": "Día de Tarija" },
+            { "Language": "German", "Name": "Tag des Departamento Tarija" },
+            { "Language": "Italian", "Name": "Festa di Tarija" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Departmental Bicentenary Holiday",
+          "RuleDate": "11-7",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Departmental Bicentenary Holiday" },
+            { "Language": "French", "Name": "Jour férié du bicentenaire du département" },
+            { "Language": "Spanish", "Name": "Feriado del bicentenario departamental" },
+            { "Language": "German", "Name": "Zweihundertjahrfeier des Departamento" },
+            { "Language": "Italian", "Name": "Festività del bicentenario dipartimentale" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
@@ -11,10 +365,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -24,23 +379,57 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Estado Plurinacional"
-        }
+        { "Language": "English", "Name": "Plurinational State Day" },
+        { "Language": "French", "Name": "Jour de l'État plurinational" },
+        { "Language": "Spanish", "Name": "Día del Estado Plurinacional" },
+        { "Language": "German", "Name": "Tag des Plurinationalen Staates" },
+        { "Language": "Italian", "Name": "Giorno dello Stato plurinazionale" }
       ],
       "Tags": [],
-      "YearStart": 2010
+      "YearStart": 2010,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Plurinational State Day",
+      "RuleDate": "1-22",
+      "RuleObserved": "? THURSDAY : >> FRIDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Plurinational State Day" },
+        { "Language": "French", "Name": "Jour de l'État plurinational" },
+        { "Language": "Spanish", "Name": "Día del Estado Plurinacional" },
+        { "Language": "German", "Name": "Tag des Plurinationalen Staates" },
+        { "Language": "Italian", "Name": "Giorno dello Stato plurinazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Plurinational State Day",
+      "RuleDate": "1-22",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Plurinational State Day" },
+        { "Language": "French", "Name": "Jour de l'État plurinational" },
+        { "Language": "Spanish", "Name": "Día del Estado Plurinacional" },
+        { "Language": "German", "Name": "Tag des Plurinationalen Staates" },
+        { "Language": "Italian", "Name": "Giorno dello Stato plurinazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
     },
     {
       "Name": "Carnival Monday",
       "RuleDate": "([EASTER]) - 48",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
       ],
       "Tags": []
     },
@@ -49,10 +438,11 @@
       "RuleDate": "([EASTER]) - 47",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
       ],
       "Tags": []
     },
@@ -61,10 +451,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -74,10 +465,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -86,10 +478,11 @@
       "RuleDate": "([EASTER]) + 60",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Corpus Christi"
-        }
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
       ],
       "Tags": []
     },
@@ -99,10 +492,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo Aymara Amazónico"
-        }
+        { "Language": "English", "Name": "Aymara New Year" },
+        { "Language": "French", "Name": "Nouvel An aymara" },
+        { "Language": "Spanish", "Name": "Año Nuevo Aymara Amazónico" },
+        { "Language": "German", "Name": "Aymara-Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno aymara" }
       ],
       "Tags": [],
       "YearStart": 2010
@@ -113,10 +507,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -126,10 +521,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Todos Santos"
-        }
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Todos Santos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
       ],
       "Tags": []
     },
@@ -139,12 +535,88 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Bicentenary Holiday",
+      "RuleDate": "8-7",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bicentenary Holiday" },
+        { "Language": "French", "Name": "Jour férié du bicentenaire" },
+        { "Language": "Spanish", "Name": "Feriado del Bicentenario" },
+        { "Language": "German", "Name": "Feiertag zur Zweihundertjahrfeier" },
+        { "Language": "Italian", "Name": "Festività del bicentenario" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Christmas Bridge Holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de Noël" },
+        { "Language": "Spanish", "Name": "Feriado puente de Navidad" },
+        { "Language": "German", "Name": "Brückentag zu Weihnachten" },
+        { "Language": "Italian", "Name": "Ponte di Natale" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "New Year Bridge Holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year Bridge Holiday" },
+        { "Language": "French", "Name": "Pont du Nouvel An" },
+        { "Language": "Spanish", "Name": "Feriado puente de Año Nuevo" },
+        { "Language": "German", "Name": "Brückentag zum Neujahr" },
+        { "Language": "Italian", "Name": "Ponte di Capodanno" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Corpus Christi Bridge Holiday",
+      "RuleDate": "6-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Corpus Christi Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de la Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Feriado puente de Corpus Christi" },
+        { "Language": "German", "Name": "Brückentag nach Fronleichnam" },
+        { "Language": "Italian", "Name": "Ponte del Corpus Domini" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "8-7",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

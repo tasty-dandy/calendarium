@@ -1,0 +1,16 @@
+# source: https://www.service-public.gouv.fr/particuliers/vosdroits/F2405 (Les jours fériés et les ponts dans le secteur privé: dates of 2026, labour code L3133-1 to L3133-6)
+# read: direct
+# optional: https://www.service-public.gouv.fr/particuliers/vosdroits/F2405 "Parmi les fêtes légales, seul le 1er mai est obligatoirement chômé [...] Les autres jours fériés sont chômés si des dispositions en ce sens sont prévues : Par la convention collective ou par un accord de branche ou un accord d'entreprise ou d'établissement Ou, en l'absence de convention ou d'accord, par l'employeur."
+# note: Alsace-Moselle (57, 67, 68): local law (labour code L3134-1 to L3134-16) forbids work on public holidays, so there the national days are mandatory too (read through the guide of DREETS Grand Est, as Légifrance refuses automated reading).
+# note: Good Friday is legally limited to the communes having a Protestant or mixed church.
+2026: 01-01? 04-06? 05-01 05-08? 05-14? 05-25? 07-14? 08-15? 11-01? 11-11? 12-25?
+2026 [57]: 01-01 04-03 04-06 05-01 05-08 05-14 05-25 07-14 08-15 11-01 11-11 12-25 12-26
+2026 [67]: 01-01 04-03 04-06 05-01 05-08 05-14 05-25 07-14 08-15 11-01 11-11 12-25 12-26
+2026 [68]: 01-01 04-03 04-06 05-01 05-08 05-14 05-25 07-14 08-15 11-01 11-11 12-25 12-26
+2026 [971]: 01-01? 04-06? 05-01 05-08? 05-14? 05-25? 05-27? 07-14? 08-15? 11-01? 11-11? 12-25?
+2026 [972]: 01-01? 04-06? 05-01 05-08? 05-14? 05-22? 05-25? 07-14? 08-15? 11-01? 11-11? 12-25?
+2026 [973]: 01-01? 04-06? 05-01 05-08? 05-14? 05-25? 06-10? 07-14? 08-15? 11-01? 11-11? 12-25?
+2026 [974]: 01-01? 04-06? 05-01 05-08? 05-14? 05-25? 07-14? 08-15? 11-01? 11-11? 12-20? 12-25?
+2026 [976]: 01-01? 04-06? 04-27? 05-01 05-08? 05-14? 05-25? 07-14? 08-15? 11-01? 11-11? 12-25?
+2026 [977]: 01-01? 04-06? 05-01 05-08? 05-14? 05-25? 07-14? 08-15? 10-09? 11-01? 11-11? 12-25?
+2026 [978]: 01-01? 04-06? 05-01 05-08? 05-14? 05-25? 05-28? 07-14? 08-15? 11-01? 11-11? 12-25?

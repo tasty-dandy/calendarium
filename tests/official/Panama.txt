@@ -1,0 +1,16 @@
+# source: https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf (law 28 of 2015, new text of labour code art. 46 and 47: list of the holidays, Monday when on a Sunday)
+# source: https://www.mitradel.gob.pa/aprueban-en-tercer-debate-proyecto-de-ley-que-declara-el-20-de-diciembre-como-dia-de-duelo-nacional/ (labour ministry: 20 December added to art. 46)
+# read: search
+# optional: https://www.telemetro.com/nacionales/2020/10/28/declaran-feriado-4-noviembre-ordenan/3394821.html/amp "el cierre en todo el territorio nacional de las oficinas públicas nacionales y municipales" (press report of executive decree 417 of 2020; the decrees were not read)
+# note: dates derived from the law, not from a published calendar.
+# note: 20 December comes from law 291 of 31 March 2022, whose number and date were read in the press only.
+# note: the day the President takes office (1 July, every five years) is a holiday: 2024, then 2029.
+# note: law 70 of 2007 moved 9 January and 28 November to a Monday; the text of art. 46 of 2015 replaced it and has no such move.
+# note: 4 November is not in art. 46: only public offices close, by a decree of the year. Decrees are known, through the press, for 2020, 2022 and 2026; none was found for 2021, 2023 and 2025, and there is none yet for later years, so the day is not free then.
+# note: Carnival Monday and Ash Wednesday also close public offices by decree, but civil servants make up the hours: not listed.
+2021: 01-01 01-09 02-16 04-02 05-01 11-03 11-05 11-10 11-29 12-08 12-25
+2022: 01-01 01-10 03-01 04-15 05-02 11-03 11-04? 11-05 11-10 11-28 12-08 12-20 12-26
+2024: 01-01 01-09 02-13 03-29 05-01 07-01 11-04 11-05 11-11 11-28 12-09 12-20 12-25
+2025: 01-01 01-09 03-04 04-18 05-01 11-03 11-05 11-10 11-28 12-08 12-20 12-25
+2026: 01-01 01-09 02-17 04-03 05-01 11-03 11-04? 11-05 11-10 11-28 12-08 12-21 12-25
+2027: 01-01 01-09 02-09 03-26 05-01 11-03 11-05 11-10 11-29 12-08 12-20 12-25

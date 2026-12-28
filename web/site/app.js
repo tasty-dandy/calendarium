@@ -20,7 +20,7 @@ function el(tag, properties = {}, ...children) {
 }
 
 const label = (event) =>
-  event.french && event.french !== event.name ? `${event.name} (${event.french})` : event.name;
+  event.french && event.french !== event.name ? `${event.french} (${event.name})` : event.name;
 
 const isoDate = (year, month, day) =>
   `${String(year).padStart(4, "0")}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
@@ -158,8 +158,8 @@ function showList(events) {
   $("list").hidden = events.length === 0;
   $("list").tBodies[0].replaceChildren(
     ...events.map((event) => {
-      const name = el("td", {}, event.name);
-      if (event.french && event.french !== event.name) name.append(el("small", {}, event.french));
+      const name = el("td", {}, event.french ?? event.name);
+      if (event.french && event.french !== event.name) name.append(el("small", {}, event.name));
       let status = "non chômé";
       if (event.free) {
         status = event.observed === event.date ? "chômé" : `reporté au ${format(longDate, event.observed)}`;

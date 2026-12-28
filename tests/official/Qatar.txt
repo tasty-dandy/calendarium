@@ -1,0 +1,8 @@
+# source: https://www.almeezan.qa/LawView.aspx?LawID=3961&language=en (Labour Law 14 of 2004, article 78, Al Meezan legal portal)
+# read: search
+# note: all years are derived from the law: three working days for each Eid, 18 December, and Sport Day (Emiri Decision 80 of 2011, second Tuesday of February).
+# note: the law also gives three days chosen by the employer: they have no date and are not listed.
+# note: the law speaks of working days; a shift when a day falls on the weekend is not modelled. Islamic dates come from the legal Hijri days and may differ by one day.
+2025: 02-11 ~03-30 ~03-31 ~04-01 ~06-06 ~06-07 ~06-08 12-18
+2026: 02-10 ~03-20 ~03-21 ~03-22 ~05-27 ~05-28 ~05-29 12-18
+2027: 02-09 ~03-10 ~03-11 ~03-12 ~05-16 ~05-17 ~05-18 12-18

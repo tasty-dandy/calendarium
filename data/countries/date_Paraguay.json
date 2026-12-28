@@ -3,6 +3,7 @@
   "Country": "Paraguay",
   "Culture": "es-PY",
   "Calendar": "Gregorian",
+  "Url": "https://www.bacn.gov.py/leyes-paraguayas/12908/ley-n-75442025--que-determina-los-feriados-nacionales-de-la-repblica-del-paraguay-se-establecen-los-feriados-mviles-y-se-faculta-al-poder-ejecutivo-a-instituir-otros-feriados-en-situaciones-especiales",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,24 +24,96 @@
       "RuleDate": "3-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Héroes"
-        }
+        { "Language": "English", "Name": "Heroes' Day" },
+        { "Language": "French", "Name": "Jour des héros" },
+        { "Language": "Spanish", "Name": "Día de los Héroes" },
+        { "Language": "German", "Name": "Heldengedenktag" },
+        { "Language": "Italian", "Name": "Giorno degli eroi" }
       ],
       "Tags": [
         "may be moved by annual decree"
-      ]
+      ],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Heroes' Day",
+      "RuleDate": "3-1",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Heroes' Day" },
+        { "Language": "French", "Name": "Jour des héros" },
+        { "Language": "Spanish", "Name": "Día de los Héroes" },
+        { "Language": "German", "Name": "Heldengedenktag" },
+        { "Language": "Italian", "Name": "Giorno degli eroi" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Heroes' Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Heroes' Day" },
+        { "Language": "French", "Name": "Jour des héros" },
+        { "Language": "Spanish", "Name": "Día de los Héroes" },
+        { "Language": "German", "Name": "Heldengedenktag" },
+        { "Language": "Italian", "Name": "Giorno degli eroi" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Heroes' Day",
+      "RuleDate": "3-1",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Heroes' Day" },
+        { "Language": "French", "Name": "Jour des héros" },
+        { "Language": "Spanish", "Name": "Día de los Héroes" },
+        { "Language": "German", "Name": "Heldengedenktag" },
+        { "Language": "Italian", "Name": "Giorno degli eroi" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Heroes' Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Heroes' Day" },
+        { "Language": "French", "Name": "Jour des héros" },
+        { "Language": "Spanish", "Name": "Día de los Héroes" },
+        { "Language": "German", "Name": "Heldengedenktag" },
+        { "Language": "Italian", "Name": "Giorno degli eroi" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Maundy Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Jueves Santo"
-        }
+        { "Language": "English", "Name": "Maundy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
       ],
       "Tags": []
     },
@@ -48,10 +122,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -60,22 +135,55 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajador"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajador" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajador" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajador" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearStart": 2023
     },
     {
       "Name": "Independence Day",
       "RuleDate": "5-14",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia Nacional"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia Nacional" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -84,10 +192,11 @@
       "RuleDate": "5-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia Nacional"
-        }
+        { "Language": "English", "Name": "Independence Day 2nd Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance (2e jour)" },
+        { "Language": "Spanish", "Name": "Día de la Independencia Nacional" },
+        { "Language": "German", "Name": "Unabhängigkeitstag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza (2º giorno)" }
       ],
       "Tags": []
     },
@@ -96,24 +205,113 @@
       "RuleDate": "6-12",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Paz del Chaco"
-        }
+        { "Language": "English", "Name": "Chaco Armistice" },
+        { "Language": "French", "Name": "Paix du Chaco" },
+        { "Language": "Spanish", "Name": "Paz del Chaco" },
+        { "Language": "German", "Name": "Frieden von Chaco" },
+        { "Language": "Italian", "Name": "Pace del Chaco" }
       ],
       "Tags": [
         "may be moved by annual decree"
-      ]
+      ],
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Chaco Armistice",
+      "RuleDate": "6-12",
+      "RuleObserved": "? WEDNESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Chaco Armistice" },
+        { "Language": "French", "Name": "Paix du Chaco" },
+        { "Language": "Spanish", "Name": "Paz del Chaco" },
+        { "Language": "German", "Name": "Frieden von Chaco" },
+        { "Language": "Italian", "Name": "Pace del Chaco" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Chaco Armistice",
+      "RuleDate": "6-12",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Chaco Armistice" },
+        { "Language": "French", "Name": "Paix du Chaco" },
+        { "Language": "Spanish", "Name": "Paz del Chaco" },
+        { "Language": "German", "Name": "Frieden von Chaco" },
+        { "Language": "Italian", "Name": "Pace del Chaco" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Chaco Armistice",
+      "RuleDate": "6-12",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Chaco Armistice" },
+        { "Language": "French", "Name": "Paix du Chaco" },
+        { "Language": "Spanish", "Name": "Paz del Chaco" },
+        { "Language": "German", "Name": "Frieden von Chaco" },
+        { "Language": "Italian", "Name": "Pace del Chaco" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2026
+    },
+    {
+      "Name": "National Constitution Day",
+      "RuleDate": "6-20",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National Constitution Day",
+      "RuleDate": "6-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Founding of Asuncion",
       "RuleDate": "8-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Fundación de Asunción"
-        }
+        { "Language": "English", "Name": "Founding of Asuncion" },
+        { "Language": "French", "Name": "Fondation d'Asunción" },
+        { "Language": "Spanish", "Name": "Fundación de Asunción" },
+        { "Language": "German", "Name": "Gründung von Asunción" },
+        { "Language": "Italian", "Name": "Fondazione di Asunción" }
       ],
       "Tags": []
     },
@@ -122,24 +320,149 @@
       "RuleDate": "9-29",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Victoria de Boquerón"
-        }
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
       ],
       "Tags": [
         "may be moved by annual decree"
-      ]
+      ],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "RuleObserved": "? WEDNESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Battle of Boqueron",
+      "RuleDate": "9-29",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Battle of Boqueron" },
+        { "Language": "French", "Name": "Victoire de Boquerón" },
+        { "Language": "Spanish", "Name": "Victoria de Boquerón" },
+        { "Language": "German", "Name": "Schlacht von Boquerón" },
+        { "Language": "Italian", "Name": "Vittoria di Boquerón" }
+      ],
+      "Tags": [
+        "may be moved by annual decree"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Virgin of Caacupe",
       "RuleDate": "12-8",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Virgen de Caacupé"
-        }
+        { "Language": "English", "Name": "Virgin of Caacupe" },
+        { "Language": "French", "Name": "Vierge de Caacupé" },
+        { "Language": "Spanish", "Name": "Virgen de Caacupé" },
+        { "Language": "German", "Name": "Jungfrau von Caacupé" },
+        { "Language": "Italian", "Name": "Vergine di Caacupé" }
       ],
       "Tags": []
     },
@@ -148,12 +471,73 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "National Census Day",
+      "RuleDate": "11-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Census Day" },
+        { "Language": "French", "Name": "Jour du recensement national" },
+        { "Language": "Spanish", "Name": "Día del Censo Nacional" },
+        { "Language": "German", "Name": "Tag der Volkszählung" },
+        { "Language": "Italian", "Name": "Giorno del censimento nazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "World Cup Qualification Holiday",
+      "RuleDate": "9-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "World Cup Qualification Holiday" },
+        { "Language": "French", "Name": "Qualification pour la Coupe du monde" },
+        { "Language": "Spanish", "Name": "Clasificación al Mundial" },
+        { "Language": "German", "Name": "Qualifikation für die Fußball-Weltmeisterschaft" },
+        { "Language": "Italian", "Name": "Qualificazione ai mondiali" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Christmas Bridge Holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de Noël" },
+        { "Language": "Spanish", "Name": "Feriado puente de Navidad" },
+        { "Language": "German", "Name": "Brückentag zu Weihnachten" },
+        { "Language": "Italian", "Name": "Ponte di Natale" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "World Cup Celebration",
+      "RuleDate": "6-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "World Cup Celebration" },
+        { "Language": "French", "Name": "Célébration de la Coupe du monde" },
+        { "Language": "Spanish", "Name": "Festejo del Mundial" },
+        { "Language": "German", "Name": "Feier zur Fußball-Weltmeisterschaft" },
+        { "Language": "Italian", "Name": "Festa per i mondiali" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }
