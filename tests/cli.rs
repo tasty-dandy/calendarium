@@ -27,7 +27,7 @@ fn countries() {
 fn compute_table() {
     let (code, out, _) = calendarium(&["compute", "2024", "France"]);
     assert_eq!(code, 0);
-    assert!(out.contains("2024-07-14  Bastille Day  (France, free)\n"));
+    assert!(out.contains("2024-07-14  Bastille Day  (France, free, optional)\n"));
     // regional day listed once, tagged with its regions
     assert_eq!(out.matches("Christmas 2nd Day").count(), 1);
     assert!(out.contains("[57,67,68]"));
@@ -73,11 +73,17 @@ fn show() {
     let (code, out, _) = calendarium(&["show", "2024-07-14", "France", "--region", ""]);
     assert_eq!(
         (code, out.as_str()),
-        (0, "2024-07-14: Bastille Day (free)\n")
+        (0, "2024-07-14: Bastille Day (free, optional)\n")
     );
-    // once, whatever the number of regions
+    // once, whatever the number of regions, unless they differ
+    let (_, out, _) = calendarium(&["show", "2024-05-01", "France"]);
+    assert_eq!(out, "2024-05-01: Labor Day (free)\n");
     let (_, out, _) = calendarium(&["show", "2024-07-14", "France"]);
-    assert_eq!(out, "2024-07-14: Bastille Day (free)\n");
+    assert_eq!(
+        out,
+        "2024-07-14: Bastille Day (free) [57,67,68]\n\
+         2024-07-14: Bastille Day (free, optional)\n"
+    );
     let (_, out, _) = calendarium(&["show", "2024-12-26", "France"]);
     assert_eq!(out, "2024-12-26: Christmas 2nd Day (free) [57,67,68]\n");
     let (code, out, _) = calendarium(&["show", "2024-07-15", "France"]);

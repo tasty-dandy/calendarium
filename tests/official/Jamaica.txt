@@ -1,0 +1,10 @@
+# source: https://jis.gov.jm/information/get-the-facts/jamaican-public-holidays-2017/ (government information service: the ten holidays and the rules of the Holidays (Public General) Act)
+# source: https://jis.gov.jm/observance-of-national-labour-day-2026/ (Labour Day on a Saturday: Monday instead, Saturday not a holiday)
+# source: https://jis.gov.jm/observance-public-holidays-christmas-day-monday-december-26th-boxing-day-tuesday-december-27th/ (Christmas Day on a Sunday: 26 and 27 December)
+# read: direct
+# note: the dates are derived from these rules; no full calendar of these years was read. Boxing Day on a Sunday moves to Monday 27 December (title of https://jis.gov.jm/calendar/boxing-day-observed-on-december-27th/, seen by search).
+2021: 01-01 02-17 04-02 04-05 05-24 08-02 08-06 10-18 12-25 12-27
+2022: 01-01 03-02 04-15 04-18 05-23 08-01 08-06 10-17 12-26 12-27
+2025: 01-01 03-05 04-18 04-21 05-23 08-01 08-06 10-20 12-25 12-26
+2026: 01-01 02-18 04-03 04-06 05-25 08-01 08-06 10-19 12-25 12-26
+2027: 01-01 02-10 03-26 03-29 05-24 08-02 08-06 10-18 12-25 12-27

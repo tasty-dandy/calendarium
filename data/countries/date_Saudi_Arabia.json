@@ -7,13 +7,33 @@
   "Country": "Saudi_Arabia",
   "Culture": "ar-SA",
   "Calendar": "UmAlQura",
+  "Url": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/322",
   "Regions": [],
   "Periods": [
+    {
+      "Name": "Arafat Day",
+      "RuleDate": "12-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Arafat Day" },
+        { "Language": "French", "Name": "Jour d'Arafat" },
+        { "Language": "Spanish", "Name": "Día de Arafat" },
+        { "Language": "German", "Name": "Arafat-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Arafat" }
+      ],
+      "Tags": []
+    },
     {
       "Name": "Eid al Adha",
       "RuleDate": "12-10",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": []
       //"Calendar": "Hijri"
     },
@@ -21,7 +41,13 @@
       "Name": "Eid al Adha 2nd Day",
       "RuleDate": "12-11",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": []
       //"Calendar": "Hijri"
     },
@@ -29,15 +55,40 @@
       "Name": "Eid al Adha 3rd Day",
       "RuleDate": "12-12",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
       "Tags": []
       //"Calendar": "Hijri"
+    },
+    {
+      "Name": "Eid al Fitr Eve (30 Ramadan)",
+      "RuleDate": "(9-29) + 1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr Eve (30 Ramadan)" },
+        { "Language": "French", "Name": "Veille de l'Aïd al-Fitr (30 ramadan)" },
+        { "Language": "Spanish", "Name": "Víspera de Eid al-Fitr (30 de ramadán)" },
+        { "Language": "German", "Name": "Vorabend des Fastenbrechens (30. Ramadan)" },
+        { "Language": "Italian", "Name": "Vigilia di Eid al-Fitr (30 ramadan)" }
+      ],
+      "Tags": []
     },
     {
       "Name": "Eid al Fitr",
       "RuleDate": "10-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": []
       //"Calendar": "Hijri"
     },
@@ -45,7 +96,13 @@
       "Name": "Eid al Fitr 2nd Day",
       "RuleDate": "10-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": []
       //"Calendar": "Hijri"
     },
@@ -53,7 +110,13 @@
       "Name": "Eid al Fitr 3rd Day",
       "RuleDate": "10-3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": []
       //"Calendar": "Hijri"
     },
@@ -64,33 +127,96 @@
       "RuleObserved": "? (THURSDAY | FRIDAY) : >> SATURDAY",
       "Free": true,
       "Calendar": "Gregorian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day",
       "RuleDate": "9-23",
       "YearStart": 2014,
+      "YearEnd": 2019,
       "RuleObserved": "? (FRIDAY | SATURDAY) : >> SUNDAY",
       "Free": true,
       "Calendar": "Gregorian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "National Day",
+      "RuleDate": "9-23",
+      "RuleObserved": "? FRIDAY : << THURSDAY ; ? SATURDAY : >> SUNDAY",
+      "Free": true,
+      "Calendar": "Gregorian",
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Founding Day",
+      "RuleDate": "2-22",
+      "RuleObserved": "? FRIDAY : << THURSDAY ; ? SATURDAY : >> SUNDAY",
+      "Free": true,
+      "Calendar": "Gregorian",
+      "Translations": [
+        { "Language": "English", "Name": "Founding Day" },
+        { "Language": "French", "Name": "Jour de la fondation" },
+        { "Language": "Spanish", "Name": "Día de la Fundación" },
+        { "Language": "German", "Name": "Gründungstag" },
+        { "Language": "Italian", "Name": "Giorno della fondazione" }
+      ],
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "Eid al Adha 4th Day",
       "RuleDate": "12-13",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha 4th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (4e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (4.º día)" },
+        { "Language": "German", "Name": "Opferfest (4. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (4º giorno)" }
+      ],
+      "Tags": [
+        "civil service only"
+      ]
       //"Calendar": "Hijri"
     },
     {
       "Name": "Eid al Adha 5th Day",
       "RuleDate": "12-14",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha 5th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (5e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (5.º día)" },
+        { "Language": "German", "Name": "Opferfest (5. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (5º giorno)" }
+      ],
+      "Tags": [
+        "civil service only"
+      ]
       //"Calendar": "Hijri"
     }
   ]

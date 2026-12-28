@@ -3,105 +3,526 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "El_Salvador",
+  "Url": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/1970-1979/1972/07/886E0.PDF",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "End of year vacation",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "End of year vacation" },
+        { "Language": "French", "Name": "Congé de fin d'année" },
+        { "Language": "Spanish", "Name": "Vacaciones de fin de año" },
+        { "Language": "German", "Name": "Jahresendurlaub" },
+        { "Language": "Italian", "Name": "Vacanze di fine anno" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Holy Week vacation",
+      "RuleDate": "([EASTER]) - 6",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Holy Week vacation" },
+        { "Language": "French", "Name": "Congé de la semaine sainte" },
+        { "Language": "Spanish", "Name": "Vacaciones de Semana Santa" },
+        { "Language": "German", "Name": "Osterwochenurlaub" },
+        { "Language": "Italian", "Name": "Vacanze della Settimana santa" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Holy Week vacation",
+      "RuleDate": "([EASTER]) - 5",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Holy Week vacation" },
+        { "Language": "French", "Name": "Congé de la semaine sainte" },
+        { "Language": "Spanish", "Name": "Vacaciones de Semana Santa" },
+        { "Language": "German", "Name": "Osterwochenurlaub" },
+        { "Language": "Italian", "Name": "Vacanze della Settimana santa" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Holy Week vacation",
+      "RuleDate": "([EASTER]) - 4",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Holy Week vacation" },
+        { "Language": "French", "Name": "Congé de la semaine sainte" },
+        { "Language": "Spanish", "Name": "Vacaciones de Semana Santa" },
+        { "Language": "German", "Name": "Osterwochenurlaub" },
+        { "Language": "Italian", "Name": "Vacanze della Settimana santa" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
     },
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Holy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Holy Saturday",
       "RuleDate": "([EASTER]) - 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Holy Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Holy Week vacation",
+      "RuleDate": "([EASTER]) + 1",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Holy Week vacation" },
+        { "Language": "French", "Name": "Congé de la semaine sainte" },
+        { "Language": "Spanish", "Name": "Vacaciones de Semana Santa" },
+        { "Language": "German", "Name": "Osterwochenurlaub" },
+        { "Language": "Italian", "Name": "Vacanze della Settimana santa" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "5-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": []
+    },
+    {
+      "Name": "Father's Day",
+      "RuleDate": "6-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Father's Day" },
+        { "Language": "French", "Name": "Fête des pères" },
+        { "Language": "Spanish", "Name": "Día del Padre" },
+        { "Language": "German", "Name": "Vatertag" },
+        { "Language": "Italian", "Name": "Festa del papà" }
+      ],
+      "Tags": []
+    },
+    {
+      "Name": "Fiestas Patronales",
+      "RuleDate": "8-1",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Patron Saint Festivities" },
+        { "Language": "French", "Name": "Fêtes patronales" },
+        { "Language": "Spanish", "Name": "Fiestas patronales del Divino Salvador del Mundo" },
+        { "Language": "German", "Name": "Patronatsfeste" },
+        { "Language": "Italian", "Name": "Feste patronali" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Fiestas Patronales",
+      "RuleDate": "8-2",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Patron Saint Festivities" },
+        { "Language": "French", "Name": "Fêtes patronales" },
+        { "Language": "Spanish", "Name": "Fiestas patronales del Divino Salvador del Mundo" },
+        { "Language": "German", "Name": "Patronatsfeste" },
+        { "Language": "Italian", "Name": "Feste patronali" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Fiestas Patronales",
+      "RuleDate": "8-3",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Patron Saint Festivities" },
+        { "Language": "French", "Name": "Fêtes patronales" },
+        { "Language": "Spanish", "Name": "Fiestas patronales del Divino Salvador del Mundo" },
+        { "Language": "German", "Name": "Patronatsfeste" },
+        { "Language": "Italian", "Name": "Feste patronali" }
+      ],
+      "Tags": [
+        "vacation of civil servants",
+        "public holiday in the city of San Salvador"
+      ]
     },
     {
       "Name": "Fiestas Patronales",
       "RuleDate": "8-4",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Patron Saint Festivities" },
+        { "Language": "French", "Name": "Fêtes patronales" },
+        { "Language": "Spanish", "Name": "Fiestas patronales del Divino Salvador del Mundo" },
+        { "Language": "German", "Name": "Patronatsfeste" },
+        { "Language": "Italian", "Name": "Feste patronali" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
     },
     {
       "Name": "Fiestas Patronales",
       "RuleDate": "8-5",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Patron Saint Festivities" },
+        { "Language": "French", "Name": "Fêtes patronales" },
+        { "Language": "Spanish", "Name": "Fiestas patronales del Divino Salvador del Mundo" },
+        { "Language": "German", "Name": "Patronatsfeste" },
+        { "Language": "Italian", "Name": "Feste patronali" }
+      ],
+      "Tags": [
+        "vacation of civil servants",
+        "public holiday in the city of San Salvador"
+      ]
     },
     {
       "Name": "Fiestas Patronales",
       "RuleDate": "8-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Patron Saint Festivities" },
+        { "Language": "French", "Name": "Fêtes patronales" },
+        { "Language": "Spanish", "Name": "Fiestas patronales del Divino Salvador del Mundo" },
+        { "Language": "German", "Name": "Patronatsfeste" },
+        { "Language": "Italian", "Name": "Feste patronali" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "9-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "End of year vacation",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "End of year vacation" },
+        { "Language": "French", "Name": "Congé de fin d'année" },
+        { "Language": "Spanish", "Name": "Vacaciones de fin de año" },
+        { "Language": "German", "Name": "Jahresendurlaub" },
+        { "Language": "Italian", "Name": "Vacanze di fine anno" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "End of year vacation",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "End of year vacation" },
+        { "Language": "French", "Name": "Congé de fin d'année" },
+        { "Language": "Spanish", "Name": "Vacaciones de fin de año" },
+        { "Language": "German", "Name": "Jahresendurlaub" },
+        { "Language": "Italian", "Name": "Vacanze di fine anno" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "End of year vacation",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "End of year vacation" },
+        { "Language": "French", "Name": "Congé de fin d'année" },
+        { "Language": "Spanish", "Name": "Vacaciones de fin de año" },
+        { "Language": "German", "Name": "Jahresendurlaub" },
+        { "Language": "Italian", "Name": "Vacanze di fine anno" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "End of year vacation",
+      "RuleDate": "12-29",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "End of year vacation" },
+        { "Language": "French", "Name": "Congé de fin d'année" },
+        { "Language": "Spanish", "Name": "Vacaciones de fin de año" },
+        { "Language": "German", "Name": "Jahresendurlaub" },
+        { "Language": "Italian", "Name": "Vacanze di fine anno" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "End of year vacation",
+      "RuleDate": "12-30",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "End of year vacation" },
+        { "Language": "French", "Name": "Congé de fin d'année" },
+        { "Language": "Spanish", "Name": "Vacaciones de fin de año" },
+        { "Language": "German", "Name": "Jahresendurlaub" },
+        { "Language": "Italian", "Name": "Vacanze di fine anno" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
+      "Tags": [
+        "vacation of civil servants"
+      ]
+    },
+    {
+      "Name": "Independence Day holiday",
+      "RuleDate": "9-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day holiday" },
+        { "Language": "French", "Name": "Congé de la fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Asueto por la Independencia" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festività per l'indipendenza" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Christmas holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas holiday" },
+        { "Language": "French", "Name": "Congé de Noël" },
+        { "Language": "Spanish", "Name": "Asueto de Navidad" },
+        { "Language": "German", "Name": "Weihnachtsurlaub" },
+        { "Language": "Italian", "Name": "Festività natalizia" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "New Year holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year holiday" },
+        { "Language": "French", "Name": "Congé du Nouvel An" },
+        { "Language": "Spanish", "Name": "Asueto de Año Nuevo" },
+        { "Language": "German", "Name": "Zusätzlicher Neujahrsfeiertag" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "6-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Rain emergency holiday",
+      "RuleDate": "6-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Rain emergency holiday" },
+        { "Language": "French", "Name": "Jour férié en raison des pluies" },
+        { "Language": "Spanish", "Name": "Asueto por la emergencia de lluvias" },
+        { "Language": "German", "Name": "Feiertag wegen des Regennotstands" },
+        { "Language": "Italian", "Name": "Festività per l'emergenza piogge" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
     }
   ],
   "Culture": "es-SV",

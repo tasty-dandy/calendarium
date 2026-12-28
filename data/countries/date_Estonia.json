@@ -3,97 +3,176 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Estonia",
+  "Url": "https://www.riigiteataja.ee/en/eli/ee/527122022003/consolide",
   "Regions": [],
   "Periods": [
     {
       "Name": "Christmas 2nd Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
+      ],
       "Tags": []
     },
     {
       "Name": "May Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "May Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "2-24",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Victory Day",
       "RuleDate": "6-23",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Midsummer Day",
       "RuleDate": "6-24",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Midsummer Day" },
+        { "Language": "French", "Name": "Saint-Jean, fête de l'été" },
+        { "Language": "Spanish", "Name": "Fiesta del solsticio de verano" },
+        { "Language": "German", "Name": "Mittsommer" },
+        { "Language": "Italian", "Name": "Festa di mezza estate" }
+      ],
       "Tags": []
     },
     {
       "Name": "Re-Independence Day",
       "RuleDate": "8-20",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Re-Independence Day" },
+        { "Language": "French", "Name": "Restauration de l'indépendance" },
+        { "Language": "Spanish", "Name": "Restauración de la Independencia" },
+        { "Language": "German", "Name": "Wiederherstellung der Unabhängigkeit" },
+        { "Language": "Italian", "Name": "Restaurazione dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
     }
   ],

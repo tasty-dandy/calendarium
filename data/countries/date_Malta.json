@@ -3,125 +3,228 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Malta",
+  "Url": "https://www.gov.mt/en/About%20Malta/Pages/Public%20Holidays.aspx",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Feast of Saint Paul's Shipwreck",
       "RuleDate": "2-10",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Feast of Saint Paul's Shipwreck" },
+        { "Language": "French", "Name": "Naufrage de saint Paul" },
+        { "Language": "Spanish", "Name": "Naufragio de San Pablo" },
+        { "Language": "German", "Name": "Schiffbruch des heiligen Paulus" },
+        { "Language": "Italian", "Name": "Naufragio di San Paolo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Feast of Saint Joseph",
       "RuleDate": "3-19",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Feast of Saint Joseph" },
+        { "Language": "French", "Name": "Saint-Joseph" },
+        { "Language": "Spanish", "Name": "San José" },
+        { "Language": "German", "Name": "Josefstag" },
+        { "Language": "Italian", "Name": "San Giuseppe" }
+      ],
       "Tags": []
     },
     {
       "Name": "Freedom Day",
       "RuleDate": "3-31",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Freedom Day" },
+        { "Language": "French", "Name": "Jour de la liberté" },
+        { "Language": "Spanish", "Name": "Día de la Libertad" },
+        { "Language": "German", "Name": "Tag der Freiheit" },
+        { "Language": "Italian", "Name": "Giorno della libertà" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Worker's Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Worker's Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Sette Giugno",
       "RuleDate": "6-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sette Giugno" },
+        { "Language": "French", "Name": "Sette Giugno (7 juin 1919)" },
+        { "Language": "Spanish", "Name": "Sette Giugno (7 de junio de 1919)" },
+        { "Language": "German", "Name": "Sette Giugno (7. Juni 1919)" },
+        { "Language": "Italian", "Name": "Sette Giugno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Feast of Saints Peter and Paul",
       "RuleDate": "6-29",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Feast of Saints Peter and Paul" },
+        { "Language": "French", "Name": "Saints Pierre et Paul" },
+        { "Language": "Spanish", "Name": "San Pedro y San Pablo" },
+        { "Language": "German", "Name": "Peter und Paul" },
+        { "Language": "Italian", "Name": "Santi Pietro e Paolo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Feast of Our Lady of Victories",
       "RuleDate": "9-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Feast of Our Lady of Victories" },
+        { "Language": "French", "Name": "Notre-Dame des Victoires" },
+        { "Language": "Spanish", "Name": "Nuestra Señora de las Victorias" },
+        { "Language": "German", "Name": "Fest Unserer Lieben Frau vom Siege" },
+        { "Language": "Italian", "Name": "Nostra Signora delle Vittorie" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "9-21",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Republic Day",
       "RuleDate": "12-13",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day" },
+        { "Language": "French", "Name": "Fête de la République" },
+        { "Language": "Spanish", "Name": "Día de la República" },
+        { "Language": "German", "Name": "Tag der Republik" },
+        { "Language": "Italian", "Name": "Festa della Repubblica" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
     }
   ],

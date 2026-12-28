@@ -3,51 +3,117 @@
   "Country": "Pakistan",
   "Culture": "ur-PK",
   "Calendar": "Gregorian",
+  "Url": "https://cabinet.gov.pk/Detail/OTE2ODBiYmItZmI0MS00NDAwLWE5NGUtYmE1MGVjYzllMzAz",
   "Regions": [],
   "Periods": [
     {
       "Name": "Kashmir Day",
       "RuleDate": "2-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Kashmir Day" },
+        { "Language": "French", "Name": "Jour du Cachemire" },
+        { "Language": "Spanish", "Name": "Día de Cachemira" },
+        { "Language": "German", "Name": "Kaschmir-Tag" },
+        { "Language": "Italian", "Name": "Giorno del Kashmir" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "General Election Day",
+      "RuleDate": "2-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "General Election Day" },
+        { "Language": "French", "Name": "Élections générales" },
+        { "Language": "Spanish", "Name": "Elecciones generales" },
+        { "Language": "German", "Name": "Allgemeine Wahlen" },
+        { "Language": "Italian", "Name": "Elezioni generali" }
+      ],
+      "Tags": [],
+      "YearStart": 2024,
+      "YearEnd": 2024
     },
     {
       "Name": "Pakistan Day",
       "RuleDate": "3-23",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Pakistan Day" },
+        { "Language": "French", "Name": "Jour du Pakistan" },
+        { "Language": "Spanish", "Name": "Día de Pakistán" },
+        { "Language": "German", "Name": "Pakistan-Tag" },
+        { "Language": "Italian", "Name": "Giorno del Pakistan" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Youm-e-Takbeer",
+      "RuleDate": "5-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Youm-e-Takbeer" },
+        { "Language": "French", "Name": "Jour des essais nucléaires (Youm-e-Takbeer)" },
+        { "Language": "Spanish", "Name": "Día de los ensayos nucleares (Youm-e-Takbeer)" },
+        { "Language": "German", "Name": "Tag der Atomtests (Youm-e-Takbeer)" },
+        { "Language": "Italian", "Name": "Giorno dei test nucleari (Youm-e-Takbeer)" }
+      ],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Independence Day",
       "RuleDate": "8-14",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Iqbal Day",
       "RuleDate": "11-9",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "restored as a public holiday in 2024"
+      "Translations": [
+        { "Language": "English", "Name": "Iqbal Day" },
+        { "Language": "French", "Name": "Jour d'Iqbal" },
+        { "Language": "Spanish", "Name": "Día de Iqbal" },
+        { "Language": "German", "Name": "Iqbal-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Iqbal" }
       ],
-      "YearStart": 2024
+      "Tags": [
+        "restored as a public holiday in 2022"
+      ],
+      "YearStart": 2022
     },
     {
       "Name": "Quaid-e-Azam Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Quaid-e-Azam Day" },
+        { "Language": "French", "Name": "Naissance de Muhammad Ali Jinnah" },
+        { "Language": "Spanish", "Name": "Natalicio de Muhammad Ali Yinnah" },
+        { "Language": "German", "Name": "Geburtstag von Muhammad Ali Jinnah" },
+        { "Language": "Italian", "Name": "Nascita di Muhammad Ali Jinnah" }
+      ],
       "Tags": []
     },
     {
@@ -55,7 +121,13 @@
       "RuleDate": "1-9",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Tasua" },
+        { "Language": "French", "Name": "Tassoua" },
+        { "Language": "Spanish", "Name": "Tasua" },
+        { "Language": "German", "Name": "Tasua" },
+        { "Language": "Italian", "Name": "Tasua" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -65,7 +137,13 @@
       "RuleDate": "1-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ashura" },
+        { "Language": "French", "Name": "Achoura" },
+        { "Language": "Spanish", "Name": "Ashura" },
+        { "Language": "German", "Name": "Aschura" },
+        { "Language": "Italian", "Name": "Ashura" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -75,7 +153,13 @@
       "RuleDate": "3-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid Milad-un-Nabi" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -85,7 +169,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -95,7 +185,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -105,17 +201,66 @@
       "RuleDate": "10-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
-      ]
+      ],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Eid-ul-Fitr 3rd Day",
+      "RuleDate": "10-3",
+      "Free": false,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day",
+        "two days only by the notification of March 2026"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Eid-ul-Fitr 3rd Day",
+      "RuleDate": "10-3",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Eid-ul-Azha",
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Azha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -125,7 +270,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Azha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -135,10 +286,34 @@
       "RuleDate": "12-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Azha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
+    },
+    {
+      "Name": "Eid-ul-Azha 4th Day",
+      "RuleDate": "12-13",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Azha 4th Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (4e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (4.º día)" },
+        { "Language": "German", "Name": "Opferfest (4. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (4º giorno)" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
     }
   ]
 }

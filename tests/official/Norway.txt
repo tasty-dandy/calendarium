@@ -1,0 +1,7 @@
+# source: https://lovdata.no/dokument/NL/lov/1995-02-24-12 (Act on public holidays, section 2)
+# source: https://lovdata.no/dokument/NL/lov/1947-04-26-1 (Act on 1 and 17 May)
+# read: direct
+# note: all dates are derived from the two acts, not from a published calendar.
+2025: 01-01 04-17 04-18 04-20 04-21 05-01 05-17 05-29 06-08 06-09 12-25 12-26
+2026: 01-01 04-02 04-03 04-05 04-06 05-01 05-14 05-17 05-24 05-25 12-25 12-26
+2027: 01-01 03-25 03-26 03-28 03-29 05-01 05-06 05-16 05-17 12-25 12-26

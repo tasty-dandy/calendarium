@@ -3,6 +3,7 @@
   "Country": "Macedonia_FYRO",
   "Culture": "mk-MK",
   "Calendar": "Gregorian",
+  "Url": "https://www.mtsp.gov.mk/programa-za-nerabotni-denovi.nspx",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,14 +25,26 @@
       "RuleDate": "1-7",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas" },
+        { "Language": "French", "Name": "Noël orthodoxe" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale ortodosso" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
@@ -33,7 +52,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -41,7 +66,13 @@
       "RuleDate": "5-24",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Saints Cyril and Methodius Day" },
+        { "Language": "French", "Name": "Saints Cyrille et Méthode" },
+        { "Language": "Spanish", "Name": "Santos Cirilo y Metodio" },
+        { "Language": "German", "Name": "Heilige Kyrill und Method" },
+        { "Language": "Italian", "Name": "Santi Cirillo e Metodio" }
+      ],
       "Tags": []
     },
     {
@@ -49,7 +80,13 @@
       "RuleDate": "8-2",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day" },
+        { "Language": "French", "Name": "Fête de la République" },
+        { "Language": "Spanish", "Name": "Día de la República" },
+        { "Language": "German", "Name": "Tag der Republik" },
+        { "Language": "Italian", "Name": "Festa della Repubblica" }
+      ],
       "Tags": []
     },
     {
@@ -57,7 +94,13 @@
       "RuleDate": "9-8",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -65,7 +108,13 @@
       "RuleDate": "10-11",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Uprising Day" },
+        { "Language": "French", "Name": "Jour du soulèvement populaire" },
+        { "Language": "Spanish", "Name": "Día del Levantamiento Popular" },
+        { "Language": "German", "Name": "Tag des Volksaufstands" },
+        { "Language": "Italian", "Name": "Giorno della rivolta popolare" }
+      ],
       "Tags": []
     },
     {
@@ -73,7 +122,13 @@
       "RuleDate": "10-23",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Revolutionary Struggle Day" },
+        { "Language": "French", "Name": "Jour de la lutte révolutionnaire" },
+        { "Language": "Spanish", "Name": "Día de la Lucha Revolucionaria" },
+        { "Language": "German", "Name": "Tag des revolutionären Kampfes" },
+        { "Language": "Italian", "Name": "Giorno della lotta rivoluzionaria" }
+      ],
       "Tags": []
     },
     {
@@ -81,7 +136,13 @@
       "RuleDate": "12-8",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Clement of Ohrid Day" },
+        { "Language": "French", "Name": "Saint-Clément d'Ohrid" },
+        { "Language": "Spanish", "Name": "San Clemente de Ohrid" },
+        { "Language": "German", "Name": "Tag des heiligen Kliment von Ohrid" },
+        { "Language": "Italian", "Name": "San Clemente di Ocrida" }
+      ],
       "Tags": []
     },
     {
@@ -90,10 +151,67 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
+    },
+    {
+      "Name": "Parliamentary Election Day",
+      "RuleDate": "7-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Parliamentary Election Day" },
+        { "Language": "French", "Name": "Élections législatives" },
+        { "Language": "Spanish", "Name": "Elecciones parlamentarias" },
+        { "Language": "German", "Name": "Parlamentswahl" },
+        { "Language": "Italian", "Name": "Elezioni parlamentari" }
+      ],
+      "Tags": [
+        "one-off, declared by the government"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Presidential Election Day",
+      "RuleDate": "4-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Election Day" },
+        { "Language": "French", "Name": "Élection présidentielle" },
+        { "Language": "Spanish", "Name": "Elecciones presidenciales" },
+        { "Language": "German", "Name": "Präsidentschaftswahl" },
+        { "Language": "Italian", "Name": "Elezioni presidenziali" }
+      ],
+      "Tags": [
+        "one-off, declared by the government"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Parliamentary and Presidential Election Day",
+      "RuleDate": "5-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Parliamentary and Presidential Election Day" },
+        { "Language": "French", "Name": "Élections législatives et présidentielle" },
+        { "Language": "Spanish", "Name": "Elecciones parlamentarias y presidenciales" },
+        { "Language": "German", "Name": "Parlaments- und Präsidentschaftswahl" },
+        { "Language": "Italian", "Name": "Elezioni parlamentari e presidenziali" }
+      ],
+      "Tags": [
+        "one-off, declared by the government"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
     }
   ]
 }

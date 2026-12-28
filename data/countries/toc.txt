@@ -33,7 +33,6 @@ Dominican_Republic;es-DO;date_Dominican_Republic.json
 Ecuador;es-EC;date_Ecuador.json
 Egypt;ar-EG;date_Egypt.json
 El_Salvador;es-SV;date_El_Salvador.json
-Equatorial_Guinea;es-GQ;date_Equatorial_Guinea.json
 Estonia;et-EE;date_Estonia.json
 Finland;fi-FI;date_Finland.json
 France;fr-FR;date_France.json

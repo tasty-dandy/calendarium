@@ -3,113 +3,639 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Costa_Rica",
-  "Url": "https://www.citipedia.info/fr/holidays/costa-rica",
+  "Url": "https://www.mtss.go.cr/temas-laborales/feriados/feriados_calendario_2026.pdf",
   "Regions": [],
   "Periods": [
     {
       "Name": "Anexión de Guanacaste",
       "RuleDate": "7-25",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Annexation of Guanacaste" },
+        { "Language": "French", "Name": "Annexion du Guanacaste" },
+        { "Language": "Spanish", "Name": "Anexión de Guanacaste" },
+        { "Language": "German", "Name": "Anschluss von Guanacaste" },
+        { "Language": "Italian", "Name": "Annessione di Guanacaste" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Annexation of Guanacaste" },
+        { "Language": "French", "Name": "Annexion du Guanacaste" },
+        { "Language": "Spanish", "Name": "Anexión de Guanacaste" },
+        { "Language": "German", "Name": "Anschluss von Guanacaste" },
+        { "Language": "Italian", "Name": "Annessione di Guanacaste" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Annexation of Guanacaste" },
+        { "Language": "French", "Name": "Annexion du Guanacaste" },
+        { "Language": "Spanish", "Name": "Anexión de Guanacaste" },
+        { "Language": "German", "Name": "Anschluss von Guanacaste" },
+        { "Language": "Italian", "Name": "Annessione di Guanacaste" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Annexation of Guanacaste" },
+        { "Language": "French", "Name": "Annexion du Guanacaste" },
+        { "Language": "Spanish", "Name": "Anexión de Guanacaste" },
+        { "Language": "German", "Name": "Anschluss von Guanacaste" },
+        { "Language": "Italian", "Name": "Annessione di Guanacaste" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Annexation of Guanacaste" },
+        { "Language": "French", "Name": "Annexion du Guanacaste" },
+        { "Language": "Spanish", "Name": "Anexión de Guanacaste" },
+        { "Language": "German", "Name": "Anschluss von Guanacaste" },
+        { "Language": "Italian", "Name": "Annessione di Guanacaste" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Annexation of Guanacaste" },
+        { "Language": "French", "Name": "Annexion du Guanacaste" },
+        { "Language": "Spanish", "Name": "Anexión de Guanacaste" },
+        { "Language": "German", "Name": "Anschluss von Guanacaste" },
+        { "Language": "Italian", "Name": "Annessione di Guanacaste" }
+      ],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Our Lady of the Angels",
       "RuleDate": "8-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Our Lady of the Angels" },
+        { "Language": "French", "Name": "Notre-Dame des Anges" },
+        { "Language": "Spanish", "Name": "Virgen de los Ángeles" },
+        { "Language": "German", "Name": "Unsere Liebe Frau von den Engeln" },
+        { "Language": "Italian", "Name": "Nostra Signora degli Angeli" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Holy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "9-15",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "RuleObserved": "? WEDNESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [],
+      "YearStart": 2023
     },
     {
       "Name": "Juan Santamaría",
       "RuleDate": "4-11",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Juan Santamaría Day" },
+        { "Language": "French", "Name": "Jour de Juan Santamaría" },
+        { "Language": "Spanish", "Name": "Día de Juan Santamaría" },
+        { "Language": "German", "Name": "Juan-Santamaría-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Juan Santamaría" }
+      ],
+      "Tags": [],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Juan Santamaría",
+      "RuleDate": "4-11",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Juan Santamaría Day" },
+        { "Language": "French", "Name": "Jour de Juan Santamaría" },
+        { "Language": "Spanish", "Name": "Día de Juan Santamaría" },
+        { "Language": "German", "Name": "Juan-Santamaría-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Juan Santamaría" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Juan Santamaría",
+      "RuleDate": "4-11",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Juan Santamaría Day" },
+        { "Language": "French", "Name": "Jour de Juan Santamaría" },
+        { "Language": "Spanish", "Name": "Día de Juan Santamaría" },
+        { "Language": "German", "Name": "Juan-Santamaría-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Juan Santamaría" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Juan Santamaría",
+      "RuleDate": "4-11",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Juan Santamaría Day" },
+        { "Language": "French", "Name": "Jour de Juan Santamaría" },
+        { "Language": "Spanish", "Name": "Día de Juan Santamaría" },
+        { "Language": "German", "Name": "Juan-Santamaría-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Juan Santamaría" }
+      ],
+      "Tags": [],
+      "YearStart": 2025
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Labor Day",
+      "RuleDate": "5-1",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Labor Day",
+      "RuleDate": "5-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Mother's Day",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Day of the Cultures",
       "RuleDate": "10-12",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Cultures" },
+        { "Language": "French", "Name": "Jour des cultures" },
+        { "Language": "Spanish", "Name": "Día de las Culturas" },
+        { "Language": "German", "Name": "Tag der Kulturen" },
+        { "Language": "Italian", "Name": "Giorno delle culture" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Day of the Cultures",
+      "RuleDate": "10-12",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Cultures" },
+        { "Language": "French", "Name": "Jour des cultures" },
+        { "Language": "Spanish", "Name": "Día de las Culturas" },
+        { "Language": "German", "Name": "Tag der Kulturen" },
+        { "Language": "Italian", "Name": "Giorno delle culture" }
+      ],
+      "Tags": [],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Army Abolition Day" },
+        { "Language": "French", "Name": "Abolition de l'armée" },
+        { "Language": "Spanish", "Name": "Día de la Abolición del Ejército" },
+        { "Language": "German", "Name": "Tag der Abschaffung der Armee" },
+        { "Language": "Italian", "Name": "Giorno dell'abolizione dell'esercito" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "RuleObserved": "? WEDNESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Army Abolition Day" },
+        { "Language": "French", "Name": "Abolition de l'armée" },
+        { "Language": "Spanish", "Name": "Día de la Abolición del Ejército" },
+        { "Language": "German", "Name": "Tag der Abschaffung der Armee" },
+        { "Language": "Italian", "Name": "Giorno dell'abolizione dell'esercito" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Army Abolition Day" },
+        { "Language": "French", "Name": "Abolition de l'armée" },
+        { "Language": "Spanish", "Name": "Día de la Abolición del Ejército" },
+        { "Language": "German", "Name": "Tag der Abschaffung der Armee" },
+        { "Language": "Italian", "Name": "Giorno dell'abolizione dell'esercito" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Army Abolition Day" },
+        { "Language": "French", "Name": "Abolition de l'armée" },
+        { "Language": "Spanish", "Name": "Día de la Abolición del Ejército" },
+        { "Language": "German", "Name": "Tag der Abschaffung der Armee" },
+        { "Language": "Italian", "Name": "Giorno dell'abolizione dell'esercito" }
+      ],
+      "Tags": [],
+      "YearStart": 2023
+    },
+    {
+      "Name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "RuleDate": "8-31",
+      "RuleObserved": "? WEDNESDAY : >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Black Person and Afro-Costa Rican Culture" },
+        { "Language": "French", "Name": "Jour de la personne noire et de la culture afro-costaricienne" },
+        { "Language": "Spanish", "Name": "Día de la Persona Negra y la Cultura Afrocostarricense" },
+        { "Language": "German", "Name": "Tag der Schwarzen und der afro-costa-ricanischen Kultur" },
+        { "Language": "Italian", "Name": "Giorno della persona nera e della cultura afro-costaricana" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "RuleDate": "8-31",
+      "RuleObserved": "? THURSDAY : >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Black Person and Afro-Costa Rican Culture" },
+        { "Language": "French", "Name": "Jour de la personne noire et de la culture afro-costaricienne" },
+        { "Language": "Spanish", "Name": "Día de la Persona Negra y la Cultura Afrocostarricense" },
+        { "Language": "German", "Name": "Tag der Schwarzen und der afro-costa-ricanischen Kultur" },
+        { "Language": "Italian", "Name": "Giorno della persona nera e della cultura afro-costaricana" }
+      ],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "RuleDate": "8-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Black Person and Afro-Costa Rican Culture" },
+        { "Language": "French", "Name": "Jour de la personne noire et de la culture afro-costaricienne" },
+        { "Language": "Spanish", "Name": "Día de la Persona Negra y la Cultura Afrocostarricense" },
+        { "Language": "German", "Name": "Tag der Schwarzen und der afro-costa-ricanischen Kultur" },
+        { "Language": "Italian", "Name": "Giorno della persona nera e della cultura afro-costaricana" }
+      ],
+      "Tags": [],
+      "YearStart": 2024
     }
   ],
   "Culture": "es-CR",

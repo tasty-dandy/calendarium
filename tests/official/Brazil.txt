@@ -1,0 +1,13 @@
+# source: https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026 (management ministry, national holidays of 2026, order MGI 11.460/2025)
+# source: https://www.planalto.gov.br/ccivil_03/leis/l4737compilado.htm (electoral code, art. 380: election day is a national holiday)
+# read: search
+# note: 2026 comes from the published calendar plus the two election Sundays; the other years are derived from the laws (662/1949, 6.802/1980, 14.759/2023).
+# note: the calendar does not list election days and some labour courts hold that art. 380 no longer applies; the electoral court says it does. Second rounds are listed only when a president was elected (2022, 2026).
+# note: Carnival and Corpus Christi are optional days for the civil service, not holidays. State and municipal holidays are not covered.
+# note: law 15.421/2026 only allows holidays to be declared during the 2027 Women's World Cup; none was found declared.
+2022: 01-01 04-15 04-21 05-01 09-07 10-02 10-12 10-30 11-02 11-15 12-25
+2023: 01-01 04-07 04-21 05-01 09-07 10-12 11-02 11-15 12-25
+2024: 01-01 03-29 04-21 05-01 09-07 10-06 10-12 11-02 11-15 11-20 12-25
+2025: 01-01 04-18 04-21 05-01 09-07 10-12 11-02 11-15 11-20 12-25
+2026: 01-01 04-03 04-21 05-01 09-07 10-04 10-12 10-25 11-02 11-15 11-20 12-25
+2027: 01-01 03-26 04-21 05-01 09-07 10-12 11-02 11-15 11-20 12-25

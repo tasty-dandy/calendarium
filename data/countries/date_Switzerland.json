@@ -3,84 +3,3458 @@
   "Country": "Switzerland",
   "Culture": "de-CH",
   "Calendar": "Gregorian",
-  "Url": "https://www.ch.ch/en/public-holidays/",
-  "Regions": [],
+  "Url": "https://www.bj.admin.ch/dam/de/sd-web/MW4dthCLc4Nv/kant-feiertage.pdf",
+  "Regions": [
+    {
+      "Key": "AG",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "AI",
+      "Periods": [
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Maurice",
+          "RuleDate": "9-22",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Maurice" },
+            { "Language": "French", "Name": "Saint-Maurice" },
+            { "Language": "Spanish", "Name": "San Mauricio" },
+            { "Language": "German", "Name": "Mauritiustag" },
+            { "Language": "Italian", "Name": "San Maurizio" }
+          ],
+          "Tags": [
+            "inner part of the canton only"
+          ]
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2021,
+          "YearEnd": 2022
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2024,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2027,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2029,
+          "YearEnd": 2033
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2035,
+          "YearEnd": 2036
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2038,
+          "YearEnd": 2042
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2044,
+          "YearEnd": 2044
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2046,
+          "YearEnd": 2047
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2049,
+          "YearEnd": 2050
+        }
+      ]
+    },
+    {
+      "Key": "AR",
+      "Periods": [
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2021,
+          "YearEnd": 2022
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2024,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2027,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2029,
+          "YearEnd": 2033
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2035,
+          "YearEnd": 2036
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2038,
+          "YearEnd": 2042
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2044,
+          "YearEnd": 2044
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2046,
+          "YearEnd": 2047
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2049,
+          "YearEnd": 2050
+        }
+      ]
+    },
+    {
+      "Key": "BE",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "BL",
+      "Periods": [
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "BS",
+      "Periods": [
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "FR",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "GE",
+      "Periods": [
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Geneva Fast",
+          "RuleDate": "((9-1) >> SUNDAY) + 4",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Geneva Fast" },
+            { "Language": "French", "Name": "Jeûne genevois" },
+            { "Language": "Spanish", "Name": "Ayuno de Ginebra" },
+            { "Language": "German", "Name": "Genfer Bettag" },
+            { "Language": "Italian", "Name": "Digiuno ginevrino" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Restoration of the Republic",
+          "RuleDate": "12-31",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Restoration of the Republic" },
+            { "Language": "French", "Name": "Restauration de la République" },
+            { "Language": "Spanish", "Name": "Restauración de la República" },
+            { "Language": "German", "Name": "Wiederherstellung der Republik" },
+            { "Language": "Italian", "Name": "Restaurazione della Repubblica" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "GL",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearEnd": 2020
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2021,
+          "YearEnd": 2021
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2022,
+          "YearEnd": 2022
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2023,
+          "YearEnd": 2023
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2024,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2027,
+          "YearEnd": 2033
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2034,
+          "YearEnd": 2034
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2035,
+          "YearEnd": 2036
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2037,
+          "YearEnd": 2037
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2038,
+          "YearEnd": 2038
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2039,
+          "YearEnd": 2039
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2040,
+          "YearEnd": 2041
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2042,
+          "YearEnd": 2042
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2043,
+          "YearEnd": 2044
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2045,
+          "YearEnd": 2045
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2046,
+          "YearEnd": 2047
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2048,
+          "YearEnd": 2048
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2049,
+          "YearEnd": 2049
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-8) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2050,
+          "YearEnd": 2050
+        },
+        {
+          "Name": "Näfels Battle Day",
+          "RuleDate": "(4-1) >> THURSDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Näfels Battle Day" },
+            { "Language": "French", "Name": "Commémoration de la bataille de Näfels" },
+            { "Language": "Spanish", "Name": "Conmemoración de la batalla de Näfels" },
+            { "Language": "German", "Name": "Fahrtsfest" },
+            { "Language": "Italian", "Name": "Commemorazione della battaglia di Näfels" }
+          ],
+          "Tags": [
+            "first Thursday of April, a week later in Holy Week"
+          ],
+          "YearStart": 2051
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "GR",
+      "Periods": [
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "JU",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Jura Plebiscite Day",
+          "RuleDate": "6-23",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Jura Plebiscite Day" },
+            { "Language": "French", "Name": "Commémoration du plébiscite jurassien" },
+            { "Language": "Spanish", "Name": "Conmemoración del plebiscito del Jura" },
+            { "Language": "German", "Name": "Gedenktag des Juraplebiszits" },
+            { "Language": "Italian", "Name": "Commemorazione del plebiscito giurassiano" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "LU",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "NE",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahrstag" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": [
+            "2 January is a holiday when 1 January is a Sunday"
+          ]
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": [
+            "26 December is a holiday when 25 December is a Sunday"
+          ]
+        },
+        {
+          "Name": "Instauration of the Republic",
+          "RuleDate": "3-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Instauration of the Republic" },
+            { "Language": "French", "Name": "Instauration de la République" },
+            { "Language": "Spanish", "Name": "Instauración de la República" },
+            { "Language": "German", "Name": "Tag der Ausrufung der Republik" },
+            { "Language": "Italian", "Name": "Instaurazione della Repubblica" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "NW",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Joseph's Day",
+          "RuleDate": "3-19",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Joseph's Day" },
+            { "Language": "French", "Name": "Saint-Joseph" },
+            { "Language": "Spanish", "Name": "San José" },
+            { "Language": "German", "Name": "Josephstag" },
+            { "Language": "Italian", "Name": "San Giuseppe" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "OW",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Nicholas of Flüe",
+          "RuleDate": "9-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Nicholas of Flüe" },
+            { "Language": "French", "Name": "Saint-Nicolas de Flüe" },
+            { "Language": "Spanish", "Name": "San Nicolás de Flüe" },
+            { "Language": "German", "Name": "Bruderklausenfest" },
+            { "Language": "Italian", "Name": "San Nicolao della Flüe" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "SG",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "SH",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "SO",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "half day",
+            "from noon"
+          ]
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "SZ",
+      "Periods": [
+        {
+          "Name": "Epiphany",
+          "RuleDate": "1-6",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Epiphany" },
+            { "Language": "French", "Name": "Épiphanie" },
+            { "Language": "Spanish", "Name": "Epifanía del Señor" },
+            { "Language": "German", "Name": "Dreikönigstag" },
+            { "Language": "Italian", "Name": "Epifania" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Joseph's Day",
+          "RuleDate": "3-19",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Joseph's Day" },
+            { "Language": "French", "Name": "Saint-Joseph" },
+            { "Language": "Spanish", "Name": "San José" },
+            { "Language": "German", "Name": "Josephstag" },
+            { "Language": "Italian", "Name": "San Giuseppe" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "TG",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "TI",
+      "Periods": [
+        {
+          "Name": "Epiphany",
+          "RuleDate": "1-6",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Epiphany" },
+            { "Language": "French", "Name": "Épiphanie" },
+            { "Language": "Spanish", "Name": "Epifanía del Señor" },
+            { "Language": "German", "Name": "Dreikönigstag" },
+            { "Language": "Italian", "Name": "Epifania" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Joseph's Day",
+          "RuleDate": "3-19",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Joseph's Day" },
+            { "Language": "French", "Name": "Saint-Joseph" },
+            { "Language": "Spanish", "Name": "San José" },
+            { "Language": "German", "Name": "Josephstag" },
+            { "Language": "Italian", "Name": "San Giuseppe" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Saints Peter and Paul",
+          "RuleDate": "6-29",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Saints Peter and Paul" },
+            { "Language": "French", "Name": "Saints Pierre et Paul" },
+            { "Language": "Spanish", "Name": "San Pedro y San Pablo" },
+            { "Language": "German", "Name": "Peter und Paul" },
+            { "Language": "Italian", "Name": "San Pietro e Paolo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "UR",
+      "Periods": [
+        {
+          "Name": "Epiphany",
+          "RuleDate": "1-6",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Epiphany" },
+            { "Language": "French", "Name": "Épiphanie" },
+            { "Language": "Spanish", "Name": "Epifanía del Señor" },
+            { "Language": "German", "Name": "Dreikönigstag" },
+            { "Language": "Italian", "Name": "Epifania" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Joseph's Day",
+          "RuleDate": "3-19",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Joseph's Day" },
+            { "Language": "French", "Name": "Saint-Joseph" },
+            { "Language": "Spanish", "Name": "San José" },
+            { "Language": "German", "Name": "Josephstag" },
+            { "Language": "Italian", "Name": "San Giuseppe" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2021,
+          "YearEnd": 2022
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2024,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2027,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2029,
+          "YearEnd": 2033
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2035,
+          "YearEnd": 2036
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2038,
+          "YearEnd": 2042
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2044,
+          "YearEnd": 2044
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2046,
+          "YearEnd": 2047
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not kept when Christmas is a Monday or a Friday"
+          ],
+          "YearStart": 2049,
+          "YearEnd": 2050
+        }
+      ]
+    },
+    {
+      "Key": "VD",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Federal Fast Monday",
+          "RuleDate": "((9-15) >> SUNDAY) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Federal Fast Monday" },
+            { "Language": "French", "Name": "Lundi du Jeûne fédéral" },
+            { "Language": "Spanish", "Name": "Lunes del Ayuno Federal" },
+            { "Language": "German", "Name": "Bettagsmontag" },
+            { "Language": "Italian", "Name": "Lunedì del Digiuno federale" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "VS",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Joseph's Day",
+          "RuleDate": "3-19",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Joseph's Day" },
+            { "Language": "French", "Name": "Saint-Joseph" },
+            { "Language": "Spanish", "Name": "San José" },
+            { "Language": "German", "Name": "Josephstag" },
+            { "Language": "Italian", "Name": "San Giuseppe" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "ZG",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Corpus Christi",
+          "RuleDate": "([EASTER]) + 60",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Corpus Christi" },
+            { "Language": "French", "Name": "Fête-Dieu" },
+            { "Language": "Spanish", "Name": "Corpus Christi" },
+            { "Language": "German", "Name": "Fronleichnam" },
+            { "Language": "Italian", "Name": "Corpus Domini" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Immaculate Conception",
+          "RuleDate": "12-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Immaculate Conception" },
+            { "Language": "French", "Name": "Immaculée Conception" },
+            { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+            { "Language": "German", "Name": "Mariä Empfängnis" },
+            { "Language": "Italian", "Name": "Immacolata Concezione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "ZH",
+      "Periods": [
+        {
+          "Name": "Berchtold's Day",
+          "RuleDate": "1-2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Berchtold's Day" },
+            { "Language": "French", "Name": "Saint-Berchtold" },
+            { "Language": "Spanish", "Name": "Día de Berchtold" },
+            { "Language": "German", "Name": "Berchtoldstag" },
+            { "Language": "Italian", "Name": "San Bertoldo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "5-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Whit Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Whit Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "St. Stephen's Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "St. Stephen's Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "San Esteban" },
+            { "Language": "German", "Name": "Stephanstag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "German",
-          "Name": "Neujahrstag"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrstag" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
-    },
-    {
-      "Name": "Good Friday",
-      "RuleDate": "([EASTER]) - 2",
-      "Free": true,
-      "Translations": [
-        {
-          "Language": "German",
-          "Name": "Karfreitag"
-        }
-      ],
-      "Tags": [
-        "most cantons (not TI, VS)"
-      ]
-    },
-    {
-      "Name": "Easter Monday",
-      "RuleDate": "([EASTER]) + 1",
-      "Free": true,
-      "Translations": [
-        {
-          "Language": "German",
-          "Name": "Ostermontag"
-        }
-      ],
-      "Tags": [
-        "most cantons"
-      ]
     },
     {
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
       "Translations": [
-        {
-          "Language": "German",
-          "Name": "Auffahrt"
-        }
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Auffahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
       ],
       "Tags": []
-    },
-    {
-      "Name": "Whit Monday",
-      "RuleDate": "([EASTER]) + 50",
-      "Free": true,
-      "Translations": [
-        {
-          "Language": "German",
-          "Name": "Pfingstmontag"
-        }
-      ],
-      "Tags": [
-        "most cantons"
-      ]
     },
     {
       "Name": "National Day",
       "RuleDate": "8-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "German",
-          "Name": "Bundesfeier"
-        }
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale suisse" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Bundesfeier" },
+        { "Language": "Italian", "Name": "Festa nazionale svizzera" }
       ],
       "Tags": []
     },
@@ -89,26 +3463,13 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "German",
-          "Name": "Weihnachten"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
-    },
-    {
-      "Name": "St. Stephen's Day",
-      "RuleDate": "12-26",
-      "Free": true,
-      "Translations": [
-        {
-          "Language": "German",
-          "Name": "Stephanstag"
-        }
-      ],
-      "Tags": [
-        "most cantons"
-      ]
     }
   ]
 }

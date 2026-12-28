@@ -3,6 +3,7 @@
   "Country": "Bulgaria",
   "Culture": "bg-BG",
   "Calendar": "Gregorian",
+  "Url": "https://www.parliament.bg/bg/24",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,35 +25,65 @@
       "RuleDate": "3-3",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([ORTHODOX_EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Holy Saturday",
       "RuleDate": "([ORTHODOX_EASTER]) - 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Holy Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[ORTHODOX_EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
@@ -54,7 +91,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -62,7 +105,13 @@
       "RuleDate": "5-6",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. George's Day" },
+        { "Language": "French", "Name": "Saint-Georges" },
+        { "Language": "Spanish", "Name": "San Jorge" },
+        { "Language": "German", "Name": "Georgstag" },
+        { "Language": "Italian", "Name": "San Giorgio" }
+      ],
       "Tags": []
     },
     {
@@ -70,7 +119,13 @@
       "RuleDate": "5-24",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Culture and Literacy Day" },
+        { "Language": "French", "Name": "Jour de l'alphabet, de la culture et des lettres bulgares" },
+        { "Language": "Spanish", "Name": "Día del Alfabeto, la Cultura y la Literatura Búlgaros" },
+        { "Language": "German", "Name": "Tag des bulgarischen Alphabets, der Kultur und Literatur" },
+        { "Language": "Italian", "Name": "Giornata dell'alfabeto, della cultura e della letteratura bulgara" }
+      ],
       "Tags": []
     },
     {
@@ -78,7 +133,13 @@
       "RuleDate": "9-6",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Unification Day" },
+        { "Language": "French", "Name": "Jour de l'unification" },
+        { "Language": "Spanish", "Name": "Día de la Unificación" },
+        { "Language": "German", "Name": "Tag der Vereinigung" },
+        { "Language": "Italian", "Name": "Giorno dell'unificazione" }
+      ],
       "Tags": []
     },
     {
@@ -86,15 +147,27 @@
       "RuleDate": "9-22",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : + 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
@@ -102,7 +175,13 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -110,10 +189,67 @@
       "RuleDate": "12-26",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY ; ? MONDAY : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": [
         "cascading compensation after 24-25 December"
       ]
+    },
+    {
+      "Name": "Labour Day (day in lieu)",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day (day in lieu)" },
+        { "Language": "French", "Name": "Fête du Travail (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (día sustitutivo)" },
+        { "Language": "German", "Name": "Tag der Arbeit (Ersatztag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (giorno sostitutivo)" }
+      ],
+      "Tags": [
+        "1 May on the Saturday of Easter: the next working day is the Tuesday"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Labour Day (day in lieu)",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day (day in lieu)" },
+        { "Language": "French", "Name": "Fête du Travail (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (día sustitutivo)" },
+        { "Language": "German", "Name": "Tag der Arbeit (Ersatztag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (giorno sostitutivo)" }
+      ],
+      "Tags": [
+        "1 May on the Saturday of Easter: the next working day is the Tuesday"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Labour Day (day in lieu)",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day (day in lieu)" },
+        { "Language": "French", "Name": "Fête du Travail (jour de remplacement)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (día sustitutivo)" },
+        { "Language": "German", "Name": "Tag der Arbeit (Ersatztag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (giorno sostitutivo)" }
+      ],
+      "Tags": [
+        "1 May on the Saturday of Easter: the next working day is the Tuesday"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
     }
   ]
 }

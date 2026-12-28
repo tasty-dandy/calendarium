@@ -3,112 +3,204 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Czechia",
+  "Url": "https://ppropo.mpsv.cz/zakon_245_2000",
   "Regions": [],
   "Periods": [
     {
       "Name": "St. Stephen's Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Stephen's Day" },
+        { "Language": "French", "Name": "Saint-Étienne" },
+        { "Language": "Spanish", "Name": "San Esteban" },
+        { "Language": "German", "Name": "Stephanstag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Czechoslovak Independence Day",
       "RuleDate": "10-28",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Czechoslovak Independence Day" },
+        { "Language": "French", "Name": "Jour de la fondation de l'État tchécoslovaque" },
+        { "Language": "Spanish", "Name": "Día de la fundación del Estado checoslovaco" },
+        { "Language": "German", "Name": "Tag der Entstehung der Tschechoslowakei" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della Cecoslovacchia" }
+      ],
       "Tags": []
     },
     {
       "Name": "John Huss Day",
       "RuleDate": "7-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "John Huss Day" },
+        { "Language": "French", "Name": "Jour de Jan Hus" },
+        { "Language": "Spanish", "Name": "Día de Jan Hus" },
+        { "Language": "German", "Name": "Jan-Hus-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Jan Hus" }
+      ],
       "Tags": []
     },
     {
       "Name": "Liberation Day",
       "RuleDate": "5-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Czech Statehood Day St. Wenceslas Day",
       "RuleDate": "9-28",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Czech Statehood Day St. Wenceslas Day" },
+        { "Language": "French", "Name": "Jour de l'État tchèque (Saint-Venceslas)" },
+        { "Language": "Spanish", "Name": "Día del Estado Checo (San Wenceslao)" },
+        { "Language": "German", "Name": "Tag der tschechischen Staatlichkeit (Heiliger Wenzel)" },
+        { "Language": "Italian", "Name": "Giorno dello Stato ceco (San Venceslao)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Day of Freedom and Democracy",
       "RuleDate": "11-17",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of Freedom and Democracy" },
+        { "Language": "French", "Name": "Jour de la lutte pour la liberté et la démocratie" },
+        { "Language": "Spanish", "Name": "Día de la Lucha por la Libertad y la Democracia" },
+        { "Language": "German", "Name": "Tag des Kampfes für Freiheit und Demokratie" },
+        { "Language": "Italian", "Name": "Giornata della lotta per la libertà e la democrazia" }
+      ],
       "Tags": []
     },
     {
       "Name": "St. Cyril and St. Methodius",
       "RuleDate": "7-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Cyril and St. Methodius" },
+        { "Language": "French", "Name": "Saints Cyrille et Méthode" },
+        { "Language": "Spanish", "Name": "Santos Cirilo y Metodio" },
+        { "Language": "German", "Name": "Heilige Kyrill und Method" },
+        { "Language": "Italian", "Name": "Santi Cirillo e Metodio" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
+      "Tags": [],
+      "YearStart": 2016
     }
   ],
   "Culture": "cs-CZ",

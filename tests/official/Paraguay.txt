@@ -1,0 +1,15 @@
+# source: https://www.bacn.gov.py/leyes-paraguayas/12908/ley-n-75442025--que-determina-los-feriados-nacionales-de-la-repblica-del-paraguay-se-establecen-los-feriados-mviles-y-se-faculta-al-poder-ejecutivo-a-instituir-otros-feriados-en-situaciones-especiales (law 7544/2025 on national holidays)
+# source: https://www.ip.gov.py/ip/2024/12/18/ejecutivo-dispone-traslado-de-dos-feriados-en-el-2025-para-fomentar-el-turismo/ (state news agency, moves of 2025; same agency for the other years)
+# source: https://www.ip.gov.py/ip/2024/06/11/ejecutivo-oficializa-traslado-del-feriado-por-la-batalla-de-boqueron-para-el-lunes-30/ (move of 29 September 2024)
+# source: https://www.ine.gov.py/noticias/1334/es-ley-el-9-de-noviembre-sera-feriado-nacional-para-la-realizacion-del-censo-2022 (census day 2022, law 6987/2022)
+# read: search
+# note: all years are the law plus the decrees that move a holiday. No decree was found for 12 June 2021, 12 June 2022 and 29 September 2023, so these are kept on the day.
+# note: 2027 is left out, the decree on moved holidays was not found.
+# note: 20 June exists since law 7544/2025. One-off days: 5 September 2025 (decree 4522), 26 December 2025 (decree 5040), 30 June 2026 (decree 6280).
+2020: 01-01 03-01 04-09 04-10 05-01 05-14 05-15 06-12 08-15 09-29 12-08 12-25
+2021: 01-01 03-01 04-01 04-02 05-01 05-14 05-15 06-12 08-15 09-27 12-08 12-25
+2022: 01-01 02-28 04-14 04-15 05-02 05-14 05-15 06-12 08-15 10-03 11-09 12-08 12-25
+2023: 01-01 02-27 04-06 04-07 05-01 05-14 05-15 06-12 08-15 09-29 12-08 12-25
+2024: 01-01 03-01 03-28 03-29 05-01 05-14 05-15 06-10 08-15 09-30 12-08 12-25
+2025: 01-01 03-03 04-17 04-18 05-01 05-14 05-15 06-16 08-15 09-05 09-29 12-08 12-25 12-26
+2026: 01-01 03-02 04-02 04-03 05-01 05-14 05-15 06-12 06-22 06-30 08-15 09-28 12-08 12-25

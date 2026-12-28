@@ -3,112 +3,274 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Nicaragua",
+  "Url": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?type=rdd&rdd=lVvgbs0yB2k%3D",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Holy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Holy Saturday",
       "RuleDate": "([EASTER]) - 1",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Holy Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Mother's Day",
       "RuleDate": "5-30",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "5-30",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
+      ],
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "Sandinista Revolution Anniversary",
       "RuleDate": "7-19",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sandinista Revolution Anniversary" },
+        { "Language": "French", "Name": "Anniversaire de la révolution sandiniste" },
+        { "Language": "Spanish", "Name": "Aniversario de la Revolución Sandinista" },
+        { "Language": "German", "Name": "Jahrestag der Sandinistischen Revolution" },
+        { "Language": "Italian", "Name": "Anniversario della rivoluzione sandinista" }
+      ],
       "Tags": []
     },
     {
       "Name": "Battle of San Jacinto",
       "RuleDate": "9-14",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Battle of San Jacinto" },
+        { "Language": "French", "Name": "Bataille de San Jacinto" },
+        { "Language": "Spanish", "Name": "Batalla de San Jacinto" },
+        { "Language": "German", "Name": "Schlacht von San Jacinto" },
+        { "Language": "Italian", "Name": "Battaglia di San Jacinto" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "9-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Indigenous Resistance Day",
       "RuleDate": "10-12",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Indigenous Resistance Day" },
+        { "Language": "French", "Name": "Jour de la résistance indigène" },
+        { "Language": "Spanish", "Name": "Día de la Resistencia Indígena" },
+        { "Language": "German", "Name": "Tag des indigenen Widerstands" },
+        { "Language": "Italian", "Name": "Giorno della resistenza indigena" }
+      ],
       "Tags": []
     },
     {
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Birth of Rubén Darío",
+      "RuleDate": "1-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Birth of Rubén Darío" },
+        { "Language": "French", "Name": "Naissance de Rubén Darío" },
+        { "Language": "Spanish", "Name": "Natalicio de Rubén Darío" },
+        { "Language": "German", "Name": "Geburtstag von Rubén Darío" },
+        { "Language": "Italian", "Name": "Nascita di Rubén Darío" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
+    },
+    {
+      "Name": "National Day of Reconciliation and Peace",
+      "RuleDate": "2-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day of Reconciliation and Peace" },
+        { "Language": "French", "Name": "Jour national de la réconciliation et de la paix" },
+        { "Language": "Spanish", "Name": "Día Nacional de la Reconciliación y la Paz" },
+        { "Language": "German", "Name": "Nationaler Tag der Versöhnung und des Friedens" },
+        { "Language": "Italian", "Name": "Giornata nazionale della riconciliazione e della pace" }
+      ],
+      "Tags": [],
+      "YearStart": 2026
+    },
+    {
+      "Name": "Augusto C. Sandino Day",
+      "RuleDate": "2-21",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Augusto C. Sandino Day" },
+        { "Language": "French", "Name": "Jour d'Augusto C. Sandino" },
+        { "Language": "Spanish", "Name": "Día de Augusto C. Sandino" },
+        { "Language": "German", "Name": "Augusto-C.-Sandino-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Augusto C. Sandino" }
+      ],
+      "Tags": [],
+      "YearStart": 2026
+    },
+    {
+      "Name": "Carlos Fonseca Amador Day",
+      "RuleDate": "11-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Carlos Fonseca Amador Day" },
+        { "Language": "French", "Name": "Jour de Carlos Fonseca Amador" },
+        { "Language": "Spanish", "Name": "Día de Carlos Fonseca Amador" },
+        { "Language": "German", "Name": "Carlos-Fonseca-Amador-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Carlos Fonseca Amador" }
+      ],
+      "Tags": [],
+      "YearStart": 2026
     }
   ],
   "Culture": "es-NI",

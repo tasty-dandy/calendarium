@@ -3,13 +3,20 @@
   "Country": "Macao_S_A_R",
   "Culture": "zh-MO",
   "Calendar": "Gregorian",
+  "Url": "https://www.gov.mo/en/public-holidays/year-2027/",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -17,7 +24,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Lunar New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
       "Tags": []
     },
     {
@@ -25,7 +38,13 @@
       "RuleDate": "1-2",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Lunar New Year 2nd Day" },
+        { "Language": "French", "Name": "Nouvel An lunaire (2e jour)" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar (2.º día)" },
+        { "Language": "German", "Name": "Mondneujahr (2. Tag)" },
+        { "Language": "Italian", "Name": "Capodanno lunare (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -33,51 +52,97 @@
       "RuleDate": "1-3",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Lunar New Year 3rd Day" },
+        { "Language": "French", "Name": "Nouvel An lunaire (3e jour)" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar (3.º día)" },
+        { "Language": "German", "Name": "Mondneujahr (3. Tag)" },
+        { "Language": "Italian", "Name": "Capodanno lunare (3º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Ching Ming Festival",
       "RuleDate": "[QINGMING]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ching Ming Festival" },
+        { "Language": "French", "Name": "Fête de Qingming, jour des morts" },
+        { "Language": "Spanish", "Name": "Festival de Qingming" },
+        { "Language": "German", "Name": "Qingming-Fest" },
+        { "Language": "Italian", "Name": "Festa di Qingming" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Holy Saturday",
       "RuleDate": "([EASTER]) - 1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Holy Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Buddha's Birthday",
       "RuleDate": "4-8",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Buddha's Birthday" },
+        { "Language": "French", "Name": "Naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Nacimiento de Buda" },
+        { "Language": "German", "Name": "Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Nascita di Buddha" }
+      ],
       "Tags": []
     },
     {
       "Name": "Tuen Ng Festival",
       "RuleDate": "5-5",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Tuen Ng Festival" },
+        { "Language": "French", "Name": "Fête des bateaux-dragons" },
+        { "Language": "Spanish", "Name": "Festival del Bote del Dragón" },
+        { "Language": "German", "Name": "Drachenbootfest" },
+        { "Language": "Italian", "Name": "Festa delle barche drago" }
+      ],
       "Tags": []
     },
     {
@@ -85,21 +150,40 @@
       "RuleDate": "8-16",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day following Mid-Autumn Festival" },
+        { "Language": "French", "Name": "Lendemain de la fête de la mi-automne" },
+        { "Language": "Spanish", "Name": "Día siguiente al Festival del Medio Otoño" },
+        { "Language": "German", "Name": "Tag nach dem Mittherbstfest" },
+        { "Language": "Italian", "Name": "Giorno dopo la festa di metà autunno" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day",
       "RuleDate": "10-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day 2nd Day",
       "RuleDate": "10-2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day 2nd Day" },
+        { "Language": "French", "Name": "Fête nationale (2e jour)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (2.º día)" },
+        { "Language": "German", "Name": "Nationalfeiertag (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -107,49 +191,96 @@
       "RuleDate": "9-9",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chung Yeung Festival" },
+        { "Language": "French", "Name": "Fête du double neuf" },
+        { "Language": "Spanish", "Name": "Festival del Doble Nueve" },
+        { "Language": "German", "Name": "Doppelneunfest" },
+        { "Language": "Italian", "Name": "Festa del doppio nove" }
+      ],
       "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Macao SAR Establishment Day",
       "RuleDate": "12-20",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Macao SAR Establishment Day" },
+        { "Language": "French", "Name": "Création de la région administrative spéciale de Macao" },
+        { "Language": "Spanish", "Name": "Establecimiento de la Región Administrativa Especial de Macao" },
+        { "Language": "German", "Name": "Gründungstag der Sonderverwaltungsregion Macau" },
+        { "Language": "Italian", "Name": "Istituzione della Regione amministrativa speciale di Macao" }
+      ],
       "Tags": []
     },
     {
       "Name": "Winter Solstice",
       "RuleDate": "[DONGZHI]",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Winter Solstice" },
+        { "Language": "French", "Name": "Solstice d'hiver" },
+        { "Language": "Spanish", "Name": "Solsticio de invierno" },
+        { "Language": "German", "Name": "Wintersonnenwende" },
+        { "Language": "Italian", "Name": "Solstizio d'inverno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     }
   ]

@@ -3,97 +3,213 @@
   "Country": "Lebanon",
   "Culture": "ar-LB",
   "Calendar": "Gregorian",
+  "Url": "https://pcm.gov.lb/administration-and-institutions/official-holidays-and-public-holidays/",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Armenian Christmas",
       "RuleDate": "1-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Armenian Christmas" },
+        { "Language": "French", "Name": "Noël arménien" },
+        { "Language": "Spanish", "Name": "Navidad armenia" },
+        { "Language": "German", "Name": "Armenisches Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale armeno" }
+      ],
       "Tags": []
     },
     {
       "Name": "St. Maroun's Day",
       "RuleDate": "2-9",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Maroun's Day" },
+        { "Language": "French", "Name": "Saint-Maron" },
+        { "Language": "Spanish", "Name": "San Marón" },
+        { "Language": "German", "Name": "Tag des heiligen Maron" },
+        { "Language": "Italian", "Name": "San Marone" }
+      ],
       "Tags": []
     },
     {
       "Name": "Annunciation Day",
       "RuleDate": "3-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Annunciation Day" },
+        { "Language": "French", "Name": "Annonciation" },
+        { "Language": "Spanish", "Name": "Anunciación" },
+        { "Language": "German", "Name": "Mariä Verkündigung" },
+        { "Language": "Italian", "Name": "Annunciazione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Good Friday",
       "RuleDate": "([ORTHODOX_EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint orthodoxe" },
+        { "Language": "Spanish", "Name": "Viernes Santo ortodoxo" },
+        { "Language": "German", "Name": "Orthodoxer Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo ortodosso" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Easter Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques orthodoxe" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxer Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo ortodosso" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
+      "RuleObserved": "? SUNDAY : + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Resistance and Liberation Day",
       "RuleDate": "5-25",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Resistance and Liberation Day" },
+        { "Language": "French", "Name": "Jour de la résistance et de la libération" },
+        { "Language": "Spanish", "Name": "Día de la Resistencia y la Liberación" },
+        { "Language": "German", "Name": "Tag des Widerstands und der Befreiung" },
+        { "Language": "Italian", "Name": "Giorno della resistenza e della liberazione" }
+      ],
+      "Tags": [
+        "celebrated on the second Sunday of May, no day off"
+      ],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Resistance and Liberation Day",
+      "RuleDate": "5-25",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Resistance and Liberation Day" },
+        { "Language": "French", "Name": "Jour de la résistance et de la libération" },
+        { "Language": "Spanish", "Name": "Día de la Resistencia y la Liberación" },
+        { "Language": "German", "Name": "Tag des Widerstands und der Befreiung" },
+        { "Language": "Italian", "Name": "Giorno della resistenza e della liberazione" }
+      ],
+      "Tags": [
+        "declared an official holiday by the Prime Minister in 2026"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Resistance and Liberation Day",
+      "RuleDate": "5-25",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Resistance and Liberation Day" },
+        { "Language": "French", "Name": "Jour de la résistance et de la libération" },
+        { "Language": "Spanish", "Name": "Día de la Resistencia y la Liberación" },
+        { "Language": "German", "Name": "Tag des Widerstands und der Befreiung" },
+        { "Language": "Italian", "Name": "Giorno della resistenza e della liberazione" }
+      ],
+      "Tags": [
+        "celebrated on the second Sunday of May, no day off"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "11-22",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -101,7 +217,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -111,7 +233,13 @@
       "RuleDate": "1-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ashura" },
+        { "Language": "French", "Name": "Achoura" },
+        { "Language": "Spanish", "Name": "Ashura" },
+        { "Language": "German", "Name": "Aschura" },
+        { "Language": "Italian", "Name": "Ashura" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -121,7 +249,13 @@
       "RuleDate": "3-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -131,7 +265,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -141,7 +281,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -151,7 +297,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -161,7 +313,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

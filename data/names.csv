@@ -1,0 +1,825 @@
+Country;Name;English;French;Spanish;German;Italian
+;2nd January;2nd January;Lendemain du jour de l'An;2 de enero;2. Januar;2 gennaio
+;500th Anniversary of the Reformation;500th Anniversary of the Reformation;500e anniversaire de la Réforme;500.º aniversario de la Reforma;500. Reformationsjubiläum;500º anniversario della Riforma
+;Abolition of Slavery;Abolition of Slavery;Abolition de l'esclavage;Abolición de la esclavitud;Abschaffung der Sklaverei;Abolizione della schiavitù
+;Accession Day;Accession Day;Jour de l'accession au trône;Día de la ascensión al trono;Tag der Thronbesteigung;Giorno dell'ascesa al trono
+;Additional Departmental Holiday;Additional Departmental Holiday;Jour férié départemental supplémentaire;Feriado departamental adicional;Zusätzlicher Feiertag des Departamento;Festività dipartimentale aggiuntiva
+;Additional Special Holiday;Additional Special Holiday;Jour férié exceptionnel;Feriado especial adicional;Zusätzlicher Sonderfeiertag;Festività speciale aggiuntiva
+;Additional public holiday for Anzac Day;Additional public holiday for Anzac Day;Jour férié supplémentaire (jour de l'ANZAC);Festivo adicional (Día del ANZAC);Zusätzlicher Feiertag (ANZAC-Tag);Festività aggiuntiva (Giorno dell'ANZAC)
+;Additional public holiday for Boxing Day;Additional public holiday for Boxing Day;Jour férié supplémentaire (lendemain de Noël);Festivo adicional (San Esteban);Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag);Festività aggiuntiva (Santo Stefano)
+;Additional public holiday for Christmas Day;Additional public holiday for Christmas Day;Jour férié supplémentaire (Noël);Festivo adicional (Navidad);Zusätzlicher Feiertag (Weihnachten);Festività aggiuntiva (Natale)
+;Additional public holiday for New Year's Day;Additional public holiday for New Year's Day;Jour férié supplémentaire (jour de l'An);Festivo adicional (Año Nuevo);Zusätzlicher Feiertag (Neujahr);Festività aggiuntiva (Capodanno)
+;Adelaide Cup Day;Adelaide Cup Day;Jour de l'Adelaide Cup;Día de la Adelaide Cup;Adelaide-Cup-Tag;Giorno dell'Adelaide Cup
+;Agong's Birthday;Agong's Birthday;Anniversaire du roi de Malaisie;Cumpleaños del rey de Malasia;Geburtstag des Königs von Malaysia;Compleanno del re della Malaysia
+;All Saints' Day;All Saints' Day;Toussaint;Todos los Santos;Allerheiligen;Ognissanti
+;All Saints' Day Eve;All Saints' Day Eve;Veille de la Toussaint;Víspera de Todos los Santos;Vorabend von Allerheiligen;Vigilia di Ognissanti
+;All Souls' Day;All Souls' Day;Jour des Morts;Día de los Difuntos;Allerseelen;Commemorazione dei defunti
+;Alphabet Day;Alphabet Day;Jour de l'alphabet;Día del Alfabeto;Tag des Alphabets;Giornata dell'alfabeto
+;Amazigh New Year;Amazigh New Year;Nouvel An amazigh;Año Nuevo amazig;Amazigh-Neujahr;Capodanno amazigh
+;American Citizenship Day;American Citizenship Day;Jour de la citoyenneté américaine;Día de la Ciudadanía Americana;Tag der amerikanischen Staatsbürgerschaft;Giorno della cittadinanza americana
+;Americas Day;Americas Day;Jour des Amériques;Día de las Américas;Tag der Amerikas;Giornata delle Americhe
+;Anexión de Guanacaste;Annexation of Guanacaste;Annexion du Guanacaste;Anexión de Guanacaste;Anschluss von Guanacaste;Annessione di Guanacaste
+;Anniversary of St. Agatha and Liberation of San Marino;Anniversary of St. Agatha and Liberation of San Marino;Sainte-Agathe et libération de Saint-Marin;Santa Águeda y liberación de San Marino;Heilige Agatha und Befreiung San Marinos;Festa di Sant'Agata e della Liberazione
+;Anniversary of the 1953 Uprising;Anniversary of the 1953 Uprising;Anniversaire du soulèvement de 1953;Aniversario de la sublevación de 1953;Jahrestag des Volksaufstands von 1953;Anniversario della rivolta del 1953
+;Anniversary of the Arengo;Anniversary of the Arengo;Anniversaire de l'Arengo;Aniversario del Arengo;Jahrestag des Arengo;Anniversario dell'Arengo
+;Anniversary of the Battle of Pichincha;Anniversary of the Battle of Pichincha;Bataille de Pichincha;Batalla de Pichincha;Schlacht am Pichincha;Battaglia di Pichincha
+;Anniversary of the Election of Pope Francis;Anniversary of the Election of Pope Francis;Anniversaire de l'élection du pape François;Aniversario de la elección del papa Francisco;Jahrestag der Wahl von Papst Franziskus;Anniversario dell'elezione di papa Francesco
+;Anniversary of the Election of Pope Leo XIV;Anniversary of the Election of Pope Leo XIV;Anniversaire de l'élection du pape Léon XIV;Aniversario de la elección del papa León XIV;Jahrestag der Wahl von Papst Leo XIV.;Anniversario dell'elezione di papa Leone XIV
+;Anniversary of the First Basque Government;Anniversary of the First Basque Government;Anniversaire du premier gouvernement basque;Aniversario del primer Gobierno de Euskadi;Jahrestag der ersten baskischen Regierung;Anniversario del primo governo basco
+;Anniversary of the Foundation of San Marino;Anniversary of the Foundation of San Marino;Saint-Marin et fondation de la République;San Marino y fundación de la República;Heiliger Marinus und Gründung der Republik;Festa di San Marino e fondazione della Repubblica
+;Annunciation Day;Annunciation Day;Annonciation;Anunciación;Mariä Verkündigung;Annunciazione
+;Anti-Fascist Struggle Day;Anti-Fascist Struggle Day;Jour de la lutte antifasciste;Día de la Lucha Antifascista;Tag des antifaschistischen Kampfes;Giornata della lotta antifascista
+;Anzac Day;Anzac Day;Jour de l'ANZAC;Día del ANZAC;ANZAC-Tag;Giorno dell'ANZAC
+;Arafat Day;Arafat Day;Jour d'Arafat;Día de Arafat;Arafat-Tag;Giorno di Arafat
+;Arbaeen;Arbaeen;Arbaïn;Arbaín;Arbain;Arbain
+;Armed Forces Day;Armed Forces Day;Jour des forces armées;Día de las Fuerzas Armadas;Tag der Streitkräfte;Giornata delle forze armate
+;Armenian Christmas;Armenian Christmas;Noël arménien;Navidad armenia;Armenisches Weihnachtsfest;Natale armeno
+;Armenian Rememberance Day;Armenian Remembrance Day;Jour du souvenir du génocide arménien;Día de la Memoria del Genocidio Armenio;Gedenktag für den Völkermord an den Armeniern;Giornata della memoria del genocidio armeno
+;Armistice Day;Armistice Day;Armistice;Día del Armisticio;Tag des Waffenstillstands;Giorno dell'Armistizio
+;Armistice Day 1918;Armistice Day 1918;Armistice de 1918;Armisticio de 1918;Waffenstillstand von 1918;Armistizio del 1918
+;Army Abolition Day;Army Abolition Day;Abolition de l'armée;Día de la Abolición del Ejército;Tag der Abschaffung der Armee;Giorno dell'abolizione dell'esercito
+;Army Day;Army Day;Jour de l'armée;Día del Ejército;Tag der Armee;Giornata dell'esercito
+;Artigas' Birthday;Artigas' Birthday;Anniversaire de José Artigas;Natalicio de Artigas;Geburtstag von José Artigas;Anniversario della nascita di José Artigas
+;Asarnha Bucha;Asarnha Bucha;Asalha Puja;Asalha Puja;Asalha Puja;Asalha Puja
+;Ascension;Ascension;Ascension;Ascensión del Señor;Christi Himmelfahrt;Ascensione
+;Ascension Day;Ascension Day;Ascension;Ascensión del Señor;Christi Himmelfahrt;Ascensione
+;Ash Wednesday;Ash Wednesday;Mercredi des Cendres;Miércoles de Ceniza;Aschermittwoch;Mercoledì delle Ceneri
+;Ashoora;Ashoora;Achoura;Ashura;Aschura;Ashura
+;Ashura;Ashura;Achoura;Ashura;Aschura;Ashura
+;Assault and Capture of Cape Arica;Assault and Capture of Cape Arica;Prise du morro d'Arica;Asalto y Toma del Morro de Arica;Einnahme des Morro de Arica;Presa del Morro di Arica
+;Assumption;Assumption;Assomption;Asunción de la Virgen;Mariä Himmelfahrt;Assunzione di Maria
+;Assumption (substitute day);Assumption (substitute day);Assomption (jour de remplacement);Asunción de la Virgen (día sustitutivo);Mariä Himmelfahrt (Ersatztag);Assunzione di Maria (giorno sostitutivo)
+;Ataturk Commemoration and Youth Day;Ataturk Commemoration and Youth Day;Commémoration d'Atatürk, fête de la jeunesse et des sports;Conmemoración de Atatürk, Día de la Juventud y los Deportes;Atatürk-Gedenktag, Tag der Jugend und des Sports;Commemorazione di Atatürk, festa della gioventù e dello sport
+;Auckland Anniversary Day;Auckland Anniversary Day;Fête provinciale (Auckland);Fiesta provincial (Auckland);Provinzfeiertag (Auckland);Festa provinciale (Auckland)
+;August Bank Holiday;August Bank Holiday;Jour férié d'août;Festivo de agosto;August-Feiertag;Festività di agosto
+;August Civic Holiday;August Civic Holiday;Congé civique;Festivo cívico;Bürgerfeiertag;Festività civica
+;Augusto C. Sandino Day;Augusto C. Sandino Day;Jour d'Augusto C. Sandino;Día de Augusto C. Sandino;Augusto-C.-Sandino-Tag;Giorno di Augusto C. Sandino
+;Australia Day;Australia Day;Fête nationale de l'Australie;Día de Australia;Australien-Tag;Festa nazionale dell'Australia
+;Autumnal Equinox Day;Autumnal Equinox Day;Équinoxe d'automne;Equinoccio de otoño;Herbstanfang;Equinozio d'autunno
+;Awal Muharram;Awal Muharram;Nouvel An musulman;Año Nuevo islámico;Islamisches Neujahr;Capodanno islamico
+;Aymara New Year;Aymara New Year;Nouvel An aymara;Año Nuevo Aymara Amazónico;Aymara-Neujahr;Capodanno aymara
+;Bastille Day;Bastille Day;14 Juillet;Fiesta Nacional de Francia;Französischer Nationalfeiertag;Festa nazionale francese
+;Battle of Angamos;Battle of Angamos;Combat d'Angamos;Combate de Angamos;Seeschlacht von Angamos;Battaglia di Angamos
+;Battle of Arica and Flag Day;Battle of Arica and Flag Day;Bataille d'Arica et jour du drapeau;Batalla de Arica y Día de la Bandera;Schlacht von Arica und Tag der Flagge;Battaglia di Arica e giornata della bandiera
+;Battle of Ayacucho;Battle of Ayacucho;Bataille d'Ayacucho;Batalla de Ayacucho;Schlacht von Ayacucho;Battaglia di Ayacucho
+;Battle of Boqueron;Battle of Boqueron;Victoire de Boquerón;Victoria de Boquerón;Schlacht von Boquerón;Vittoria di Boquerón
+;Battle of Boyaca;Battle of Boyaca;Bataille de Boyacá;Batalla de Boyacá;Schlacht von Boyacá;Battaglia di Boyacá
+;Battle of Carabobo;Battle of Carabobo;Bataille de Carabobo;Batalla de Carabobo;Schlacht von Carabobo;Battaglia di Carabobo
+;Battle of Junín;Battle of Junín;Bataille de Junín;Batalla de Junín;Schlacht von Junín;Battaglia di Junín
+;Battle of Las Piedras;Battle of Las Piedras;Bataille de Las Piedras;Batalla de Las Piedras;Schlacht von Las Piedras;Battaglia di Las Piedras
+;Battle of San Jacinto;Battle of San Jacinto;Bataille de San Jacinto;Batalla de San Jacinto;Schlacht von San Jacinto;Battaglia di San Jacinto
+;Battle of the Boyne;Battle of the Boyne;Bataille de la Boyne;Batalla del Boyne;Schlacht am Boyne;Battaglia del Boyne
+;Beni Day;Beni Day;Fête du Beni;Día del Beni;Tag des Departamento Beni;Festa del Beni
+;Benito Juarez's Birthday;Benito Juarez's Birthday;Anniversaire de Benito Juárez;Natalicio de Benito Juárez;Geburtstag von Benito Juárez;Anniversario della nascita di Benito Juárez
+;Berchtold's Day;Berchtold's Day;Saint-Berchtold;Día de Berchtold;Berchtoldstag;San Bertoldo
+;Bicentenary Holiday;Bicentenary Holiday;Jour férié du bicentenaire;Feriado del Bicentenario;Feiertag zur Zweihundertjahrfeier;Festività del bicentenario
+;Birth of Bernardo O'Higgins;Birth of Bernardo O'Higgins;Naissance de Bernardo O'Higgins;Natalicio de Bernardo O'Higgins;Geburtstag von Bernardo O'Higgins;Nascita di Bernardo O'Higgins
+;Birth of Rubén Darío;Birth of Rubén Darío;Naissance de Rubén Darío;Natalicio de Rubén Darío;Geburtstag von Rubén Darío;Nascita di Rubén Darío
+;Birthday of Imam Ali;Birthday of Imam Ali;Naissance de l'imam Ali;Nacimiento del imán Alí;Geburtstag von Imam Ali;Nascita dell'imam Ali
+;Birthday of Imam Mahdi;Birthday of Imam Mahdi;Naissance de l'imam Mahdi;Nacimiento del imán Mahdi;Geburtstag von Imam Mahdi;Nascita dell'imam Mahdi
+;Birthday of the Prophet and Imam Sadiq;Birthday of the Prophet and Imam Sadiq;Naissance du Prophète et de l'imam Sadiq;Nacimiento del Profeta y del imán Sadiq;Geburtstag des Propheten und von Imam Sadiq;Nascita del Profeta e dell'imam Sadiq
+;Black Consciousness Day;Black Consciousness Day;Jour de la conscience noire;Día de la Conciencia Negra;Tag des schwarzen Bewusstseins;Giornata della coscienza nera
+;Black Saturday;Black Saturday;Samedi saint;Sábado Santo;Karsamstag;Sabato santo
+;Bonifacio Day;Bonifacio Day;Jour d'Andrés Bonifacio;Día de Bonifacio;Bonifacio-Tag;Giorno di Bonifacio
+;Boxing Day;Boxing Day;Lendemain de Noël;Día de San Esteban;Zweiter Weihnachtsfeiertag;Santo Stefano
+;Bridge Holiday for Tourism;Bridge Holiday for Tourism;Pont touristique;Feriado con fines turísticos;Brückentag zur Tourismusförderung;Ponte turistico
+;British Columbia Day;British Columbia Day;Fête de la Colombie-Britannique;Día de Columbia Británica;Tag von British Columbia;Festa della Columbia Britannica
+;Buddha's Birthday;Buddha's Birthday;Naissance de Bouddha;Nacimiento de Buda;Buddhas Geburtstag;Nascita di Buddha
+;Canada Day;Canada Day;Fête du Canada;Día de Canadá;Kanada-Tag;Festa del Canada
+;Canberra Day;Canberra Day;Fête de Canberra;Día de Canberra;Canberra-Tag;Festa di Canberra
+;Candlemas;Candlemas;Chandeleur;Candelaria;Mariä Lichtmess;Candelora
+;Canonization Holiday;Canonization Holiday;Jour férié de la canonisation;Feriado por la canonización;Feiertag zur Heiligsprechung;Festività per la canonizzazione
+;Canterbury Anniversary Day;Canterbury Anniversary Day;Fête provinciale (Canterbury);Fiesta provincial (Canterbury);Provinzfeiertag (Canterbury);Festa provinciale (Canterbury)
+;Capital Day;Capital Day;Jour de la capitale;Día de la Capital;Tag der Hauptstadt;Giornata della capitale
+;Carlos Fonseca Amador Day;Carlos Fonseca Amador Day;Jour de Carlos Fonseca Amador;Día de Carlos Fonseca Amador;Carlos-Fonseca-Amador-Tag;Giorno di Carlos Fonseca Amador
+;Carnival;Carnival;Carnaval;Carnaval;Karneval;Carnevale
+;Carnival 2nd Day;Carnival 2nd Day;Carnaval (2e jour);Carnaval (2.º día);Karneval (2. Tag);Carnevale (2º giorno)
+;Carnival Monday;Carnival Monday;Lundi de Carnaval;Lunes de Carnaval;Rosenmontag;Lunedì di Carnevale
+;Carnival Tuesday;Carnival Tuesday;Mardi gras;Martes de Carnaval;Faschingsdienstag;Martedì grasso
+;Catholic Christmas;Catholic Christmas;Noël catholique;Navidad católica;Katholisches Weihnachtsfest;Natale cattolico
+;Catholic Easter;Catholic Easter;Pâques catholiques;Pascua católica;Katholisches Osterfest;Pasqua cattolica
+;Chaco Armistice;Chaco Armistice;Paix du Chaco;Paz del Chaco;Frieden von Chaco;Pace del Chaco
+;Chakri Memorial Day;Chakri Memorial Day;Jour de la dynastie Chakri;Día de la dinastía Chakri;Chakri-Gedenktag;Giorno della dinastia Chakri
+;Chatham Islands Anniversary Day;Chatham Islands Anniversary Day;Fête provinciale (Chatham Islands);Fiesta provincial (Chatham Islands);Provinzfeiertag (Chatham Islands);Festa provinciale (Chatham Islands)
+;Children's Day;Children's Day;Jour des enfants;Día del Niño;Kindertag;Giornata dei bambini
+;Chinese New Year;Chinese New Year;Nouvel An lunaire;Año Nuevo lunar;Mondneujahr;Capodanno lunare
+;Chinese New Year 2nd Day;Chinese New Year 2nd Day;Nouvel An lunaire (2e jour);Año Nuevo lunar (2.º día);Mondneujahr (2. Tag);Capodanno lunare (2º giorno)
+;Chinese New Year 3rd Day;Chinese New Year 3rd Day;Nouvel An lunaire (3e jour);Año Nuevo lunar (3.º día);Mondneujahr (3. Tag);Capodanno lunare (3º giorno)
+;Chinese New Year's Eve;Chinese New Year's Eve;Veille du Nouvel An lunaire;Víspera del Año Nuevo lunar;Vorabend des Mondneujahrs;Vigilia del Capodanno lunare
+;Ching Ming Festival;Ching Ming Festival;Fête de Qingming, jour des morts;Festival de Qingming;Qingming-Fest;Festa di Qingming
+;Christmas;Christmas;Noël;Navidad;Weihnachten;Natale
+;Christmas 2nd Day;Christmas 2nd Day;Lendemain de Noël;Segundo día de Navidad;Zweiter Weihnachtsfeiertag;Santo Stefano
+;Christmas Bridge Holiday;Christmas Bridge Holiday;Pont de Noël;Feriado puente de Navidad;Brückentag zu Weihnachten;Ponte di Natale
+;Christmas Day;Christmas Day;Noël;Navidad;Weihnachten;Natale
+;Christmas Day holiday;Christmas Day holiday;Congé de Noël;Asueto de Navidad;Weihnachtsurlaub;Festività natalizia
+;Christmas Eve;Christmas Eve;Veille de Noël;Nochebuena;Heiligabend;Vigilia di Natale
+;Christmas holiday;Christmas holiday;Congé de Noël;Asueto de Navidad;Weihnachtsurlaub;Festività natalizia
+;Chulalongkorn Day;Chulalongkorn Day;Jour de Chulalongkorn;Día de Chulalongkorn;Chulalongkorn-Tag;Giorno di Chulalongkorn
+;Chung Yeung Festival;Chung Yeung Festival;Fête du double neuf;Festival del Doble Nueve;Doppelneunfest;Festa del doppio nove
+;Chuquisaca Day;Chuquisaca Day;Fête de Chuquisaca;Día de Chuquisaca;Tag des Departamento Chuquisaca;Festa di Chuquisaca
+;Chuseok;Chuseok;Chuseok;Chuseok;Chuseok;Chuseok
+;Chuseok 2nd Day;Chuseok 2nd Day;Chuseok (2e jour);Chuseok (2.º día);Chuseok (2. Tag);Chuseok (2º giorno)
+;Chuseok Eve;Chuseok Eve;Veille de Chuseok;Víspera de Chuseok;Vorabend von Chuseok;Vigilia di Chuseok
+;Citizens' Holiday;Citizens' Holiday;Jour férié du peuple;Festivo nacional;Bürgerfeiertag;Festività dei cittadini
+;Civic Holiday;Civic Holiday;Congé civique;Festivo cívico;Bürgerfeiertag;Festività civica
+;Clean Monday;Clean Monday;Lundi pur;Lunes Limpio;Reiner Montag;Lunedì puro
+;Cochabamba Day;Cochabamba Day;Fête de Cochabamba;Día de Cochabamba;Tag des Departamento Cochabamba;Festa di Cochabamba
+;Colon Day;Colon Day;Jour de Colón;Día de Colón;Tag von Colón;Giorno di Colón
+;Columbus Day;Columbus Day;Jour de Christophe Colomb;Día de Cristóbal Colón;Kolumbustag;Giorno di Colombo
+;Coming of Age Day;Coming of Age Day;Jour de la majorité;Día de la Mayoría de Edad;Tag der Volljährigkeit;Giorno della maggiore età
+;Commemoration Day;Commemoration Day;Jour de commémoration;Día de la Conmemoración;Gedenktag;Giorno della commemorazione
+;Commemoration of the Baath Regime's Crimes;Commemoration of the Baath Regime's Crimes;Commémoration des crimes du régime baasiste;Conmemoración de los crímenes del régimen baazista;Gedenktag für die Verbrechen des Baath-Regimes;Commemorazione dei crimini del regime baathista
+;Commerce Day;Commerce Day;Fête des commerçants;Día del Comercio;Tag des Handels;Festa del commercio
+;Constitution Day;Constitution Day;Jour de la Constitution;Día de la Constitución;Tag der Verfassung;Giorno della Costituzione
+;Constitution Memorial Day;Constitution Memorial Day;Jour commémoratif de la Constitution;Día de la Constitución;Verfassungsgedenktag;Anniversario della Costituzione
+;Constitutional Vote Day;Constitutional Vote Day;Jour du vote sur la Constitution;Día de la votación constitucional;Tag der Verfassungsabstimmung;Giorno del voto costituzionale
+;Coptic Christmas;Coptic Christmas;Noël copte;Navidad copta;Koptisches Weihnachtsfest;Natale copto
+;Coronation Day;Coronation Day;Jour du couronnement;Día de la Coronación;Krönungstag;Giorno dell'incoronazione
+;Coronation of King Charles III;Coronation of King Charles III;Couronnement du roi Charles III;Coronación del rey Carlos III;Krönung von König Charles III.;Incoronazione di re Carlo III
+;Corpus Christi;Corpus Christi;Fête-Dieu;Corpus Christi;Fronleichnam;Corpus Domini
+;Corpus Christi Bridge Holiday;Corpus Christi Bridge Holiday;Pont de la Fête-Dieu;Feriado puente de Corpus Christi;Brückentag nach Fronleichnam;Ponte del Corpus Domini
+;Crown Prince's Wedding;Crown Prince's Wedding;Mariage du prince héritier;Boda del príncipe heredero;Hochzeit des Kronprinzen;Matrimonio del principe ereditario
+;Culture Day;Culture Day;Jour de la culture;Día de la Cultura;Tag der Kultur;Giornata della cultura
+;Culture and Literacy Day;Culture and Literacy Day;Jour de l'alphabet, de la culture et des lettres bulgares;Día del Alfabeto, la Cultura y la Literatura Búlgaros;Tag des bulgarischen Alphabets, der Kultur und Literatur;Giornata dell'alfabeto, della cultura e della letteratura bulgara
+;Czech Statehood Day St. Wenceslas Day;Czech Statehood Day St. Wenceslas Day;Jour de l'État tchèque (Saint-Venceslas);Día del Estado Checo (San Wenceslao);Tag der tschechischen Staatlichkeit (Heiliger Wenzel);Giorno dello Stato ceco (San Venceslao)
+;Czechoslovak Independence Day;Czechoslovak Independence Day;Jour de la fondation de l'État tchécoslovaque;Día de la fundación del Estado checoslovaco;Tag der Entstehung der Tschechoslowakei;Giorno della fondazione della Cecoslovacchia
+;Day after Assumption;Day after Assumption;Lendemain de l'Assomption;Día siguiente a la Asunción;Tag nach Mariä Himmelfahrt;Giorno dopo l'Assunzione
+;Day after New Year;Day after New Year;Lendemain du jour de l'An;2 de enero;2. Januar;2 gennaio
+;Day after New Year's Day;Day after New Year's Day;Lendemain du jour de l'An;2 de enero;2. Januar;2 gennaio
+;Day following Good Friday;Day following Good Friday;Samedi saint;Sábado Santo;Karsamstag;Sabato santo
+;Day following Mid-Autumn Festival;Day following Mid-Autumn Festival;Lendemain de la fête de la mi-automne;Día siguiente al Festival del Medio Otoño;Tag nach dem Mittherbstfest;Giorno dopo la festa di metà autunno
+;Day of Andalusia;Day of Andalusia;Fête de l'Andalousie;Día de Andalucía;Tag Andalusiens;Festa dell'Andalusia
+;Day of Aragon;Day of Aragon;Saint-Georges, fête de l'Aragon;San Jorge / Día de Aragón;Sankt Georg, Tag Aragoniens;San Giorgio, festa dell'Aragona
+;Day of Asturias;Day of Asturias;Fête des Asturies;Día de Asturias;Tag Asturiens;Festa delle Asturie
+;Day of Castile and León;Day of Castile and León;Fête de Castille-et-León;Fiesta de Castilla y León;Tag von Kastilien und León;Festa di Castiglia e León
+;Day of Castile-La Mancha;Day of Castile-La Mancha;Fête de Castille-La Manche;Día de Castilla-La Mancha;Tag von Kastilien-La Mancha;Festa di Castiglia-La Mancia
+;Day of Ceuta;Day of Ceuta;Fête de Ceuta;Día de Ceuta;Tag von Ceuta;Festa di Ceuta
+;Day of Covenant and Allegiance;Day of Covenant and Allegiance;Jour du pacte et de l'allégeance;Día del Pacto y la Lealtad;Tag des Bundes und der Treue;Giorno del patto e della fedeltà
+;Day of Extremadura;Day of Extremadura;Fête de l'Estrémadure;Día de Extremadura;Tag der Extremadura;Festa dell'Estremadura
+;Day of Family Purity and Respect for Parents;Day of Family Purity and Respect for Parents;Jour de la pureté de la famille et du respect des parents;Día de la Pureza de la Familia y el Respeto a los Padres;Tag der Reinheit der Familie und der Achtung der Eltern;Giorno della purezza della famiglia e del rispetto dei genitori
+;Day of Freedom and Democracy;Day of Freedom and Democracy;Jour de la lutte pour la liberté et la démocratie;Día de la Lucha por la Libertad y la Democracia;Tag des Kampfes für Freiheit und Demokratie;Giornata della lotta per la libertà e la democrazia
+;Day of German Unity;Day of German Unity;Jour de l'Unité allemande;Día de la Unidad Alemana;Tag der Deutschen Einheit;Giorno dell'unità tedesca
+;Day of Goodwill;Day of Goodwill;Jour de la bonne volonté;Día de la Buena Voluntad;Tag des guten Willens;Giorno della buona volontà
+;Day of La Rioja;Day of La Rioja;Fête de La Rioja;Día de La Rioja;Tag von La Rioja;Festa di La Rioja
+;Day of National Jubilation;Day of National Jubilation;Jour de liesse nationale;Día de Júbilo Nacional;Tag des nationalen Jubels;Giorno di giubilo nazionale
+;Day of Prayer and Repentance;Day of Prayer and Repentance;Jour de pénitence et de prière;Día de Oración y Penitencia;Buß- und Bettag;Giorno di penitenza e preghiera
+;Day of Reconciliation;Day of Reconciliation;Jour de la réconciliation;Día de la Reconciliación;Tag der Versöhnung;Giorno della riconciliazione
+;Day of Remembrance and Recognition;Day of Remembrance and Recognition;Jour du souvenir et de la reconnaissance;Día del Recuerdo y el Reconocimiento;Tag des Gedenkens und der Anerkennung;Giorno del ricordo e del riconoscimento
+;Day of Remembrance and Victory;Day of Remembrance and Victory;Jour du souvenir et de la victoire;Día del Recuerdo y la Victoria;Tag des Gedenkens und des Sieges;Giorno del ricordo e della vittoria
+;Day of Remembrance for Truth and Justice;Day of Remembrance for Truth and Justice;Jour national de la mémoire pour la vérité et la justice;Día Nacional de la Memoria por la Verdad y la Justicia;Nationaler Gedenktag für Wahrheit und Gerechtigkeit;Giornata nazionale della memoria per la verità e la giustizia
+;Day of Republika Srpska;Day of Republika Srpska;Jour de la République serbe de Bosnie;Día de la República Srpska;Tag der Republika Srpska;Giorno della Republika Srpska
+;Day of Respect for Cultural Diversity;Day of Respect for Cultural Diversity;Jour du respect de la diversité culturelle;Día del Respeto a la Diversidad Cultural;Tag des Respekts vor der kulturellen Vielfalt;Giorno del rispetto della diversità culturale
+;Day of Valor;Day of Valor;Jour de la bravoure;Día del Valor;Tag der Tapferkeit;Giorno del valore
+;Day of the Balearic Islands;Day of the Balearic Islands;Fête des îles Baléares;Día de les Illes Balears;Tag der Balearen;Festa delle Baleari
+;Day of the Black Person and Afro-Costa Rican Culture;Day of the Black Person and Afro-Costa Rican Culture;Jour de la personne noire et de la culture afro-costaricienne;Día de la Persona Negra y la Cultura Afrocostarricense;Tag der Schwarzen und der afro-costa-ricanischen Kultur;Giorno della persona nera e della cultura afro-costaricana
+;Day of the Canary Islands;Day of the Canary Islands;Fête des îles Canaries;Día de Canarias;Tag der Kanarischen Inseln;Festa delle Canarie
+;Day of the Community of Madrid;Day of the Community of Madrid;Fête de la communauté de Madrid;Fiesta de la Comunidad de Madrid;Tag der Gemeinschaft Madrid;Festa della Comunità di Madrid
+;Day of the Croatian Parliament;Day of the Croatian Parliament;Jour du Parlement croate;Día del Parlamento Croata;Tag des kroatischen Parlaments;Giorno del Parlamento croato
+;Day of the Cultures;Day of the Cultures;Jour des cultures;Día de las Culturas;Tag der Kulturen;Giorno delle culture
+;Day of the Establishment of the Brčko District;Day of the Establishment of the Brčko District;Création du district de Brčko;Establecimiento del distrito de Brčko;Tag der Gründung des Distrikts Brčko;Istituzione del distretto di Brčko
+;Day of the Establishment of the Slovak Republic;Day of the Establishment of the Slovak Republic;Création de la République slovaque;Día de la Fundación de la República Eslovaca;Tag der Entstehung der Slowakischen Republik;Giorno della fondazione della Repubblica slovacca
+;Day of the Institutions of Cantabria;Day of the Institutions of Cantabria;Jour des institutions de Cantabrie;Día de las Instituciones de Cantabria;Tag der Institutionen Kantabriens;Giorno delle istituzioni della Cantabria
+;Day of the National Unity;Day of the National Unity;Jour de l'unité nationale;Día de la Unidad Nacional;Tag der Einheit des Volkes;Giornata dell'unità nazionale
+;Day of the Region of Murcia;Day of the Region of Murcia;Fête de la région de Murcie;Día de la Región de Murcia;Tag der Region Murcia;Festa della regione di Murcia
+;Day of the Valencian Community;Day of the Valencian Community;Fête de la communauté valencienne;Día de la Comunitat Valenciana;Tag der Valencianischen Gemeinschaft;Festa della Comunità Valenciana
+;Day off moved from 1 January;Day off moved from 1 January;Jour de repos déplacé du 1er janvier;Descanso trasladado del 1 de enero;Verlegter freier Tag vom 1. Januar;Riposo spostato dal 1º gennaio
+;Day off moved from 2 January;Day off moved from 2 January;Jour de repos déplacé du 2 janvier;Descanso trasladado del 2 de enero;Verlegter freier Tag vom 2. Januar;Riposo spostato dal 2 gennaio
+;Day off moved from 23 February;Day off moved from 23 February;Jour de repos déplacé du 23 février;Descanso trasladado del 23 de febrero;Verlegter freier Tag vom 23. Februar;Riposo spostato dal 23 febbraio
+;Day off moved from 3 January;Day off moved from 3 January;Jour de repos déplacé du 3 janvier;Descanso trasladado del 3 de enero;Verlegter freier Tag vom 3. Januar;Riposo spostato dal 3 gennaio
+;Day off moved from 4 January;Day off moved from 4 January;Jour de repos déplacé du 4 janvier;Descanso trasladado del 4 de enero;Verlegter freier Tag vom 4. Januar;Riposo spostato dal 4 gennaio
+;Day off moved from 5 January;Day off moved from 5 January;Jour de repos déplacé du 5 janvier;Descanso trasladado del 5 de enero;Verlegter freier Tag vom 5. Januar;Riposo spostato dal 5 gennaio
+;Day off moved from 6 January;Day off moved from 6 January;Jour de repos déplacé du 6 janvier;Descanso trasladado del 6 de enero;Verlegter freier Tag vom 6. Januar;Riposo spostato dal 6 gennaio
+;Day off moved from 7 January;Day off moved from 7 January;Jour de repos déplacé du 7 janvier;Descanso trasladado del 7 de enero;Verlegter freier Tag vom 7. Januar;Riposo spostato dal 7 gennaio
+;Day off moved from 8 January;Day off moved from 8 January;Jour de repos déplacé du 8 janvier;Descanso trasladado del 8 de enero;Verlegter freier Tag vom 8. Januar;Riposo spostato dall'8 gennaio
+;Day off moved from 8 March;Day off moved from 8 March;Jour de repos déplacé du 8 mars;Descanso trasladado del 8 de marzo;Verlegter freier Tag vom 8. März;Riposo spostato dall'8 marzo
+;Dayton Agreement Day;Dayton Agreement Day;Jour des accords de Dayton;Día de los Acuerdos de Dayton;Tag des Abkommens von Dayton;Giorno degli accordi di Dayton
+;Death of Imam Khomeini;Death of Imam Khomeini;Mort de l'imam Khomeini;Muerte del imán Jomeini;Todestag von Imam Khomeini;Morte dell'imam Khomeini
+;Death of the Prophet and Imam Hassan;Death of the Prophet and Imam Hassan;Mort du Prophète et de l'imam Hassan;Muerte del Profeta y del imán Hasan;Todestag des Propheten und von Imam Hassan;Morte del Profeta e dell'imam Hassan
+;Declaration of Independence;Declaration of Independence;Déclaration d'indépendance;Declaración de la Independencia;Unabhängigkeitserklärung;Dichiarazione d'indipendenza
+;Deepavali;Deepavali;Divali;Diwali;Diwali;Diwali
+;Defender of the Fatherland Day;Defender of the Fatherland Day;Jour du défenseur de la patrie;Día del Defensor de la Patria;Tag des Verteidigers des Vaterlandes;Giorno del difensore della patria
+;Defenders Day;Defenders Day;Jour des défenseurs et défenseuses de l'Ukraine;Día de los Defensores y Defensoras de Ucrania;Tag der Verteidiger und Verteidigerinnen der Ukraine;Giorno dei difensori e delle difenditrici dell'Ucraina
+;Democracy Day;Democracy Day;Jour de la démocratie;Día de la Democracia;Tag der Demokratie;Giornata della democrazia
+;Democracy and National Unity Day;Democracy and National Unity Day;Jour de la démocratie et de l'unité nationale;Día de la Democracia y la Unidad Nacional;Tag der Demokratie und der nationalen Einheit;Giorno della democrazia e dell'unità nazionale
+;Departmental Bicentenary Holiday;Departmental Bicentenary Holiday;Jour férié du bicentenaire du département;Feriado del bicentenario departamental;Zweihundertjahrfeier des Departamento;Festività del bicentenario dipartimentale
+;Discovery Day;Discovery Day;Jour de la découverte;Día del Descubrimiento;Tag der Entdeckung;Giorno della scoperta
+;Discovery of Puerto Rico;Discovery of Puerto Rico;Découverte de Porto Rico;Día del Descubrimiento de Puerto Rico;Entdeckung Puerto Ricos;Scoperta di Porto Rico
+;Divali;Divali;Divali;Diwali;Diwali;Diwali
+;Dormition;Dormition;Dormition de la Mère de Dieu;Dormición de la Madre de Dios;Entschlafung der Gottesmutter;Dormizione della Madre di Dio
+;Dragon Boat Festival;Dragon Boat Festival;Fête des bateaux-dragons;Festival del Bote del Dragón;Drachenbootfest;Festa delle barche drago
+;Duarte Day;Duarte Day;Jour de Duarte;Día de Duarte;Duarte-Tag;Giorno di Duarte
+;EDSA People Power Revolution Anniversary;EDSA People Power Revolution Anniversary;Anniversaire de la révolution EDSA;Aniversario de la Revolución de EDSA;Jahrestag der EDSA-Revolution;Anniversario della rivoluzione EDSA
+;Early May Bank Holiday;Early May Bank Holiday;Jour férié de début mai;Festivo de principios de mayo;Feiertag Anfang Mai;Festività di inizio maggio
+;Easter Day;Easter Day;Dimanche de Pâques;Domingo de Pascua;Ostersonntag;Pasqua
+;Easter Monday;Easter Monday;Lundi de Pâques;Lunes de Pascua;Ostermontag;Lunedì dell'Angelo
+;Easter Saturday;Easter Saturday;Samedi saint;Sábado Santo;Karsamstag;Sabato santo
+;Easter Sunday;Easter Sunday;Dimanche de Pâques;Domingo de Pascua;Ostersonntag;Pasqua
+;Easter Tuesday;Easter Tuesday;Mardi de Pâques;Martes de Pascua;Osterdienstag;Martedì di Pasqua
+;Eid Milad-un-Nabi;Eid Milad-un-Nabi;Naissance du Prophète (Mawlid);Nacimiento del Profeta (Mawlid);Geburtstag des Propheten (Mawlid);Nascita del Profeta (Mawlid)
+;Eid al Adha;Eid al Adha;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Eid al Adha 2nd Day;Eid al Adha 2nd Day;Aïd al-Adha (2e jour);Eid al-Adha (2.º día);Opferfest (2. Tag);Eid al-Adha (2º giorno)
+;Eid al Adha 3rd Day;Eid al Adha 3rd Day;Aïd al-Adha (3e jour);Eid al-Adha (3.º día);Opferfest (3. Tag);Eid al-Adha (3º giorno)
+;Eid al Adha 4th Day;Eid al Adha 4th Day;Aïd al-Adha (4e jour);Eid al-Adha (4.º día);Opferfest (4. Tag);Eid al-Adha (4º giorno)
+;Eid al Adha 5th Day;Eid al Adha 5th Day;Aïd al-Adha (5e jour);Eid al-Adha (5.º día);Opferfest (5. Tag);Eid al-Adha (5º giorno)
+;Eid al Fitr;Eid al Fitr;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Eid al Fitr 2nd Day;Eid al Fitr 2nd Day;Aïd al-Fitr (2e jour);Eid al-Fitr (2.º día);Fest des Fastenbrechens (2. Tag);Eid al-Fitr (2º giorno)
+;Eid al Fitr 3rd Day;Eid al Fitr 3rd Day;Aïd al-Fitr (3e jour);Eid al-Fitr (3.º día);Fest des Fastenbrechens (3. Tag);Eid al-Fitr (3º giorno)
+;Eid al Fitr Eve (30 Ramadan);Eid al Fitr Eve (30 Ramadan);Veille de l'Aïd al-Fitr (30 ramadan);Víspera de Eid al-Fitr (30 de ramadán);Vorabend des Fastenbrechens (30. Ramadan);Vigilia di Eid al-Fitr (30 ramadan)
+;Eid al-Adha;Eid al-Adha;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Eid al-Adha 2nd Day;Eid al-Adha 2nd Day;Aïd al-Adha (2e jour);Eid al-Adha (2.º día);Opferfest (2. Tag);Eid al-Adha (2º giorno)
+;Eid al-Adha 3rd Day;Eid al-Adha 3rd Day;Aïd al-Adha (3e jour);Eid al-Adha (3.º día);Opferfest (3. Tag);Eid al-Adha (3º giorno)
+;Eid al-Adha 4th Day;Eid al-Adha 4th Day;Aïd al-Adha (4e jour);Eid al-Adha (4.º día);Opferfest (4. Tag);Eid al-Adha (4º giorno)
+;Eid al-Adha 5th Day;Eid al-Adha 5th Day;Aïd al-Adha (5e jour);Eid al-Adha (5.º día);Opferfest (5. Tag);Eid al-Adha (5º giorno)
+;Eid al-Fitr;Eid al-Fitr;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Eid al-Fitr 2nd Day;Eid al-Fitr 2nd Day;Aïd al-Fitr (2e jour);Eid al-Fitr (2.º día);Fest des Fastenbrechens (2. Tag);Eid al-Fitr (2º giorno)
+;Eid al-Fitr 3rd Day;Eid al-Fitr 3rd Day;Aïd al-Fitr (3e jour);Eid al-Fitr (3.º día);Fest des Fastenbrechens (3. Tag);Eid al-Fitr (3º giorno)
+;Eid al-Fitr 4th Day;Eid al-Fitr 4th Day;Aïd al-Fitr (4e jour);Eid al-Fitr (4.º día);Fest des Fastenbrechens (4. Tag);Eid al-Fitr (4º giorno)
+;Eid al-Fitr Eve (29 Ramadan);Eid al-Fitr Eve (29 Ramadan);Veille de l'Aïd al-Fitr (29 ramadan);Víspera de Eid al-Fitr (29 de ramadán);Vorabend des Fastenbrechens (29. Ramadan);Vigilia di Eid al-Fitr (29 ramadan)
+;Eid al-Fitr Eve (30 Ramadan);Eid al-Fitr Eve (30 Ramadan);Veille de l'Aïd al-Fitr (30 ramadan);Víspera de Eid al-Fitr (30 de ramadán);Vorabend des Fastenbrechens (30. Ramadan);Vigilia di Eid al-Fitr (30 ramadan)
+;Eid al-Ghadir;Eid al-Ghadir;Aïd al-Ghadir;Eid al-Ghadir;Ghadir-Fest;Eid al-Ghadir
+;Eid al-Maulud;Eid al-Maulud;Naissance du Prophète (Mawlid);Nacimiento del Profeta (Mawlid);Geburtstag des Propheten (Mawlid);Nascita del Profeta (Mawlid)
+;Eid al-Qorban;Eid al-Qorban;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Eid-ul-Azha;Eid-ul-Azha;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Eid-ul-Azha 2nd Day;Eid-ul-Azha 2nd Day;Aïd al-Adha (2e jour);Eid al-Adha (2.º día);Opferfest (2. Tag);Eid al-Adha (2º giorno)
+;Eid-ul-Azha 3rd Day;Eid-ul-Azha 3rd Day;Aïd al-Adha (3e jour);Eid al-Adha (3.º día);Opferfest (3. Tag);Eid al-Adha (3º giorno)
+;Eid-ul-Azha 4th Day;Eid-ul-Azha 4th Day;Aïd al-Adha (4e jour);Eid al-Adha (4.º día);Opferfest (4. Tag);Eid al-Adha (4º giorno)
+;Eid-ul-Fitr;Eid-ul-Fitr;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Eid-ul-Fitr 2nd Day;Eid-ul-Fitr 2nd Day;Aïd al-Fitr (2e jour);Eid al-Fitr (2.º día);Fest des Fastenbrechens (2. Tag);Eid al-Fitr (2º giorno)
+;Eid-ul-Fitr 3rd Day;Eid-ul-Fitr 3rd Day;Aïd al-Fitr (3e jour);Eid al-Fitr (3.º día);Fest des Fastenbrechens (3. Tag);Eid al-Fitr (3º giorno)
+;Eight Hours Day;Eight Hours Day;Jour de la journée de huit heures;Día de las Ocho Horas;Achtstundentag;Giorno delle otto ore
+;Election Day;Election Day;Jour des élections;Día de las elecciones;Wahltag;Giorno delle elezioni
+;Election Day, Second Round;Election Day, Second Round;Second tour des élections;Segunda vuelta de las elecciones;Stichwahl;Secondo turno delle elezioni
+;Emancipation Day;Emancipation Day;Jour de l'émancipation;Día de la Emancipación;Tag der Emanzipation;Giorno dell'emancipazione
+;Emperor's Birthday;Emperor's Birthday;Anniversaire de l'empereur;Cumpleaños del emperador;Geburtstag des Kaisers;Compleanno dell'imperatore
+;End of year vacation;End of year vacation;Congé de fin d'année;Vacaciones de fin de año;Jahresendurlaub;Vacanze di fine anno
+;Epiphany;Epiphany;Épiphanie;Epifanía del Señor;Heilige Drei Könige;Epifania
+;Europe Day;Europe Day;Journée de l'Europe;Día de Europa;Europatag;Giornata dell'Europa
+;Evacuation Day;Evacuation Day;Fête de l'évacuation;Día de la Evacuación;Tag des Abzugs;Giorno dell'evacuazione
+;Evangelical Churches Day;Evangelical Churches Day;Jour des Églises évangéliques et protestantes;Día de las Iglesias Evangélicas y Protestantes;Tag der evangelischen und protestantischen Kirchen;Giorno delle Chiese evangeliche e protestanti
+;FAO Liberation Day;Al-Faw Liberation Day;Libération d'Al-Faw;Liberación de Al-Faw;Befreiung von al-Faw;Liberazione di Al-Faw
+;Family Day;Family Day;Jour de la famille;Día de la Familia;Familientag;Giornata della famiglia
+;Fat Thursday;Fat Thursday;Jeudi gras;Jueves Lardero;Fetter Donnerstag;Giovedì grasso
+;Father's Day;Father's Day;Fête des pères;Día del Padre;Vatertag;Festa del papà
+;Feast of La Pampilla;Feast of La Pampilla;Fête de La Pampilla;Fiesta de La Pampilla;Fest von La Pampilla;Festa di La Pampilla
+;Feast of Our Lady of Victories;Feast of Our Lady of Victories;Notre-Dame des Victoires;Nuestra Señora de las Victorias;Fest Unserer Lieben Frau vom Siege;Nostra Signora delle Vittorie
+;Feast of Saint Joseph;Feast of Saint Joseph;Saint-Joseph;San José;Josefstag;San Giuseppe
+;Feast of Saint Lawrence;Feast of Saint Lawrence;Saint-Laurent;San Lorenzo;Laurentiustag;San Lorenzo
+;Feast of Saint Paul's Shipwreck;Feast of Saint Paul's Shipwreck;Naufrage de saint Paul;Naufragio de San Pablo;Schiffbruch des heiligen Paulus;Naufragio di San Paolo
+;Feast of Saints Peter and Paul;Feast of Saints Peter and Paul;Saints Pierre et Paul;San Pedro y San Pablo;Peter und Paul;Santi Pietro e Paolo
+;Feast of the Transfiguration;Feast of the Transfiguration;Transfiguration;Transfiguración;Verklärung des Herrn;Trasfigurazione
+;Federal Fast Monday;Federal Fast Monday;Lundi du Jeûne fédéral;Lunes del Ayuno Federal;Bettagsmontag;Lunedì del Digiuno federale
+;Fiestas Patronales;Patron Saint Festivities;Fêtes patronales;Fiestas patronales;Patronatsfeste;Feste patronali
+;Fifth Centenary of the First Circumnavigation;Fifth Centenary of the First Circumnavigation;500 ans du premier tour du monde;V Centenario de la Vuelta al Mundo;500 Jahre erste Weltumsegelung;500 anni dalla prima circumnavigazione del globo
+;First Day of Ramadan;First Day of Ramadan;Premier jour du ramadan;Primer día de ramadán;Erster Tag des Ramadan;Primo giorno di ramadan
+;First Day of Summer;First Day of Summer;Premier jour de l'été;Primer día del verano;Erster Sommertag;Primo giorno d'estate
+;First President Day;First President Day;Jour du premier président;Día del Primer Presidente;Tag des Ersten Präsidenten;Giorno del primo presidente
+;First Republic Day;First Republic Day;Jour de la première République;Día de la Primera República;Tag der Ersten Republik;Giorno della prima Repubblica
+;First weekday after Christmas Day;First weekday after Christmas Day;Lendemain de Noël;Día de San Esteban;Zweiter Weihnachtsfeiertag;Santo Stefano
+;Flag Day;Flag Day;Jour du drapeau;Día de la Bandera;Tag der Flagge;Giornata della bandiera
+;Foundation of Quito Day;Foundation of Quito Day;Fondation de Quito;Fundación de Quito;Gründung von Quito;Fondazione di Quito
+;Founding Day;Founding Day;Jour de la fondation;Día de la Fundación;Gründungstag;Giorno della fondazione
+;Founding of Asuncion;Founding of Asuncion;Fondation d'Asunción;Fundación de Asunción;Gründung von Asunción;Fondazione di Asunción
+;Freedom Day;Freedom Day;Jour de la liberté;Día de la Libertad;Tag der Freiheit;Giorno della libertà
+;Freedom and Democracy Day;Freedom and Democracy Day;Jour de la lutte pour la liberté et la démocratie;Día de la Lucha por la Libertad y la Democracia;Tag des Kampfes für Freiheit und Demokratie;Giornata della lotta per la libertà e la democrazia
+;Friday before the AFL Grand Final;Friday before the AFL Grand Final;Vendredi avant la finale de l'AFL;Viernes anterior a la gran final de la AFL;Freitag vor dem AFL-Finale;Venerdì prima della finale dell'AFL
+;Funeral of the Supreme Leader;Funeral of the Supreme Leader;Funérailles du Guide suprême;Funeral del Líder Supremo;Beisetzung des Obersten Führers;Funerali della Guida suprema
+;Funeral of the Supreme Leader 2nd Day;Funeral of the Supreme Leader 2nd Day;Funérailles du Guide suprême (2e jour);Funeral del Líder Supremo (2.º día);Beisetzung des Obersten Führers (2. Tag);Funerali della Guida suprema (2º giorno)
+;Galician Literature Day;Galician Literature Day;Jour des lettres galiciennes;Día de las Letras Gallegas;Tag der galicischen Literatur;Giornata della letteratura galiziana
+;Gandhi Jayanti;Gandhi Jayanti;Anniversaire de Gandhi;Natalicio de Gandhi;Gandhis Geburtstag;Anniversario della nascita di Gandhi
+;General Election;General Election;Élections générales;Elecciones generales;Allgemeine Wahlen;Elezioni generali
+;General Election Day;General Election Day;Élections générales;Elecciones generales;Allgemeine Wahlen;Elezioni generali
+;Geneva Fast;Geneva Fast;Jeûne genevois;Ayuno de Ginebra;Genfer Bettag;Digiuno ginevrino
+;Good Friday;Good Friday;Vendredi saint;Viernes Santo;Karfreitag;Venerdì santo
+;Grand Duc's Birthday National Day;Grand Duke's Birthday, National Day;Fête nationale (anniversaire du Grand-Duc);Fiesta Nacional (cumpleaños del Gran Duque);Nationalfeiertag (Großherzogs Geburtstag);Festa nazionale (compleanno del granduca)
+;Grandfather's Day;Grandfather's Day;Fête des grands-pères;Día del Abuelo;Großvatertag;Festa del nonno
+;Grandmother's Day;Grandmother's Day;Fête des grands-mères;Día de la Abuela;Großmuttertag;Festa della nonna
+;Great Prayer Day;Great Prayer Day;Grand jour de prière;Gran Día de Oración;Großer Bettag;Grande giorno di preghiera
+;Greek Independence Day;Greek Independence Day;Fête de l'indépendance grecque;Día de la Independencia de Grecia;Griechischer Unabhängigkeitstag;Festa dell'indipendenza greca
+;Green March Day;Green March Day;Anniversaire de la Marche verte;Aniversario de la Marcha Verde;Jahrestag des Grünen Marsches;Anniversario della Marcia verde
+;Greenery Day;Greenery Day;Jour de la verdure;Día de la Naturaleza;Tag des Grüns;Giorno del verde
+;HKSAR Establishment Day;HKSAR Establishment Day;Création de la région administrative spéciale de Hong Kong;Establecimiento de la Región Administrativa Especial de Hong Kong;Gründungstag der Sonderverwaltungsregion Hongkong;Istituzione della Regione amministrativa speciale di Hong Kong
+;Hangul Day;Hangul Day;Jour du hangeul;Día del Hangul;Hangeul-Tag;Giorno dell'hangeul
+;Hari Raya Aidiladha;Hari Raya Aidiladha;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Hari Raya Aidilfitri;Hari Raya Aidilfitri;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Hari Raya Aidilfitri 2nd Day;Hari Raya Aidilfitri 2nd Day;Aïd al-Fitr (2e jour);Eid al-Fitr (2.º día);Fest des Fastenbrechens (2. Tag);Eid al-Fitr (2º giorno)
+;Hari Raya Aidilfitri 3rd Day;Hari Raya Aidilfitri 3rd Day;Aïd al-Fitr (3e jour);Eid al-Fitr (3.º día);Fest des Fastenbrechens (3. Tag);Eid al-Fitr (3º giorno)
+;Hari Raya Haji;Hari Raya Haji;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Hari Raya Puasa;Hari Raya Puasa;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Hawke's Bay Anniversary Day;Hawke's Bay Anniversary Day;Fête provinciale (Hawke's Bay);Fiesta provincial (Hawke's Bay);Provinzfeiertag (Hawke's Bay);Festa provinciale (Hawke's Bay)
+;Heritage Day;Heritage Day;Jour du patrimoine;Día del Patrimonio;Tag des Kulturerbes;Giornata del patrimonio
+;Heroes' Day;Heroes' Day;Jour des héros;Día de los Héroes;Heldengedenktag;Giorno degli eroi
+;Hijri New Year;Hijri New Year;Nouvel An musulman;Año Nuevo islámico;Islamisches Neujahr;Capodanno islamico
+;Holy Saturday;Holy Saturday;Samedi saint;Sábado Santo;Karsamstag;Sabato santo
+;Holy Thursday;Holy Thursday;Jeudi saint;Jueves Santo;Gründonnerstag;Giovedì santo
+;Holy Week vacation;Holy Week vacation;Congé de la semaine sainte;Vacaciones de Semana Santa;Osterwochenurlaub;Vacanze della Settimana santa
+;Homeland Thanksgiving Day;Homeland Thanksgiving Day;Jour de la victoire et de la reconnaissance à la patrie;Día de la Victoria y de Acción de Gracias a la Patria;Tag des Sieges und der heimatlichen Dankbarkeit;Giorno della vittoria e del ringraziamento alla patria
+;Human Rights Day;Human Rights Day;Jour des droits de l'homme;Día de los Derechos Humanos;Tag der Menschenrechte;Giornata dei diritti umani
+;Hung Kings' Festival;Hung Kings' Festival;Fête des rois Hung;Conmemoración de los reyes Hung;Gedenktag der Hung-Könige;Festa dei re Hung
+;Ice Hockey Bronze Medal Day;Ice Hockey Bronze Medal Day;Jour de la médaille de bronze de hockey sur glace;Día de la medalla de bronce de hockey sobre hielo;Tag der Eishockey-Bronzemedaille;Giorno della medaglia di bronzo di hockey su ghiaccio
+;Immaculate Conception;Immaculate Conception;Immaculée Conception;Inmaculada Concepción;Mariä Empfängnis;Immacolata Concezione
+;Inauguration of the Deputy President;Inauguration of the Deputy President;Investiture du vice-président;Investidura del vicepresidente;Amtseinführung des Vizepräsidenten;Insediamento del vicepresidente
+;Independence Bridge Holiday;Independence Bridge Holiday;Pont de l'indépendance;Feriado puente de la Independencia;Brückentag zum Unabhängigkeitstag;Ponte dell'indipendenza
+;Independence Day;Independence Day;Fête de l'indépendance;Día de la Independencia;Unabhängigkeitstag;Festa dell'indipendenza
+;Independence Day 2nd Day;Independence Day 2nd Day;Fête de l'indépendance (2e jour);Día de la Independencia (2.º día);Unabhängigkeitstag (2. Tag);Festa dell'indipendenza (2º giorno)
+;Independence Day holiday;Independence Day holiday;Congé de la fête de l'indépendance;Asueto por la Independencia;Zusätzlicher Feiertag zum Unabhängigkeitstag;Festività per l'indipendenza
+;Independence Manifesto Day;Independence Manifesto Day;Manifeste de l'indépendance;Manifiesto de la Independencia;Tag des Unabhängigkeitsmanifests;Manifesto dell'indipendenza
+;Independence Movement Day;Independence Movement Day;Jour du mouvement d'indépendance;Día del Movimiento de Independencia;Tag der Unabhängigkeitsbewegung;Giorno del movimento d'indipendenza
+;Independence Restoration Day;Independence Restoration Day;Restauration de l'indépendance;Restauración de la Independencia;Wiederherstellung der Unabhängigkeit;Restaurazione dell'indipendenza
+;Independence from Spain;Independence from Spain;Indépendance vis-à-vis de l'Espagne;Independencia de Panamá de España;Unabhängigkeit von Spanien;Indipendenza dalla Spagna
+;Independence of Cartagena;Independence of Cartagena;Indépendance de Carthagène;Independencia de Cartagena;Unabhängigkeit von Cartagena;Indipendenza di Cartagena
+;Independence of Cuenca;Independence of Cuenca;Indépendance de Cuenca;Independencia de Cuenca;Unabhängigkeit von Cuenca;Indipendenza di Cuenca
+;Independence of Guayaquil;Independence of Guayaquil;Indépendance de Guayaquil;Independencia de Guayaquil;Unabhängigkeit von Guayaquil;Indipendenza di Guayaquil
+;Indian Arrival Day;Indian Arrival Day;Jour de l'arrivée des Indiens;Día de la Llegada de los Indios;Tag der Ankunft der Inder;Giorno dell'arrivo degli indiani
+;Indigenous Resistance Day;Indigenous Resistance Day;Jour de la résistance indigène;Día de la Resistencia Indígena;Tag des indigenen Widerstands;Giorno della resistenza indigena
+;Instauration of the Republic;Instauration of the Republic;Instauration de la République;Instauración de la República;Tag der Ausrufung der Republik;Instaurazione della Repubblica
+;International Women's Day;International Women's Day;Journée internationale des droits des femmes;Día Internacional de la Mujer;Internationaler Frauentag;Giornata internazionale della donna
+;Investiture of the Captains-Regent;Investiture of the Captains-Regent;Investiture des capitaines-régents;Investidura de los capitanes regentes;Amtseinführung der Regierenden Kapitäne;Ingresso degli Ecc.mi Capitani Reggenti
+;Iqbal Day;Iqbal Day;Jour d'Iqbal;Día de Iqbal;Iqbal-Tag;Giorno di Iqbal
+;Islamic New Year;Islamic New Year;Nouvel An musulman;Año Nuevo islámico;Islamisches Neujahr;Capodanno islamico
+;Islamic Republic Day;Islamic Republic Day;Jour de la République islamique;Día de la República Islámica;Tag der Islamischen Republik;Giorno della Repubblica islamica
+;Islamic Revolution Day;Islamic Revolution Day;Jour de la Révolution islamique;Día de la Revolución Islámica;Tag der Islamischen Revolution;Giorno della rivoluzione islamica
+;Islander Day;Islander Day;Fête des insulaires;Día de los Isleños;Tag der Inselbewohner;Festa degli isolani
+;Isra and Miraj;Isra and Miraj;Isra et Miraj;Isra y Miraj;Isra und Miradsch;Isra e Miraj
+;Jamhuri Day;Jamhuri Day;Jour de la République (Jamhuri);Día de la República (Jamhuri);Tag der Republik (Jamhuri);Festa della Repubblica (Jamhuri)
+;John Huss Day;John Huss Day;Jour de Jan Hus;Día de Jan Hus;Jan-Hus-Tag;Giorno di Jan Hus
+;José Celso Barbosa Day;José Celso Barbosa Day;Jour de José Celso Barbosa;Día de José Celso Barbosa;José-Celso-Barbosa-Tag;Giorno di José Celso Barbosa
+;Juan Santamaría;Juan Santamaría Day;Jour de Juan Santamaría;Día de Juan Santamaría;Juan-Santamaría-Tag;Giorno di Juan Santamaría
+;June 30 Revolution Day;June 30 Revolution Day;Révolution du 30 juin;Revolución del 30 de junio;Tag der Revolution vom 30. Juni;Rivoluzione del 30 giugno
+;June Bank Holiday;June Bank Holiday;Jour férié de juin;Festivo de junio;Juni-Feiertag;Festività di giugno
+;Juneteenth National Independence Day;Juneteenth National Independence Day;Juneteenth, fin de l'esclavage;Juneteenth, fin de la esclavitud;Juneteenth, Ende der Sklaverei;Juneteenth, fine della schiavitù
+;Jura Plebiscite Day;Jura Plebiscite Day;Commémoration du plébiscite jurassien;Conmemoración del plebiscito del Jura;Gedenktag des Juraplebiszits;Commemorazione del plebiscito giurassiano
+;Kashmir Day;Kashmir Day;Jour du Cachemire;Día de Cachemira;Kaschmir-Tag;Giorno del Kashmir
+;Khao Phansa;Khao Phansa;Début du carême bouddhique;Inicio de la Cuaresma budista;Beginn der buddhistischen Fastenzeit;Inizio della Quaresima buddista
+;Khordad Uprising Day;Khordad Uprising Day;Soulèvement du 15 khordad;Levantamiento del 15 de Jordad;Aufstand vom 15. Chordad;Rivolta del 15 khordad
+;King Bhumibol's Birthday;King Bhumibol's Birthday;Anniversaire du roi Bhumibol;Cumpleaños del rey Bhumibol;Geburtstag von König Bhumibol;Compleanno del re Bhumibol
+;King Vajiralongkorn's Birthday;King Vajiralongkorn's Birthday;Anniversaire du roi Vajiralongkorn;Cumpleaños del rey Vajiralongkorn;Geburtstag von König Vajiralongkorn;Compleanno del re Vajiralongkorn
+;King's Birthday;King's Birthday;Anniversaire du Roi;Cumpleaños del Rey;Geburtstag des Königs;Compleanno del re
+;King's Day;King's Day;Anniversaire du Roi;Cumpleaños del Rey;Geburtstag des Königs;Compleanno del re
+;King's Feast;King's Feast;Fête du Roi;Fiesta del Rey;Fest des Königs;Festa del re
+;Knesset Election Day;Knesset Election Day;Élections à la Knesset;Elecciones a la Knéset;Wahl zur Knesset;Elezioni della Knesset
+;Kurban Ait;Kurban Ait;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;La Paz Day;La Paz Day;Fête de La Paz;Día de La Paz;Tag des Departamento La Paz;Festa di La Paz
+;Labor Day;Labor Day;Fête du Travail;Día del Trabajo;Tag der Arbeit;Festa del lavoro
+;Labor Day 2nd Day;Labor Day 2nd Day;Fête du Travail (2e jour);Día del Trabajo (2.º día);Tag der Arbeit (2. Tag);Festa del lavoro (2º giorno)
+;Labour Day;Labour Day;Fête du Travail;Día del Trabajo;Tag der Arbeit;Festa del lavoro
+;Labour Day (day in lieu);Labour Day (day in lieu);Fête du Travail (jour de remplacement);Día del Trabajo (día sustitutivo);Tag der Arbeit (Ersatztag);Festa del lavoro (giorno sostitutivo)
+;Labour Day (substitute day);Labour Day (substitute day);Fête du Travail (jour de remplacement);Día del Trabajo (día sustitutivo);Tag der Arbeit (Ersatztag);Festa del lavoro (giorno sostitutivo)
+;Labour Day 2nd Day;Labour Day 2nd Day;Fête du Travail (2e jour);Día del Trabajo (2.º día);Tag der Arbeit (2. Tag);Festa del lavoro (2º giorno)
+;Labour Thanksgiving Day;Labour Thanksgiving Day;Fête du travail et de la gratitude;Día de Acción de Gracias por el Trabajo;Tag des Dankes für die Arbeit;Festa del ringraziamento per il lavoro
+;Labour and Solidarity Day;Labour and Solidarity Day;Fête du travail et de la solidarité;Día del Trabajo y la Solidaridad;Tag der Arbeit und der Solidarität;Festa del lavoro e della solidarietà
+;Landing of the 33 Patriots;Landing of the 33 Patriots;Débarquement des 33 Orientaux;Desembarco de los 33 Orientales;Landung der 33 Orientales;Sbarco dei 33 Orientali
+;Last Day of the Year;Last Day of the Year;Dernier jour de l'année;Último día del año;Letzter Tag des Jahres;Ultimo giorno dell'anno
+;Lateran Treaty Day;Lateran Treaty Day;Accords du Latran;Pactos de Letrán;Lateranverträge;Patti Lateranensi
+;Liberation Day;Liberation Day;Jour de la Libération;Día de la Liberación;Tag der Befreiung;Festa della liberazione
+;Liberation Movement Day;Liberation Movement Day;Début de la lutte armée de libération nationale;Inicio de la lucha armada de liberación nacional;Beginn des bewaffneten Befreiungskampfes;Inizio della lotta armata di liberazione nazionale
+;Liberation of Monaco;Liberation of Monaco;Libération de Monaco;Liberación de Mónaco;Befreiung Monacos;Liberazione di Monaco
+;Local Elections Day;Local Elections Day;Élections locales;Elecciones locales;Kommunalwahl;Elezioni locali
+;Local Government Election Day;Local Government Election Day;Élections locales;Elecciones locales;Kommunalwahl;Elezioni locali
+;Louis Riel Day;Louis Riel Day;Journée Louis Riel;Día de Louis Riel;Louis-Riel-Tag;Giorno di Louis Riel
+;Lunar New Year;Lunar New Year;Nouvel An lunaire;Año Nuevo lunar;Mondneujahr;Capodanno lunare
+;Lunar New Year 2nd Day;Lunar New Year 2nd Day;Nouvel An lunaire (2e jour);Año Nuevo lunar (2.º día);Mondneujahr (2. Tag);Capodanno lunare (2º giorno)
+;Lunar New Year 3rd Day;Lunar New Year 3rd Day;Nouvel An lunaire (3e jour);Año Nuevo lunar (3.º día);Mondneujahr (3. Tag);Capodanno lunare (3º giorno)
+;Mab'ath;Mab'ath;Mission du Prophète;Misión del Profeta;Berufung des Propheten;Missione del Profeta
+;Macao SAR Establishment Day;Macao SAR Establishment Day;Création de la région administrative spéciale de Macao;Establecimiento de la Región Administrativa Especial de Macao;Gründungstag der Sonderverwaltungsregion Macau;Istituzione della Regione amministrativa speciale di Macao
+;Madaraka Day;Madaraka Day;Jour de l'autonomie (Madaraka);Día de la Autonomía (Madaraka);Tag der Selbstverwaltung (Madaraka);Giorno dell'autogoverno (Madaraka)
+;Makha Bucha;Makha Bucha;Magha Puja;Magha Puja;Magha Puja;Magha Puja
+;Malaysia Day;Malaysia Day;Jour de la Malaisie;Día de Malasia;Malaysia-Tag;Giorno della Malaysia
+;Malvinas Veterans Day;Malvinas Veterans Day;Jour des anciens combattants et des morts de la guerre des Malouines;Día del Veterano y de los Caídos en la Guerra de Malvinas;Tag der Veteranen und Gefallenen des Malwinenkriegs;Giorno dei veterani e dei caduti della guerra delle Malvine
+;Marine Day;Marine Day;Jour de la mer;Día del Mar;Tag des Meeres;Giorno del mare
+;Marlborough Anniversary Day;Marlborough Anniversary Day;Fête provinciale (Marlborough);Fiesta provincial (Marlborough);Provinzfeiertag (Marlborough);Festa provinciale (Marlborough)
+;Martin Luther King Jr. Day;Martin Luther King Jr. Day;Jour de Martin Luther King;Día de Martin Luther King;Martin-Luther-King-Tag;Giorno di Martin Luther King
+;Martin Miguel de Guemes Day;Martin Miguel de Guemes Day;Mort du général Martín Miguel de Güemes;Paso a la Inmortalidad del Gral. Don Martín Miguel de Güemes;Todestag von General Martín Miguel de Güemes;Morte del generale Martín Miguel de Güemes
+;Martyrdom of Fatima;Martyrdom of Fatima;Martyre de Fatima;Martirio de Fátima;Märtyrertod von Fatima;Martirio di Fatima
+;Martyrdom of Imam Ali;Martyrdom of Imam Ali;Martyre de l'imam Ali;Martirio del imán Alí;Märtyrertod von Imam Ali;Martirio dell'imam Ali
+;Martyrdom of Imam Hasan al-Askari;Martyrdom of Imam Hasan al-Askari;Martyre de l'imam Hassan al-Askari;Martirio del imán Hasan al-Askari;Märtyrertod von Imam Hasan al-Askari;Martirio dell'imam Hasan al-Askari
+;Martyrdom of Imam Reza;Martyrdom of Imam Reza;Martyre de l'imam Reza;Martirio del imán Reza;Märtyrertod von Imam Reza;Martirio dell'imam Reza
+;Martyrdom of Imam Sadiq;Martyrdom of Imam Sadiq;Martyre de l'imam Sadiq;Martirio del imán Sadiq;Märtyrertod von Imam Sadiq;Martirio dell'imam Sadiq
+;Martyrs' Day;Martyrs' Day;Jour des martyrs;Día de los Mártires;Tag der Märtyrer;Giorno dei martiri
+;Mashujaa Day;Mashujaa Day;Jour des héros (Mashujaa);Día de los Héroes (Mashujaa);Heldentag (Mashujaa);Giorno degli eroi (Mashujaa)
+;Matariki;Matariki;Matariki, Nouvel An maori;Matariki, Año Nuevo maorí;Matariki, Neujahrsfest der Māori;Matariki, Capodanno maori
+;Maundy Thursday;Maundy Thursday;Jeudi saint;Jueves Santo;Gründonnerstag;Giovedì santo
+;May Day;May Day;Fête du Travail;Día del Trabajo;Tag der Arbeit;Festa del lavoro
+;May Day Eve;May Day Eve;Veille du 1er mai;Víspera del Primero de Mayo;Vorabend des 1. Mai;Vigilia del primo maggio
+;May Revolution Day;May Revolution Day;Révolution de Mai;Día de la Revolución de Mayo;Tag der Mairevolution;Rivoluzione di maggio
+;Mazingira Day;Mazingira Day;Jour de l'environnement (Mazingira);Día del Medio Ambiente (Mazingira);Umwelttag (Mazingira);Giornata dell'ambiente (Mazingira)
+;Melbourne Cup Day;Melbourne Cup Day;Jour de la Melbourne Cup;Día de la Melbourne Cup;Melbourne-Cup-Tag;Giorno della Melbourne Cup
+;Memorial Day;Memorial Day;Jour du souvenir;Día de los Caídos;Gedenktag;Giorno della memoria
+;Memorial Service of Daniel arap Moi;Memorial Service of Daniel arap Moi;Hommage à Daniel arap Moi;Homenaje a Daniel arap Moi;Trauerfeier für Daniel arap Moi;Commemorazione di Daniel arap Moi
+;Merdeka Day;Merdeka Day;Fête de l'indépendance;Día de la Independencia;Unabhängigkeitstag;Festa dell'indipendenza
+;Mid-Autumn Festival;Mid-Autumn Festival;Fête de la mi-automne;Festival del Medio Otoño;Mittherbstfest;Festa di metà autunno
+;Midsummer Day;Midsummer Day;Saint-Jean, fête de l'été;Fiesta del solsticio de verano;Mittsommer;Festa di mezza estate
+;Midsummer Eve;Midsummer Eve;Veille de la Saint-Jean;Víspera del solsticio de verano;Mittsommerabend;Vigilia della festa di mezza estate
+;Miners' Day;Miners' Day;Jour du mineur;Día del Minero;Tag der Bergleute;Giornata del minatore
+;Morazan Day;Morazan Day;Jour de Morazán;Día de Morazán;Morazán-Tag;Giorno di Morazán
+;Morazanic Week Saturday;Morazanic Week Saturday;Samedi de la semaine de Morazán;Sábado de la Semana Morazánica;Samstag der Morazán-Woche;Sabato della settimana di Morazán
+;Mother Teresa Day;Mother Teresa Day;Jour de Mère Teresa;Día de la Madre Teresa;Mutter-Teresa-Tag;Giorno di Madre Teresa
+;Mother's Day;Mother's Day;Fête des mères;Día de la Madre;Muttertag;Festa della mamma
+;Motherland Defender's Day;Motherland Defender's Day;Jour du défenseur de la patrie;Día del Defensor de la Patria;Tag des Verteidigers des Vaterlandes;Giorno del difensore della patria
+;Mountain Day;Mountain Day;Jour de la montagne;Día de la Montaña;Tag des Berges;Giorno della montagna
+;National Assembly Election Day;National Assembly Election Day;Élections à l'Assemblée nationale;Elecciones a la Asamblea Nacional;Wahl zur Nationalversammlung;Elezioni dell'Assemblea nazionale
+;National Census Day;National Census Day;Jour du recensement national;Día del Censo Nacional;Tag der Volkszählung;Giorno del censimento nazionale
+;National Constitution Day;National Constitution Day;Jour de la Constitution;Día de la Constitución;Tag der Verfassung;Giorno della Costituzione
+;National Day;National Day;Fête nationale;Fiesta Nacional;Nationalfeiertag;Festa nazionale
+;National Day 2nd Day;National Day 2nd Day;Fête nationale (2e jour);Fiesta Nacional (2.º día);Nationalfeiertag (2. Tag);Festa nazionale (2º giorno)
+;National Day 3rd Day;National Day 3rd Day;Fête nationale (3e jour);Fiesta Nacional (3.º día);Nationalfeiertag (3. Tag);Festa nazionale (3º giorno)
+;National Day for Truth and Reconciliation;National Day for Truth and Reconciliation;Journée nationale de la vérité et de la réconciliation;Día Nacional de la Verdad y la Reconciliación;Nationaler Tag für Wahrheit und Versöhnung;Giornata nazionale per la verità e la riconciliazione
+;National Day of Catalonia;National Day of Catalonia;Fête nationale de la Catalogne;Fiesta Nacional de Cataluña;Nationalfeiertag Kataloniens;Festa nazionale della Catalogna
+;National Day of Indigenous Peoples;National Day of Indigenous Peoples;Jour national des peuples autochtones;Día Nacional de los Pueblos Indígenas;Nationaler Tag der indigenen Völker;Giornata nazionale dei popoli indigeni
+;National Day of Mourning;National Day of Mourning;Jour de deuil national;Día de Duelo Nacional;Nationaler Trauertag;Giorno di lutto nazionale
+;National Day of Mourning for Queen Elizabeth II;National Day of Mourning for Queen Elizabeth II;Deuil national pour la reine Élisabeth II;Duelo nacional por la reina Isabel II;Nationaler Trauertag für Königin Elisabeth II.;Lutto nazionale per la regina Elisabetta II
+;National Day of Reconciliation and Peace;National Day of Reconciliation and Peace;Jour national de la réconciliation et de la paix;Día Nacional de la Reconciliación y la Paz;Nationaler Tag der Versöhnung und des Friedens;Giornata nazionale della riconciliazione e della pace
+;National Foundation Day;National Foundation Day;Jour de la fondation de la nation;Día de la Fundación Nacional;Tag der Staatsgründung;Giorno della fondazione della nazione
+;National Heroes Day;National Heroes Day;Jour des héros nationaux;Día de los Héroes Nacionales;Tag der Nationalhelden;Giorno degli eroi nazionali
+;National Heroes' Day;National Heroes' Day;Jour du héros national;Día del Héroe Nacional;Tag des Nationalhelden;Giorno dell'eroe nazionale
+;National Heroes' Day - Kabila;National Heroes' Day - Kabila;Journée des Héros nationaux - Laurent-Désiré Kabila;Día de los Héroes Nacionales - Laurent-Désiré Kabila;Tag der Nationalhelden - Laurent-Désiré Kabila;Giorno degli eroi nazionali - Laurent-Désiré Kabila
+;National Heroes' Day - Lumumba;National Heroes' Day - Lumumba;Journée des Héros nationaux - Patrice Emery Lumumba;Día de los Héroes Nacionales - Patrice Lumumba;Tag der Nationalhelden - Patrice Lumumba;Giorno degli eroi nazionali - Patrice Lumumba
+;National Holiday;National Holiday;Fête nationale;Fiesta Nacional;Nationalfeiertag;Festa nazionale
+;National Holiday after the Attack on the Vice President;National Holiday after the Attack on the Vice President;Jour férié national après l'attentat contre la vice-présidente;Feriado nacional por el atentado contra la vicepresidenta;Nationalfeiertag nach dem Anschlag auf die Vizepräsidentin;Festività nazionale dopo l'attentato alla vicepresidente
+;National Holiday of Quebec;National Holiday of Quebec;Fête nationale du Québec;Fiesta Nacional de Quebec;Nationalfeiertag von Québec;Festa nazionale del Québec
+;National Indigenous Peoples Day;National Indigenous Peoples Day;Journée nationale des peuples autochtones;Día Nacional de los Pueblos Indígenas;Nationaler Tag der indigenen Völker;Giornata nazionale dei popoli indigeni
+;National Language Day;National Language Day;Jour de la langue nationale;Día de la Lengua Nacional;Tag der Nationalsprache;Giorno della lingua nazionale
+;National Resistance Day;National Resistance Day;Jour du soulèvement contre l'occupant;Día de la Resistencia;Tag des Widerstands;Giorno della resistenza
+;National Salvation Day;National Salvation Day;Jour du salut national;Día de la Salvación Nacional;Tag der nationalen Rettung;Giorno della salvezza nazionale
+;National Salvation Day (day in lieu);National Salvation Day (day in lieu);Jour du salut national (jour de remplacement);Día de la Salvación Nacional (día sustitutivo);Tag der nationalen Rettung (Ersatztag);Giorno della salvezza nazionale (giorno sostitutivo)
+;National Sovereignty Day;National Sovereignty Day;Jour de la souveraineté nationale;Día de la Soberanía Nacional;Tag der nationalen Souveränität;Giorno della sovranità nazionale
+;National Sovereignty and Children's Day;National Sovereignty and Children's Day;Fête de la souveraineté nationale et des enfants;Día de la Soberanía Nacional y del Niño;Tag der nationalen Souveränität und des Kindes;Festa della sovranità nazionale e dei bambini
+;National Sport Day;National Sport Day;Journée nationale du sport;Día Nacional del Deporte;Nationaler Sporttag;Giornata nazionale dello sport
+;National Tree Growing Day;National Tree Growing Day;Journée nationale de plantation d'arbres;Día Nacional de Plantación de Árboles;Nationaler Baumpflanztag;Giornata nazionale della piantumazione
+;National Unity Day;National Unity Day;Jour de l'unité nationale;Día de la Unidad Nacional;Tag der Einheit des Volkes;Giornata dell'unità nazionale
+;National Uprising Day;National Uprising Day;Jour du soulèvement populaire;Día del Levantamiento Popular;Tag des Volksaufstands;Giorno della rivolta popolare
+;National Women's Day;National Women's Day;Jour national de la femme;Día Nacional de la Mujer;Nationaler Frauentag;Giornata nazionale della donna
+;National Youth Day;National Youth Day;Jour national de la jeunesse;Día Nacional de la Juventud;Nationaler Tag der Jugend;Giornata nazionale della gioventù
+;National mourning for the Supreme Leader;National mourning for the Supreme Leader;Deuil national pour le Guide suprême;Duelo nacional por el Líder Supremo;Staatstrauer für den Obersten Führer;Lutto nazionale per la Guida suprema
+;National mourning for the Supreme Leader 2nd Day;National mourning for the Supreme Leader 2nd Day;Deuil national pour le Guide suprême (2e jour);Duelo nacional por el Líder Supremo (2.º día);Staatstrauer für den Obersten Führer (2. Tag);Lutto nazionale per la Guida suprema (2º giorno)
+;National mourning for the Supreme Leader 3rd Day;National mourning for the Supreme Leader 3rd Day;Deuil national pour le Guide suprême (3e jour);Duelo nacional por el Líder Supremo (3.º día);Staatstrauer für den Obersten Führer (3. Tag);Lutto nazionale per la Guida suprema (3º giorno)
+;National mourning for the Supreme Leader 4th Day;National mourning for the Supreme Leader 4th Day;Deuil national pour le Guide suprême (4e jour);Duelo nacional por el Líder Supremo (4.º día);Staatstrauer für den Obersten Führer (4. Tag);Lutto nazionale per la Guida suprema (4º giorno)
+;National mourning for the Supreme Leader 5th Day;National mourning for the Supreme Leader 5th Day;Deuil national pour le Guide suprême (5e jour);Duelo nacional por el Líder Supremo (5.º día);Staatstrauer für den Obersten Führer (5. Tag);Lutto nazionale per la Guida suprema (5º giorno)
+;National mourning for the Supreme Leader 6th Day;National mourning for the Supreme Leader 6th Day;Deuil national pour le Guide suprême (6e jour);Duelo nacional por el Líder Supremo (6.º día);Staatstrauer für den Obersten Führer (6. Tag);Lutto nazionale per la Guida suprema (6º giorno)
+;National mourning for the Supreme Leader 7th Day;National mourning for the Supreme Leader 7th Day;Deuil national pour le Guide suprême (7e jour);Duelo nacional por el Líder Supremo (7.º día);Staatstrauer für den Obersten Führer (7. Tag);Lutto nazionale per la Guida suprema (7º giorno)
+;Nativity of Mary;Nativity of Mary;Nativité de Marie;Natividad de María;Mariä Geburt;Natività di Maria
+;Nature Day;Nature Day;Jour de la nature;Día de la Naturaleza;Tag der Natur;Giorno della natura
+;Nauryz;Nauryz;Norouz (Naouryz);Noruz (Nauryz);Nouruz (Naurys);Nowruz (Nauryz)
+;Nauryz 2nd Day;Nauryz 2nd Day;Norouz (Naouryz) (2e jour);Noruz (Nauryz) (2.º día);Nouruz (Naurys) (2. Tag);Nowruz (Nauryz) (2º giorno)
+;Nauryz 3rd Day;Nauryz 3rd Day;Norouz (Naouryz) (3e jour);Noruz (Nauryz) (3.º día);Nouruz (Naurys) (3. Tag);Nowruz (Nauryz) (3º giorno)
+;Navamindra Maharaj Day;Navamindra Maharaj Day;Mort du roi Bhumibol;Muerte del rey Bhumibol;Todestag von König Bhumibol;Morte del re Bhumibol
+;Navy Day;Navy Day;Jour de la marine;Día de la Marina;Tag der Marine;Giornata della marina
+;Nelson Anniversary Day;Nelson Anniversary Day;Fête provinciale (Nelson);Fiesta provincial (Nelson);Provinzfeiertag (Nelson);Festa provinciale (Nelson)
+;Nevruz;Nevruz;Norouz;Noruz;Nouruz;Nowruz
+;New Brunswick Day;New Brunswick Day;Fête du Nouveau-Brunswick;Día de Nuevo Brunswick;Tag von New Brunswick;Festa del Nuovo Brunswick
+;New Year 2nd Day;New Year 2nd Day;Lendemain du jour de l'An;2 de enero;2. Januar;2 gennaio
+;New Year Bridge Holiday;New Year Bridge Holiday;Pont du Nouvel An;Feriado puente de Año Nuevo;Brückentag zum Neujahr;Ponte di Capodanno
+;New Year holiday;New Year holiday;Congé du Nouvel An;Asueto de Año Nuevo;Zusätzlicher Neujahrsfeiertag;Festività di Capodanno
+;New Year's Day;New Year's Day;Jour de l'An;Año Nuevo;Neujahr;Capodanno
+;New Year's Day (substitute day);New Year's Day (substitute day);Jour de l'An (jour de remplacement);Año Nuevo (día sustitutivo);Neujahr (Ersatztag);Capodanno (giorno sostitutivo)
+;New Year's Day 2nd Day;New Year's Day 2nd Day;Lendemain du jour de l'An;2 de enero;2. Januar;2 gennaio
+;New Year's Eve;New Year's Eve;Saint-Sylvestre;Nochevieja;Silvester;San Silvestro
+;New Year's Holiday;New Year's Holiday;Congés du Nouvel An;Fiestas de Año Nuevo;Neujahrsferien;Festività di Capodanno
+;New Year's Holiday Week;New Year's Holiday Week;Congés du Nouvel An;Fiestas de Año Nuevo;Neujahrsferien;Festività di Capodanno
+;Newroz;Newroz;Norouz;Noruz;Nouruz;Nowruz
+;Ninoy Aquino Day;Ninoy Aquino Day;Jour de Ninoy Aquino;Día de Ninoy Aquino;Ninoy-Aquino-Tag;Giorno di Ninoy Aquino
+;Njegos Day;Njegos Day;Jour de Njegoš;Día de Njegoš;Njegoš-Tag;Giorno di Njegoš
+;Njegos Day 2nd Day;Njegos Day 2nd Day;Jour de Njegoš (2e jour);Día de Njegoš (2.º día);Njegoš-Tag (2. Tag);Giorno di Njegoš (2º giorno)
+;Non-working Day for Tourism;Non-working Day for Tourism;Jour chômé à des fins touristiques;Día no laborable con fines turísticos;Arbeitsfreier Tag zur Tourismusförderung;Giorno non lavorativo a fini turistici
+;Novruz;Novruz;Norouz;Noruz;Nouruz;Nowruz
+;Novruz 2nd Day;Novruz 2nd Day;Norouz (2e jour);Noruz (2.º día);Nouruz (2. Tag);Nowruz (2º giorno)
+;Novruz 3rd Day;Novruz 3rd Day;Norouz (3e jour);Noruz (3.º día);Nouruz (3. Tag);Nowruz (3º giorno)
+;Novruz 4th Day;Novruz 4th Day;Norouz (4e jour);Noruz (4.º día);Nouruz (4. Tag);Nowruz (4º giorno)
+;Novruz 5th Day;Novruz 5th Day;Norouz (5e jour);Noruz (5.º día);Nouruz (5. Tag);Nowruz (5º giorno)
+;Nowruz;Nowruz;Norouz;Noruz;Nouruz;Nowruz
+;Nowruz 2nd Day;Nowruz 2nd Day;Norouz (2e jour);Noruz (2.º día);Nouruz (2. Tag);Nowruz (2º giorno)
+;Nowruz 3rd Day;Nowruz 3rd Day;Norouz (3e jour);Noruz (3.º día);Nouruz (3. Tag);Nowruz (3º giorno)
+;Nowruz 4th Day;Nowruz 4th Day;Norouz (4e jour);Noruz (4.º día);Nouruz (4. Tag);Nowruz (4º giorno)
+;Nunavut Day;Nunavut Day;Fête du Nunavut;Día de Nunavut;Nunavut-Tag;Festa del Nunavut
+;Nuzul Al-Quran;Nuzul Al-Quran;Révélation du Coran;Revelación del Corán;Offenbarung des Korans;Rivelazione del Corano
+;Näfels Battle Day;Näfels Battle Day;Commémoration de la bataille de Näfels;Conmemoración de la batalla de Näfels;Näfelser Fahrt;Commemorazione della battaglia di Näfels
+;Ochi Day;Ochi Day;Jour du Non (Ochi);Día del No (Ochi);Ochi-Tag (Tag des Neins);Giorno del No (Ochi)
+;October Bank Holiday;October Bank Holiday;Jour férié d'octobre;Festivo de octubre;Oktober-Feiertag;Festività di ottobre
+;October Liberation War Day;October Liberation War Day;Guerre de libération d'octobre;Guerra de Liberación de Octubre;Tag des Oktoberkriegs;Guerra di liberazione di ottobre
+;October Revolution Day;October Revolution Day;Révolution d'octobre;Revolución de Octubre;Tag der Oktoberrevolution;Rivoluzione di ottobre
+;Oil Nationalization Day;Oil Nationalization Day;Nationalisation du pétrole;Nacionalización del petróleo;Verstaatlichung der Erdölindustrie;Nazionalizzazione del petrolio
+;Orthodox Christmas;Orthodox Christmas;Noël orthodoxe;Navidad ortodoxa;Orthodoxes Weihnachtsfest;Natale ortodosso
+;Orthodox Christmas 2nd Day;Orthodox Christmas 2nd Day;Noël orthodoxe (2e jour);Navidad ortodoxa (2.º día);Orthodoxes Weihnachtsfest (2. Tag);Natale ortodosso (2º giorno)
+;Orthodox Easter;Orthodox Easter;Pâques orthodoxes;Pascua ortodoxa;Orthodoxes Osterfest;Pasqua ortodossa
+;Orthodox Easter Monday;Orthodox Easter Monday;Lundi de Pâques orthodoxe;Lunes de Pascua ortodoxa;Orthodoxer Ostermontag;Lunedì dell'Angelo ortodosso
+;Orthodox Good Friday;Orthodox Good Friday;Vendredi saint orthodoxe;Viernes Santo ortodoxo;Orthodoxer Karfreitag;Venerdì santo ortodosso
+;Oruro Day;Oruro Day;Fête d'Oruro;Día de Oruro;Tag des Departamento Oruro;Festa di Oruro
+;Otago Anniversary Day;Otago Anniversary Day;Fête provinciale (Otago);Fiesta provincial (Otago);Provinzfeiertag (Otago);Festa provinciale (Otago)
+;Oued Ed-Dahab Day;Oued Ed-Dahab Day;Récupération de Oued Ed-Dahab;Recuperación de Oued Ed-Dahab;Tag der Rückgewinnung von Oued Ed-Dahab;Recupero di Oued Ed-Dahab
+;Our Lady of Africa;Our Lady of Africa;Notre-Dame d'Afrique;Nuestra Señora de África;Unsere Liebe Frau von Afrika;Nostra Signora d'Africa
+;Our Lady of Altagracia;Our Lady of Altagracia;Notre-Dame de l'Altagracia;Día de la Altagracia;Unsere Liebe Frau von Altagracia;Nostra Signora di Altagracia
+;Our Lady of Aparecida;Our Lady of Aparecida;Notre-Dame d'Aparecida;Nuestra Señora Aparecida;Unsere Liebe Frau von Aparecida;Nostra Signora di Aparecida
+;Our Lady of Bien Aparecida;Our Lady of Bien Aparecida;Notre-Dame de Bien Aparecida;La Bien Aparecida;Unsere Liebe Frau von Bien Aparecida;Nostra Signora di Bien Aparecida
+;Our Lady of Guadalupe;Our Lady of Guadalupe;Notre-Dame de Guadalupe;Día de la Virgen de Guadalupe;Unsere Liebe Frau von Guadalupe;Nostra Signora di Guadalupe
+;Our Lady of Guadalupe of Ayquina;Our Lady of Guadalupe of Ayquina;Notre-Dame de Guadalupe d'Ayquina;Virgen Guadalupe de Ayquina;Unsere Liebe Frau von Guadalupe in Ayquina;Nostra Signora di Guadalupe di Ayquina
+;Our Lady of Mercedes;Our Lady of Mercedes;Notre-Dame de la Merci;Día de las Mercedes;Unsere Liebe Frau der Barmherzigkeit;Nostra Signora della Mercede
+;Our Lady of Meritxell;Our Lady of Meritxell;Notre-Dame de Meritxell;Nuestra Señora de Meritxell;Unsere Liebe Frau von Meritxell;Nostra Signora di Meritxell
+;Our Lady of Mount Carmel;Our Lady of Mount Carmel;Notre-Dame du Mont-Carmel;Virgen del Carmen;Unsere Liebe Frau vom Berge Karmel;Nostra Signora del Monte Carmelo
+;Our Lady of the Angels;Our Lady of the Angels;Notre-Dame des Anges;Virgen de los Ángeles;Unsere Liebe Frau von den Engeln;Nostra Signora degli Angeli
+;Our Lady of the Rosary of Chiquinquira;Our Lady of the Rosary of Chiquinquira;Notre-Dame du Rosaire de Chiquinquirá;Virgen del Rosario de Chiquinquirá;Unsere Liebe Frau vom Rosenkranz von Chiquinquirá;Nostra Signora del Rosario di Chiquinquirá
+;Pakistan Day;Pakistan Day;Jour du Pakistan;Día de Pakistán;Pakistan-Tag;Giorno del Pakistan
+;Pando Day;Pando Day;Fête du Pando;Día de Pando;Tag des Departamento Pando;Festa di Pando
+;Parents' Day;Parents' Day;Fête des parents;Día de los Padres;Elterntag;Festa dei genitori
+;Parliamentary Election Day;Parliamentary Election Day;Élections législatives;Elecciones parlamentarias;Parlamentswahl;Elezioni parlamentari
+;Parliamentary and Presidential Election Day;Parliamentary and Presidential Election Day;Élections législatives et présidentielle;Elecciones parlamentarias y presidenciales;Parlaments- und Präsidentschaftswahl;Elezioni parlamentari e presidenziali
+;Passover;Passover;Pessah;Pésaj;Pessach;Pesach
+;Peace Day;Peace Day;Jour de la paix;Día de la Paz;Tag des Friedens;Giorno della pace
+;Pentecost;Pentecost;Pentecôte;Pentecostés;Pfingstsonntag;Pentecoste
+;Pentecost Monday;Pentecost Monday;Lundi de Pentecôte;Lunes de Pentecostés;Pfingstmontag;Lunedì di Pentecoste
+;Peruvian Air Force Day;Peruvian Air Force Day;Jour de l'armée de l'air péruvienne;Día de la Fuerza Aérea del Perú;Tag der peruanischen Luftwaffe;Giornata dell'aeronautica peruviana
+;Picnic Day;Picnic Day;Jour du pique-nique;Día del Picnic;Picknicktag;Giorno del picnic
+;Platinum Jubilee Bank Holiday;Platinum Jubilee Bank Holiday;Jubilé de platine d'Élisabeth II;Jubileo de platino de Isabel II;Platin-Thronjubiläum von Elisabeth II.;Giubileo di platino di Elisabetta II
+;Plurinational State Day;Plurinational State Day;Jour de l'État plurinational;Día del Estado Plurinacional;Tag des Plurinationalen Staates;Giorno dello Stato plurinazionale
+;Polling Day;Polling Day;Jour des élections;Día de las elecciones;Wahltag;Giorno delle elezioni
+;Potosi Day;Potosi Day;Fête de Potosí;Día de Potosí;Tag des Departamento Potosí;Festa di Potosí
+;President's Day;President's Day;Anniversaire du président;Natalicio del Presidente;Geburtstag des Präsidenten;Compleanno del presidente
+;Presidential Election Day;Presidential Election Day;Élection présidentielle;Elecciones presidenciales;Präsidentschaftswahl;Elezioni presidenziali
+;Presidential Inauguration;Presidential Inauguration;Investiture du président;Transmisión del mando presidencial;Amtseinführung des Präsidenten;Insediamento del presidente
+;Presidential Inauguration Day;Presidential Inauguration Day;Investiture du président;Transmisión del mando presidencial;Amtseinführung des Präsidenten;Insediamento del presidente
+;Proclamation Day;Proclamation Day;Proclamation de la République;Proclamación de la República;Tag der Ausrufung der Republik;Proclamazione della Repubblica
+;Prophet Mohammed's Birthday;Prophet Mohammed's Birthday;Naissance du Prophète (Mawlid);Nacimiento del Profeta (Mawlid);Geburtstag des Propheten (Mawlid);Nascita del Profeta (Mawlid)
+;Prophet Muhammad's Birthday;Prophet Muhammad's Birthday;Naissance du Prophète (Mawlid);Nacimiento del Profeta (Mawlid);Geburtstag des Propheten (Mawlid);Nascita del Profeta (Mawlid)
+;Prophet's Birthday;Prophet's Birthday;Naissance du Prophète (Mawlid);Nacimiento del Profeta (Mawlid);Geburtstag des Propheten (Mawlid);Nascita del Profeta (Mawlid)
+;Prophet's Birthday 2nd Day;Prophet's Birthday 2nd Day;Naissance du Prophète (Mawlid) (2e jour);Nacimiento del Profeta (Mawlid) (2.º día);Geburtstag des Propheten (Mawlid) (2. Tag);Nascita del Profeta (Mawlid) (2º giorno)
+;Public holiday in honour of Muhammadu Buhari;Public holiday in honour of Muhammadu Buhari;Jour férié en hommage à Muhammadu Buhari;Feriado en homenaje a Muhammadu Buhari;Feiertag zu Ehren von Muhammadu Buhari;Festività in onore di Muhammadu Buhari
+;Public holiday in honour of Raila Odinga;Public holiday in honour of Raila Odinga;Jour férié en hommage à Raila Odinga;Feriado en homenaje a Raila Odinga;Feiertag zu Ehren von Raila Odinga;Festività in onore di Raila Odinga
+;Qingming Festival;Qingming Festival;Fête de Qingming, jour des morts;Festival de Qingming;Qingming-Fest;Festa di Qingming
+;Quaid-e-Azam Day;Quaid-e-Azam Day;Naissance de Muhammad Ali Jinnah;Natalicio de Muhammad Ali Yinnah;Geburtstag von Muhammad Ali Jinnah;Nascita di Muhammad Ali Jinnah
+;Queen Elizabeth II Memorial Day;Queen Elizabeth II Memorial Day;Hommage à la reine Élisabeth II;Homenaje a la reina Isabel II;Gedenktag für Königin Elisabeth II.;Commemorazione della regina Elisabetta II
+;Queen Mother Sirikit's Birthday;Queen Mother Sirikit's Birthday;Anniversaire de la reine mère Sirikit;Cumpleaños de la reina madre Sirikit;Geburtstag von Königinmutter Sirikit;Compleanno della regina madre Sirikit
+;Queen Suthida's Birthday;Queen Suthida's Birthday;Anniversaire de la reine Suthida;Cumpleaños de la reina Suthida;Geburtstag von Königin Suthida;Compleanno della regina Suthida
+;Race Day;Race Day;Jour de Christophe Colomb;Día de la Raza;Kolumbustag;Giorno di Colombo
+;Radunitsa;Radunitsa;Radonitsa, jour des morts;Rádonitsa, día de los difuntos;Radoniza, Totengedenktag;Radonica, giorno dei defunti
+;Rain emergency holiday;Rain emergency holiday;Jour férié en raison des pluies;Asueto por la emergencia de lluvias;Feiertag wegen des Regennotstands;Festività per l'emergenza piogge
+;Ramadan Feast;Ramadan Feast;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Ramadan Feast 2nd Day;Ramadan Feast 2nd Day;Aïd al-Fitr (2e jour);Eid al-Fitr (2.º día);Fest des Fastenbrechens (2. Tag);Eid al-Fitr (2º giorno)
+;Ramadan Feast 3rd Day;Ramadan Feast 3rd Day;Aïd al-Fitr (3e jour);Eid al-Fitr (3.º día);Fest des Fastenbrechens (3. Tag);Eid al-Fitr (3º giorno)
+;Ramadan Feast Eve;Ramadan Feast Eve;Veille de l'Aïd al-Fitr;Víspera de Eid al-Fitr;Vorabend des Fastenbrechens;Vigilia di Eid al-Fitr
+;Ramadan Holiday;Ramadan Holiday;Aïd al-Fitr;Eid al-Fitr;Fest des Fastenbrechens;Eid al-Fitr
+;Ramadan Holiday (day in lieu);Ramadan Holiday (day in lieu);Aïd al-Fitr (jour de remplacement);Eid al-Fitr (día sustitutivo);Fest des Fastenbrechens (Ersatztag);Eid al-Fitr (giorno sostitutivo)
+;Ramadan Holiday 2nd Day;Ramadan Holiday 2nd Day;Aïd al-Fitr (2e jour);Eid al-Fitr (2.º día);Fest des Fastenbrechens (2. Tag);Eid al-Fitr (2º giorno)
+;Ramadan Holiday 2nd Day (day in lieu);Ramadan Holiday 2nd Day (day in lieu);Aïd al-Fitr (2e jour) (jour de remplacement);Eid al-Fitr (2.º día) (día sustitutivo);Fest des Fastenbrechens (2. Tag) (Ersatztag);Eid al-Fitr (2º giorno) (giorno sostitutivo)
+;Re-Independence Day;Re-Independence Day;Restauration de l'indépendance;Restauración de la Independencia;Wiederherstellung der Unabhängigkeit;Restaurazione dell'indipendenza
+;Reconciliation Day;Reconciliation Day;Jour de la réconciliation;Día de la Reconciliación;Tag der Versöhnung;Giorno della riconciliazione
+;Recreation Day;Recreation Day;Jour des loisirs;Día del Ocio;Tag der Erholung;Giorno dello svago
+;Reformation Day;Reformation Day;Fête de la Réformation;Día de la Reforma;Reformationstag;Festa della Riforma
+;Remembrance Day;Remembrance Day;Jour du souvenir;Día del Recuerdo;Gedenktag;Giorno del ricordo
+;Remembrance Day of the Fallen for the Homeland;Remembrance Day of the Fallen for the Homeland;Jour du souvenir des morts pour la patrie;Día del Recuerdo de los Caídos por la Patria;Gedenktag für die Gefallenen des Vaterlandes;Giorno del ricordo dei caduti per la patria
+;Republic Day;Republic Day;Fête de la République;Día de la República;Tag der Republik;Festa della Repubblica
+;Republic Day Eve;Republic Day Eve;Veille de la fête de la République;Víspera del Día de la República;Vorabend des Tags der Republik;Vigilia della Festa della Repubblica
+;Republic Proclamation Day;Republic Proclamation Day;Proclamation de la République;Proclamación de la República;Tag der Ausrufung der Republik;Proclamazione della Repubblica
+;Resistance and Liberation Day;Resistance and Liberation Day;Jour de la résistance et de la libération;Día de la Resistencia y la Liberación;Tag des Widerstands und der Befreiung;Giorno della resistenza e della liberazione
+;Respect for the Aged Day;Respect for the Aged Day;Jour du respect des personnes âgées;Día del Respeto a los Ancianos;Tag der Achtung vor dem Alter;Giornata del rispetto per gli anziani
+;Restoration Day;Restoration Day;Jour de la Restauration;Día de la Restauración;Tag der Restauration;Giorno della Restaurazione
+;Restoration of Independence Day;Restoration of Independence Day;Restauration de l'indépendance;Restauración de la Independencia;Wiederherstellung der Unabhängigkeit;Restaurazione dell'indipendenza
+;Restoration of the Republic;Restoration of the Republic;Restauration de la République;Restauración de la República;Wiederherstellung der Republik;Restaurazione della Repubblica
+;Reunification Day;Reunification Day;Jour de la réunification;Día de la Reunificación;Tag der Wiedervereinigung;Giorno della riunificazione
+;Revolution Day;Revolution Day;Jour de la Révolution;Día de la Revolución;Tag der Revolution;Giorno della rivoluzione
+;Revolution Day January 25;Revolution Day January 25;Révolution du 25 janvier;Revolución del 25 de enero;Tag der Revolution vom 25. Januar;Rivoluzione del 25 gennaio
+;Revolution Day July 23;Revolution Day July 23;Révolution du 23 juillet;Revolución del 23 de julio;Tag der Revolution vom 23. Juli;Rivoluzione del 23 luglio
+;Revolution and Youth Day;Revolution and Youth Day;Fête de la révolution et de la jeunesse;Día de la Revolución y la Juventud;Tag der Revolution und der Jugend;Festa della rivoluzione e della gioventù
+;Revolution of the King and the People;Revolution of the King and the People;Révolution du roi et du peuple;Revolución del Rey y del Pueblo;Revolution des Königs und des Volkes;Rivoluzione del re e del popolo
+;Revolutionary Struggle Day;Revolutionary Struggle Day;Jour de la lutte révolutionnaire;Día de la Lucha Revolucionaria;Tag des revolutionären Kampfes;Giorno della lotta rivoluzionaria
+;Rizal Day;Rizal Day;Jour de José Rizal;Día de Rizal;Rizal-Tag;Giorno di Rizal
+;Rose of Lima Day;Rose of Lima Day;Sainte-Rose de Lima;Santa Rosa de Lima;Heilige Rosa von Lima;Santa Rosa da Lima
+;Rosh Hashanah;Rosh Hashanah;Roch Hachana;Rosh Hashaná;Rosch ha-Schana;Rosh haShanah
+;Rosh Hashanah 2nd Day;Rosh Hashanah 2nd Day;Roch Hachana (2e jour);Rosh Hashaná (2.º día);Rosch ha-Schana (2. Tag);Rosh haShanah (2º giorno)
+;Royal Cremation of Queen Sirikit;Royal Cremation of Queen Sirikit;Crémation royale de la reine Sirikit;Cremación real de la reina Sirikit;Königliche Einäscherung von Königin Sirikit;Cremazione reale della regina Sirikit
+;Royal Hobart Regatta;Royal Hobart Regatta;Régates royales de Hobart;Regata Real de Hobart;Königliche Regatta von Hobart;Regata reale di Hobart
+;Royal Ploughing Ceremony Day;Royal Ploughing Ceremony Day;Cérémonie royale du labour;Ceremonia Real de la Labranza;Königliche Pflugzeremonie;Cerimonia reale dell'aratura
+;Russia Day;Russia Day;Jour de la Russie;Día de Rusia;Tag Russlands;Giorno della Russia
+;Sacred Heart;Sacred Heart;Sacré-Cœur de Jésus;Sagrado Corazón de Jesús;Herz-Jesu-Fest;Sacro Cuore di Gesù
+;Sacrifice Feast;Sacrifice Feast;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Sacrifice Feast 2nd Day;Sacrifice Feast 2nd Day;Aïd al-Adha (2e jour);Eid al-Adha (2.º día);Opferfest (2. Tag);Eid al-Adha (2º giorno)
+;Sacrifice Feast 3rd Day;Sacrifice Feast 3rd Day;Aïd al-Adha (3e jour);Eid al-Adha (3.º día);Opferfest (3. Tag);Eid al-Adha (3º giorno)
+;Sacrifice Feast 4th Day;Sacrifice Feast 4th Day;Aïd al-Adha (4e jour);Eid al-Adha (4.º día);Opferfest (4. Tag);Eid al-Adha (4º giorno)
+;Sacrifice Feast Eve;Sacrifice Feast Eve;Veille de l'Aïd al-Adha;Víspera de Eid al-Adha;Vorabend des Opferfests;Vigilia di Eid al-Adha
+;Sacrifice Holiday;Sacrifice Holiday;Aïd al-Adha;Eid al-Adha;Opferfest;Eid al-Adha
+;Sacrifice Holiday (day in lieu);Sacrifice Holiday (day in lieu);Aïd al-Adha (jour de remplacement);Eid al-Adha (día sustitutivo);Opferfest (Ersatztag);Eid al-Adha (giorno sostitutivo)
+;Sacrifice Holiday 2nd Day;Sacrifice Holiday 2nd Day;Aïd al-Adha (2e jour);Eid al-Adha (2.º día);Opferfest (2. Tag);Eid al-Adha (2º giorno)
+;Saint George;Saint George;Saint-Georges;San Jorge;Georgstag;San Giorgio
+;Saint Joseph the Worker;Saint Joseph the Worker;Saint-Joseph travailleur;San José Obrero;Josef der Arbeiter;San Giuseppe Lavoratore
+;Saint Robert Bellarmine;Saint Robert Bellarmine;Saint-Robert Bellarmin;San Roberto Belarmino;Heiliger Robert Bellarmin;San Roberto Bellarmino
+;Sainte-Dévote;Saint Devota's Day;Sainte-Dévote;Santa Devota;Heilige Devota;Santa Devota
+;Saints Cyril and Methodius Day;Saints Cyril and Methodius Day;Saints Cyrille et Méthode;Santos Cirilo y Metodio;Heilige Kyrill und Method;Santi Cirillo e Metodio
+;Saints Peter and Paul;Saints Peter and Paul;Saints Pierre et Paul;San Pedro y San Pablo;Peter und Paul;Santi Pietro e Paolo
+;San Martin Day;San Martin Day;Mort du général José de San Martín;Paso a la Inmortalidad del Gral. José de San Martín;Todestag von General José de San Martín;Morte del generale José de San Martín
+;Sandinista Revolution Anniversary;Sandinista Revolution Anniversary;Anniversaire de la révolution sandiniste;Aniversario de la Revolución Sandinista;Jahrestag der Sandinistischen Revolution;Anniversario della rivoluzione sandinista
+;Santa Cruz Day;Santa Cruz Day;Fête de Santa Cruz;Día de Santa Cruz;Tag des Departamento Santa Cruz;Festa di Santa Cruz
+;Saskatchewan Day;Saskatchewan Day;Fête de la Saskatchewan;Día de Saskatchewan;Saskatchewan-Tag;Festa del Saskatchewan
+;Second Day after Christmas;Second Day after Christmas;27 décembre;27 de diciembre;27. Dezember;27 dicembre
+;Seollal;Seollal;Seollal, Nouvel An coréen;Seollal, Año Nuevo coreano;Seollal, koreanisches Neujahr;Seollal, Capodanno coreano
+;Seollal 2nd Day;Seollal 2nd Day;Seollal, Nouvel An coréen (2e jour);Seollal, Año Nuevo coreano (2.º día);Seollal, koreanisches Neujahr (2. Tag);Seollal, Capodanno coreano (2º giorno)
+;Seollal Eve;Seollal Eve;Veille de Seollal;Víspera de Seollal;Vorabend von Seollal;Vigilia di Seollal
+;Separation from Colombia;Separation from Colombia;Séparation d'avec la Colombie;Separación de Panamá de Colombia;Trennung von Kolumbien;Separazione dalla Colombia
+;Sette Giugno;Sette Giugno;Sette Giugno (7 juin 1919);Sette Giugno (7 de junio de 1919);Sette Giugno (7. Juni 1919);Sette Giugno
+;Seventh Day of Passover;Seventh Day of Passover;Septième jour de Pessah;Séptimo día de Pésaj;Siebter Tag von Pessach;Settimo giorno di Pesach
+;Sham El Nessim;Sham El Nessim;Cham el-Nessim, fête du printemps;Sham el-Nessim, fiesta de la primavera;Scham an-Nasim, Frühlingsfest;Sham el-Nessim, festa di primavera
+;Shavuot;Shavuot;Chavouot;Shavuot;Schawuot;Shavuot
+;Shemini Atzeret - Simchat Torah;Shemini Atzeret - Simchat Torah;Chemini Atseret et Sim'hat Torah;Sheminí Atzeret y Simjat Torá;Schemini Azeret und Simchat Tora;Shemini Atzeret e Simchat Torah
+;Shout in Villa de los Santos;Shout in Villa de los Santos;Cri de La Villa de Los Santos;Primer Grito de Independencia;Unabhängigkeitsruf von La Villa de Los Santos;Grido di La Villa de Los Santos
+;Showa Day;Showa Day;Jour de Shōwa;Día de Shōwa;Shōwa-Tag;Giorno Shōwa
+;Shrove Tuesday;Shrove Tuesday;Mardi gras;Martes de Carnaval;Faschingsdienstag;Martedì grasso
+;Silver Jubilee of the King's Accession;Silver Jubilee of the King's Accession;Jubilé d'argent de l'accession du roi;25.º aniversario de la ascensión del rey al trono;Silbernes Thronjubiläum des Königs;Giubileo d'argento dell'ascesa al trono del re
+;Simon Bolivar's Birthday;Simon Bolivar's Birthday;Anniversaire de Simón Bolívar;Natalicio de Simón Bolívar;Geburtstag von Simón Bolívar;Anniversario della nascita di Simón Bolívar
+;Simon Kimbangu Day;Simon Kimbangu Day;Journée du combat de Simon Kimbangu et de la conscience africaine;Día de Simon Kimbangu y de la conciencia africana;Simon-Kimbangu-Tag und Tag des afrikanischen Bewusstseins;Giorno di Simon Kimbangu e della coscienza africana
+;Simón Bolivar Day;Simón Bolivar Day;Anniversaire de Simón Bolívar;Natalicio de Simón Bolívar;Geburtstag von Simón Bolívar;Anniversario della nascita di Simón Bolívar
+;Sinai Liberation Day;Sinai Liberation Day;Libération du Sinaï;Liberación del Sinaí;Tag der Befreiung des Sinai;Liberazione del Sinai
+;Slovak National Uprising;Slovak National Uprising;Soulèvement national slovaque;Levantamiento Nacional Eslovaco;Slowakischer Nationalaufstand;Insurrezione nazionale slovacca
+;Solemnity of Mary Mother of God;Solemnity of Mary Mother of God;Sainte Marie, Mère de Dieu;Santa María, Madre de Dios;Hochfest der Gottesmutter Maria;Maria Santissima Madre di Dio
+;Solidarity Day;Solidarity Day;Jour de la solidarité;Día de la Solidaridad;Tag der Solidarität;Giorno della solidarietà
+;Solidarity Day of Azerbaijanis;Solidarity Day of Azerbaijanis;Jour de la solidarité des Azerbaïdjanais du monde;Día de la Solidaridad de los Azerbaiyanos del Mundo;Tag der Solidarität der Aserbaidschaner in aller Welt;Giorno della solidarietà degli azeri nel mondo
+;Song and Dance Festival closing day;Song and Dance Festival closing day;Clôture du festival de chant et de danse;Clausura del festival de canto y danza;Abschluss des Lieder- und Tanzfestes;Chiusura del festival del canto e della danza
+;Songkran Festival;Songkran Festival;Songkran, Nouvel An thaï;Songkran, Año Nuevo tailandés;Songkran, thailändisches Neujahr;Songkran, Capodanno thailandese
+;Songkran Festival 2nd Day;Songkran Festival 2nd Day;Songkran, Nouvel An thaï (2e jour);Songkran, Año Nuevo tailandés (2.º día);Songkran, thailändisches Neujahr (2. Tag);Songkran, Capodanno thailandese (2º giorno)
+;Songkran Festival 3rd Day;Songkran Festival 3rd Day;Songkran, Nouvel An thaï (3e jour);Songkran, Año Nuevo tailandés (3.º día);Songkran, thailändisches Neujahr (3. Tag);Songkran, Capodanno thailandese (3º giorno)
+;Southern Africa Liberation Day;Southern Africa Liberation Day;Jour de la libération de l'Afrique australe;Día de la Liberación del África Austral;Tag der Befreiung des südlichen Afrika;Giorno della liberazione dell'Africa australe
+;Southland Anniversary Day;Southland Anniversary Day;Fête provinciale (Southland);Fiesta provincial (Southland);Provinzfeiertag (Southland);Festa provinciale (Southland)
+;Spiritual Baptist Liberation Day;Spiritual Baptist Liberation Day;Libération des baptistes spirituels;Liberación de los Bautistas Espirituales;Befreiungstag der Spiritual Baptists;Liberazione dei battisti spirituali
+;Sports Day;Sports Day;Jour du sport;Día del Deporte;Tag des Sports;Giornata dello sport
+;Spring Bank Holiday;Spring Bank Holiday;Jour férié de printemps;Festivo de primavera;Frühlingsfeiertag;Festività di primavera
+;Spring and Labor Day;Spring and Labor Day;Fête du printemps et du travail;Día de la Primavera y del Trabajo;Tag des Frühlings und der Arbeit;Festa della primavera e del lavoro
+;Springboks World Cup victory holiday;Springboks World Cup victory holiday;Jour férié pour la victoire des Springboks en Coupe du monde;Feriado por la victoria de los Springboks en la Copa del Mundo;Feiertag zum WM-Sieg der Springboks;Festività per la vittoria degli Springboks ai mondiali
+;St Andrew's Day;St Andrew's Day;Saint-André;San Andrés;Andreastag;Sant'Andrea
+;St Brigid's Day;St Brigid's Day;Sainte-Brigitte;Santa Brígida;Brigidatag;Santa Brigida
+;St Patrick's Day;St Patrick's Day;Saint-Patrick;San Patricio;St. Patricks Tag;San Patrizio
+;St Stephen's Day;St Stephen's Day;Saint-Étienne;San Esteban;Stephanstag;Santo Stefano
+;St. Andrew's Day;St. Andrew's Day;Saint-André;San Andrés;Andreastag;Sant'Andrea
+;St. Carlos Borromeo;St. Carlos Borromeo;Saint-Charles Borromée;San Carlos Borromeo;Karl Borromäus;San Carlo Borromeo
+;St. Clement of Ohrid Day;St. Clement of Ohrid Day;Saint-Clément d'Ohrid;San Clemente de Ohrid;Tag des heiligen Kliment von Ohrid;San Clemente di Ocrida
+;St. Cyril and St. Methodius;St. Cyril and St. Methodius;Saints Cyrille et Méthode;Santos Cirilo y Metodio;Heilige Kyrill und Method;Santi Cirillo e Metodio
+;St. Francis of Assisi;St. Francis of Assisi;Saint-François d'Assise;San Francisco de Asís;Franz von Assisi;San Francesco d'Assisi
+;St. George's Day;St. George's Day;Saint-Georges;San Jorge;Georgstag;San Giorgio
+;St. James's Day;St. James's Day;Saint-Jacques;Santiago Apóstol;Jakobstag;San Giacomo
+;St. John;St. John;Saint-Jean;San Juan;Johannistag;San Giovanni
+;St. John the Baptist;St. John the Baptist;Saint-Jean-Baptiste;San Juan Bautista;Johannes der Täufer;San Giovanni Battista
+;St. John's Day;St. John's Day;Saint-Jean;San Juan;Johannistag;San Giovanni
+;St. Joseph's Day;St. Joseph's Day;Saint-Joseph;San José;Josefstag;San Giuseppe
+;St. Lucia;St. Lucia;Sainte-Lucie;Santa Lucía;Luciafest;Santa Lucia
+;St. Maroun's Day;St. Maroun's Day;Saint-Maron;San Marón;Tag des heiligen Maron;San Marone
+;St. Maurice;St. Maurice;Saint-Maurice;San Mauricio;Mauritiustag;San Maurizio
+;St. Nicholas;St. Nicholas;Saint-Nicolas;San Nicolás;Nikolaustag;San Nicola
+;St. Nicholas of Flüe;St. Nicholas of Flüe;Saint-Nicolas de Flüe;San Nicolás de Flüe;Bruderklausenfest;San Nicolao della Flüe
+;St. Nicholas' Eve;St. Nicholas' Eve;Veille de la Saint-Nicolas;Víspera de San Nicolás;Nikolausabend;Vigilia di San Nicola
+;St. Peter and St. Paul;St. Peter and St. Paul;Saints Pierre et Paul;San Pedro y San Pablo;Peter und Paul;Santi Pietro e Paolo
+;St. Stephen's Day;St. Stephen's Day;Saint-Étienne;San Esteban;Stephanstag;Santo Stefano
+;State Funeral of Mwai Kibaki;State Funeral of Mwai Kibaki;Funérailles nationales de Mwai Kibaki;Funeral de Estado de Mwai Kibaki;Staatsbegräbnis von Mwai Kibaki;Funerali di Stato di Mwai Kibaki
+;State Funeral of Queen Elizabeth II;State Funeral of Queen Elizabeth II;Funérailles nationales de la reine Élisabeth II;Funeral de Estado de la reina Isabel II;Staatsbegräbnis von Königin Elisabeth II.;Funerali di Stato della regina Elisabetta II
+;State Restoration Day;State Restoration Day;Rétablissement de l'État lituanien;Restablecimiento del Estado de Lituania;Tag der Wiederherstellung des Staates Litauen;Ripristino dello Stato lituano
+;Statehood Day;Statehood Day;Jour de l'État;Día del Estado;Tag der Staatlichkeit;Festa dello Stato
+;Statehood Day 2nd Day;Statehood Day 2nd Day;Jour de l'État (2e jour);Día del Estado (2.º día);Tag der Staatlichkeit (2. Tag);Festa dello Stato (2º giorno)
+;Statute of Autonomy of Melilla;Statute of Autonomy of Melilla;Statut d'autonomie de Melilla;Estatuto de Autonomía de la Ciudad de Melilla;Autonomiestatut von Melilla;Statuto di autonomia di Melilla
+;Sukkot;Sukkot;Souccot;Sucot;Sukkot;Sukkot
+;Sultan's Birthday;Sultan's Birthday;Anniversaire du sultan;Cumpleaños del sultán;Geburtstag des Sultans;Compleanno del sultano
+;Summer Bank Holiday;Summer Bank Holiday;Jour férié d'été;Festivo de verano;Sommerfeiertag;Festività d'estate
+;Summer Day;Summer Day;Jour de l'été;Día del Verano;Sommertag;Giorno dell'estate
+;Svetitskhovloba;Svetitskhovloba;Svétitskhovloba;Svetitskhovloba;Swetizchowloba;Svetitskhovloba
+;Sylvester;Sylvester;Saint-Sylvestre;Nochevieja;Silvester;San Silvestro
+;Synaxis of the Mother of God;Synaxis of the Mother of God;Synaxe de la Mère de Dieu;Sinaxis de la Madre de Dios;Synaxis der Gottesmutter;Sinassi della Madre di Dio
+;Taking Possession of the Strait of Magellan;Taking Possession of the Strait of Magellan;Prise de possession du détroit de Magellan;Toma de Posesión del Estrecho de Magallanes;Inbesitznahme der Magellanstraße;Presa di possesso dello stretto di Magellano
+;Taranaki Anniversary Day;Taranaki Anniversary Day;Fête provinciale (Taranaki);Fiesta provincial (Taranaki);Provinzfeiertag (Taranaki);Festa provinciale (Taranaki)
+;Tarija Day;Tarija Day;Fête de Tarija;Día de Tarija;Tag des Departamento Tarija;Festa di Tarija
+;Tasua;Tasua;Tassoua;Tasua;Tasua;Tasua
+;Temporary Public Holiday;Temporary Public Holiday;Jour férié exceptionnel;Festivo temporal;Einmaliger Feiertag;Festività straordinaria
+;Tet;Tet;Têt, Nouvel An vietnamien;Tết, Año Nuevo vietnamita;Tết, vietnamesisches Neujahr;Tết, Capodanno vietnamita
+;Tet 2nd Day;Tet 2nd Day;Têt, Nouvel An vietnamien (2e jour);Tết, Año Nuevo vietnamita (2.º día);Tết, vietnamesisches Neujahr (2. Tag);Tết, Capodanno vietnamita (2º giorno)
+;Tet 2nd Day before;Tet 2nd Day before;Avant-veille du Têt;Dos días antes del Tết;Vorvorabend des Tết;Antivigilia del Tết
+;Tet 3rd Day;Tet 3rd Day;Têt, Nouvel An vietnamien (3e jour);Tết, Año Nuevo vietnamita (3.º día);Tết, vietnamesisches Neujahr (3. Tag);Tết, Capodanno vietnamita (3º giorno)
+;Tet 4th Day;Tet 4th Day;Têt, Nouvel An vietnamien (4e jour);Tết, Año Nuevo vietnamita (4.º día);Tết, vietnamesisches Neujahr (4. Tag);Tết, Capodanno vietnamita (4º giorno)
+;Tet Eve;Tet Eve;Veille du Têt;Víspera del Tết;Vorabend des Tết;Vigilia del Tết
+;Thanksgiving;Thanksgiving;Action de grâce;Acción de Gracias;Erntedankfest;Festa del Ringraziamento
+;Thanksgiving Day;Thanksgiving Day;Action de grâce;Acción de Gracias;Erntedankfest;Festa del Ringraziamento
+;Throne Day;Throne Day;Fête du Trône;Fiesta del Trono;Thronfest;Festa del Trono
+;Tiradentes;Tiradentes;Jour de Tiradentes;Día de Tiradentes;Tiradentes-Tag;Giorno di Tiradentes
+;Tourism Week Friday;Tourism Week Friday;Vendredi de la semaine du tourisme;Viernes de la Semana de Turismo;Freitag der Tourismuswoche;Venerdì della settimana del turismo
+;Tourism Week Monday;Tourism Week Monday;Lundi de la semaine du tourisme;Lunes de la Semana de Turismo;Montag der Tourismuswoche;Lunedì della settimana del turismo
+;Tourism Week Thursday;Tourism Week Thursday;Jeudi de la semaine du tourisme;Jueves de la Semana de Turismo;Donnerstag der Tourismuswoche;Giovedì della settimana del turismo
+;Tourism Week Tuesday;Tourism Week Tuesday;Mardi de la semaine du tourisme;Martes de la Semana de Turismo;Dienstag der Tourismuswoche;Martedì della settimana del turismo
+;Tourism Week Wednesday;Tourism Week Wednesday;Mercredi de la semaine du tourisme;Miércoles de la Semana de Turismo;Mittwoch der Tourismuswoche;Mercoledì della settimana del turismo
+;Trinity Sunday;Trinity Sunday;Trinité (Pentecôte orthodoxe);Trinidad (Pentecostés ortodoxo);Dreifaltigkeitsfest (orthodoxes Pfingsten);Trinità (Pentecoste ortodossa)
+;Tuen Ng Festival;Tuen Ng Festival;Fête des bateaux-dragons;Festival del Bote del Dragón;Drachenbootfest;Festa delle barche drago
+;Unification Day;Unification Day;Jour de l'unification;Día de la Unificación;Tag der Vereinigung;Giorno dell'unificazione
+;Union Day;Union Day;Jour de l'Union;Día de la Unión;Tag der Vereinigung;Giorno dell'Unione
+;Unity Day;Unity Day;Jour de l'unité;Día de la Unidad;Tag der Einheit;Giorno dell'unità
+;Vernal Equinox Day;Vernal Equinox Day;Équinoxe de printemps;Equinoccio de primavera;Frühlingsanfang;Equinozio di primavera
+;Vesak Day;Vesak Day;Vesak, naissance de Bouddha;Vesak, nacimiento de Buda;Vesakh, Buddhas Geburtstag;Vesak, nascita di Buddha
+;Veterans Day;Veterans Day;Jour des anciens combattants;Día de los Veteranos;Tag der Veteranen;Giorno dei veterani
+;Victoria Day;Victoria Day;Fête de la Reine;Día de Victoria;Victoria-Tag;Giorno di Vittoria
+;Victory Day;Victory Day;Jour de la Victoire;Día de la Victoria;Tag des Sieges;Giorno della vittoria
+;Victory Parade Day;Victory Parade Day;Jour du défilé de la Victoire;Día del Desfile de la Victoria;Tag der Siegesparade;Giorno della parata della vittoria
+;Victory and Peace Day;Victory and Peace Day;Jour de la victoire et de la paix;Día de la Victoria y la Paz;Tag des Sieges und des Friedens;Giorno della vittoria e della pace
+;Victory over Daesh Day;Victory over Daesh Day;Victoire sur Daech;Victoria sobre el Dáesh;Sieg über den IS;Vittoria sul Daesh
+;Victory over Fascism Day;Victory over Fascism Day;Victoire sur le fascisme;Victoria sobre el fascismo;Tag des Sieges über den Faschismus;Vittoria sul fascismo
+;Vietnam Culture Day;Vietnam Culture Day;Jour de la culture vietnamienne;Día de la Cultura Vietnamita;Tag der vietnamesischen Kultur;Giornata della cultura vietnamita
+;Vigil of Assumption;Vigil of Assumption;Veille de l'Assomption;Víspera de la Asunción;Vorabend von Mariä Himmelfahrt;Vigilia dell'Assunzione
+;Virgin Mary of the Seven Sorrows;Virgin Mary of the Seven Sorrows;Notre-Dame des Sept Douleurs;Virgen de los Siete Dolores;Schmerzhafte Jungfrau Maria;Beata Vergine Addolorata
+;Virgin of Caacupe;Virgin of Caacupe;Vierge de Caacupé;Virgen de Caacupé;Jungfrau von Caacupé;Vergine di Caacupé
+;Visakha Bucha;Visakha Bucha;Vesak, naissance de Bouddha;Vesak, nacimiento de Buda;Vesakh, Buddhas Geburtstag;Vesak, nascita di Buddha
+;Visit of Pope Francis;Visit of Pope Francis;Visite du pape François;Visita del papa Francisco;Besuch von Papst Franziskus;Visita di papa Francesco
+;Visit of Pope Leo XIV;Visit of Pope Leo XIV;Visite du pape Léon XIV;Visita del papa León XIV;Besuch von Papst Leo XIV.;Visita di papa Leone XIV
+;Visit of Pope Leo XIV, Regional Day;Visit of Pope Leo XIV, Regional Day;Visite du pape Léon XIV (jour férié régional);Visita del papa León XIV (feriado regional);Besuch von Papst Leo XIV. (regionaler Feiertag);Visita di papa Leone XIV (festività regionale)
+;Waitangi Day;Waitangi Day;Jour de Waitangi;Día de Waitangi;Waitangi-Tag;Giorno di Waitangi
+;Walpurgis Night;Walpurgis Night;Nuit de Walpurgis;Noche de Walpurgis;Walpurgisnacht;Notte di Valpurga
+;War Invalids and Martyrs Day;War Invalids and Martyrs Day;Jour des invalides de guerre et des martyrs;Día de los Inválidos de Guerra y los Mártires;Tag der Kriegsversehrten und Märtyrer;Giorno degli invalidi di guerra e dei martiri
+;Washington's Birthday;Washington's Birthday;Anniversaire de George Washington;Natalicio de George Washington;Geburtstag von George Washington;Anniversario della nascita di George Washington
+;Wellington Anniversary Day;Wellington Anniversary Day;Fête provinciale (Wellington);Fiesta provincial (Wellington);Provinzfeiertag (Wellington);Festa provinciale (Wellington)
+;Wesak Day;Wesak Day;Vesak, naissance de Bouddha;Vesak, nacimiento de Buda;Vesakh, Buddhas Geburtstag;Vesak, nascita di Buddha
+;Western Australia Day;Western Australia Day;Fête de l'Australie-Occidentale;Día de Australia Occidental;Tag von Westaustralien;Festa dell'Australia Occidentale
+;Western Easter;Western Easter;Pâques catholiques;Pascua católica;Katholisches Osterfest;Pasqua cattolica
+;Westland Anniversary Day;Westland Anniversary Day;Fête provinciale (Westland);Fiesta provincial (Westland);Provinzfeiertag (Westland);Festa provinciale (Westland)
+;Whit Monday;Whit Monday;Lundi de Pentecôte;Lunes de Pentecostés;Pfingstmontag;Lunedì di Pentecoste
+;Whit Sunday;Whit Sunday;Pentecôte;Pentecostés;Pfingstsonntag;Pentecoste
+;Winter Solstice;Winter Solstice;Solstice d'hiver;Solsticio de invierno;Wintersonnenwende;Solstizio d'inverno
+;Women's Day;Women's Day;Journée internationale des droits des femmes;Día Internacional de la Mujer;Internationaler Frauentag;Giornata internazionale della donna
+;Worker's Day;Worker's Day;Fête du Travail;Día del Trabajo;Tag der Arbeit;Festa del lavoro
+;Workers' Day;Workers' Day;Fête du Travail;Día del Trabajo;Tag der Arbeit;Festa del lavoro
+;World Children's Day;World Children's Day;Journée mondiale de l'enfance;Día Mundial del Niño;Weltkindertag;Giornata mondiale dell'infanzia
+;World Cup Bank Holiday;World Cup Bank Holiday;Jour férié pour la Coupe du monde;Festivo por el Mundial;Feiertag zur Fußball-Weltmeisterschaft;Festività per i mondiali
+;World Cup Celebration;World Cup Celebration;Célébration de la Coupe du monde;Festejo del Mundial;Feier zur Fußball-Weltmeisterschaft;Festa per i mondiali
+;World Cup Qualification Day;World Cup Qualification Day;Qualification pour la Coupe du monde;Clasificación al Mundial;Qualifikation für die Fußball-Weltmeisterschaft;Qualificazione ai mondiali
+;World Cup Qualification Holiday;World Cup Qualification Holiday;Qualification pour la Coupe du monde;Clasificación al Mundial;Qualifikation für die Fußball-Weltmeisterschaft;Qualificazione ai mondiali
+;Yennayer;Yennayer;Nouvel An amazigh;Año Nuevo amazig;Amazigh-Neujahr;Capodanno amazigh
+;Yom Kippur;Yom Kippur;Yom Kippour;Yom Kipur;Jom Kippur;Yom Kippur
+;Youm-e-Takbeer;Youm-e-Takbeer;Jour des essais nucléaires (Youm-e-Takbeer);Día de los ensayos nucleares (Youm-e-Takbeer);Tag der Atomtests (Youm-e-Takbeer);Giorno dei test nucleari (Youm-e-Takbeer)
+;Youth Day;Youth Day;Fête de la jeunesse;Día de la Juventud;Tag der Jugend;Festa della gioventù
+Argentina;Carnival Monday;Carnival Monday;Lundi de Carnaval;Carnaval;Rosenmontag;Lunedì di Carnevale
+Argentina;Carnival Tuesday;Carnival Tuesday;Mardi gras;Carnaval;Faschingsdienstag;Martedì grasso
+Argentina;Flag Day;Flag Day;Jour du drapeau;Paso a la Inmortalidad del Gral. Manuel Belgrano;Tag der Flagge;Giornata della bandiera
+Argentina;Immaculate Conception;Immaculate Conception;Immaculée Conception;Inmaculada Concepción de María;Mariä Empfängnis;Immacolata Concezione
+Argentina;Labour Day;Labour Day;Fête du Travail;Día del Trabajador;Tag der Arbeit;Festa del lavoro
+Austria;Christmas Day;Christmas Day;Noël;Navidad;Christtag;Natale
+Austria;Labor Day;Labor Day;Fête du Travail;Día del Trabajo;Staatsfeiertag;Festa del lavoro
+Austria;St. Stephen's Day;St. Stephen's Day;Saint-Étienne;San Esteban;Stefanitag;Santo Stefano
+Belgium;Armistice Day 1918;Armistice Day 1918;Armistice;Armisticio de 1918;Waffenstillstand von 1918;Armistizio del 1918
+Bolivia;All Souls' Day;All Souls' Day;Jour des Morts;Todos Santos;Allerseelen;Commemorazione dei defunti
+Bolivia;Carnival Monday;Carnival Monday;Lundi de Carnaval;Carnaval;Rosenmontag;Lunedì di Carnevale
+Bolivia;Carnival Tuesday;Carnival Tuesday;Mardi gras;Carnaval;Faschingsdienstag;Martedì grasso
+Canada;Thanksgiving;Thanksgiving;Action de grâces;Acción de Gracias;Erntedankfest;Festa del Ringraziamento
+Chile;Army Day;Army Day;Jour de l'armée;Día de las Glorias del Ejército;Tag der Armee;Giornata dell'esercito
+Chile;Independence Day;Independence Day;Fête de l'indépendance;Fiestas Patrias;Unabhängigkeitstag;Festa dell'indipendenza
+Chile;Navy Day;Navy Day;Jour de la marine;Día de las Glorias Navales;Tag der Marine;Giornata della marina
+Chile;Race Day;Race Day;Jour de Christophe Colomb;Encuentro de Dos Mundos;Kolumbustag;Giorno di Colombo
+Colombia;Epiphany;Epiphany;Épiphanie;Día de los Reyes Magos;Heilige Drei Könige;Epifania
+Colombia;St. Joseph's Day;St. Joseph's Day;Saint-Joseph;Día de San José;Josefstag;San Giuseppe
+Congo_Democratic_Republic_of;Independence Day;Independence Day;Fête de l'Indépendance;Día de la Independencia;Unabhängigkeitstag;Festa dell'indipendenza
+Congo_Democratic_Republic_of;Liberation Day;Liberation Day;Journée de la Révolution et des Forces Armées;Día de la Liberación;Tag der Befreiung;Festa della liberazione
+Congo_Democratic_Republic_of;Martyrs' Day;Martyrs' Day;Journée des Martyrs;Día de los Mártires;Tag der Märtyrer;Giorno dei martiri
+Congo_Democratic_Republic_of;New Year's Day;New Year's Day;Jour de l'an;Año Nuevo;Neujahr;Capodanno
+Congo_Democratic_Republic_of;Parents' Day;Parents' Day;Fête des Parents;Día de los Padres;Elterntag;Festa dei genitori
+Dominican_Republic;Epiphany;Epiphany;Épiphanie;Día de los Santos Reyes;Heilige Drei Könige;Epifania
+Ecuador;Independence Day;Independence Day;Fête de l'indépendance;Primer Grito de Independencia;Unabhängigkeitstag;Festa dell'indipendenza
+El_Salvador;Fiestas Patronales;Patron Saint Festivities;Fêtes patronales;Fiestas patronales del Divino Salvador del Mundo;Patronatsfeste;Feste patronali
+Equatorial_Guinea;Armed Forces Day;Armed Forces Day;Jour des forces armées;Día del Golpe de Libertad;Tag der Streitkräfte;Giornata delle forze armate
+France;Armistice Day 1918;Armistice Day 1918;Armistice 1918;Armisticio de 1918;Waffenstillstand von 1918;Armistizio del 1918
+France;Christmas 2nd Day;Christmas 2nd Day;Saint-Étienne;Segundo día de Navidad;Zweiter Weihnachtsfeiertag;Santo Stefano
+France;Victory Day;Victory Day;Victoire 1945;Día de la Victoria;Tag des Sieges;Giorno della vittoria
+Germany;Anniversary of the 1953 Uprising;Anniversary of the 1953 Uprising;Anniversaire du soulèvement de 1953;Aniversario de la sublevación de 1953;75. Jahrestag des Aufstandes vom 17. Juni 1953;Anniversario della rivolta del 1953
+Germany;Christmas 2nd Day;Christmas 2nd Day;Lendemain de Noël;Segundo día de Navidad;2. Weihnachtstag;Santo Stefano
+Germany;Christmas Day;Christmas Day;Noël;Navidad;1. Weihnachtstag;Natale
+Germany;International Women's Day;International Women's Day;Journée internationale des droits des femmes;Día Internacional de la Mujer;Frauentag;Giornata internazionale della donna
+Germany;New Year's Day;New Year's Day;Jour de l'An;Año Nuevo;Neujahrstag;Capodanno
+Guatemala;Assumption;Assumption;Assomption;Día de la Asunción;Mariä Himmelfahrt;Assunzione di Maria
+Guatemala;New Year's Eve;New Year's Eve;Saint-Sylvestre;Fin de año;Silvester;San Silvestro
+Honduras;Columbus Day;Columbus Day;Jour de Christophe Colomb;Día de la Raza;Kolumbustag;Giorno di Colombo
+Honduras;Holy Saturday;Holy Saturday;Samedi saint;Sábado de Gloria;Karsamstag;Sabato santo
+Italy;Assumption;Assumption;Assomption;Asunción de la Virgen;Mariä Himmelfahrt;Assunzione della Beata Vergine Maria
+Italy;Liberation Day;Liberation Day;Jour de la Libération;Día de la Liberación;Tag der Befreiung;Anniversario della Liberazione
+Italy;St. Francis of Assisi;St. Francis of Assisi;Saint-François d'Assise;San Francisco de Asís;Franz von Assisi;San Francesco d'Assisi, patrono d'Italia
+Liechtenstein;Ascension;Ascension;Ascension;Ascensión del Señor;Auffahrt;Ascensione
+Liechtenstein;National Day;National Day;Fête nationale;Fiesta Nacional;Staatsfeiertag;Festa nazionale
+Luxembourg;Grand Duc's Birthday National Day;Grand Duke's Birthday, National Day;Fête nationale (célébration publique de l'anniversaire du Grand-Duc);Fiesta Nacional (cumpleaños del Gran Duque);Nationalfeiertag (Großherzogs Geburtstag);Festa nazionale (compleanno del granduca)
+Luxembourg;St. Stephen's Day;St. Stephen's Day;Deuxième jour de Noël;San Esteban;Zweiter Weihnachtsfeiertag;Santo Stefano
+Monaco;National Holiday;National Holiday;Fête du Prince;Fiesta Nacional;Nationalfeiertag;Festa nazionale
+Panama;Carnival Monday;Carnival Monday;Lundi de Carnaval;Carnaval;Rosenmontag;Lunedì di Carnevale
+Paraguay;Independence Day;Independence Day;Fête de l'indépendance;Día de la Independencia Nacional;Unabhängigkeitstag;Festa dell'indipendenza
+Paraguay;Independence Day 2nd Day;Independence Day 2nd Day;Fête de l'indépendance (2e jour);Día de la Independencia Nacional;Unabhängigkeitstag (2. Tag);Festa dell'indipendenza (2º giorno)
+Paraguay;Labour Day;Labour Day;Fête du Travail;Día del Trabajador;Tag der Arbeit;Festa del lavoro
+Peru;Independence Day;Independence Day;Fête de l'indépendance;Fiestas Patrias;Unabhängigkeitstag;Festa dell'indipendenza
+Peru;Independence Day 2nd Day;Independence Day 2nd Day;Fête de l'indépendance (2e jour);Fiestas Patrias (2.º día);Unabhängigkeitstag (2. Tag);Festa dell'indipendenza (2º giorno)
+Puerto_Rico;Columbus Day;Columbus Day;Jour de Christophe Colomb;Día de la Raza;Kolumbustag;Giorno di Colombo
+Puerto_Rico;Constitution Day;Constitution Day;Jour de la Constitution;Día de la Constitución de Puerto Rico;Tag der Verfassung;Giorno della Costituzione
+Puerto_Rico;Emancipation Day;Emancipation Day;Jour de l'émancipation;Día de la Abolición de la Esclavitud;Tag der Emanzipation;Giorno dell'emancipazione
+Puerto_Rico;Epiphany;Epiphany;Épiphanie;Día de Reyes;Heilige Drei Könige;Epifania
+Puerto_Rico;General Election Day;General Election Day;Élections générales;Día de las Elecciones Generales;Allgemeine Wahlen;Elezioni generali
+San_Marino;Liberation Day;Liberation Day;Jour de la Libération;Día de la Liberación;Tag der Befreiung;Anniversario della caduta del fascismo e festa della libertà
+Spain;Eid al-Adha;Eid al-Adha;Aïd al-Adha;Fiesta del Sacrificio;Opferfest;Eid al-Adha
+Spain;Eid al-Fitr;Eid al-Fitr;Aïd al-Fitr;Fiesta del Eid Fitr;Fest des Fastenbrechens;Eid al-Fitr
+Spain;Labour Day;Labour Day;Fête du Travail;Fiesta del Trabajo;Tag der Arbeit;Festa del lavoro
+Spain;National Day;National Day;Fête nationale;Fiesta Nacional de España;Nationalfeiertag;Festa nazionale
+Spain;Whit Monday;Whit Monday;Lundi de Pentecôte;Lunes de Pascua Granada;Pfingstmontag;Lunedì di Pentecoste
+Switzerland;Ascension;Ascension;Ascension;Ascensión del Señor;Auffahrt;Ascensione
+Switzerland;Epiphany;Epiphany;Épiphanie;Epifanía del Señor;Dreikönigstag;Epifania
+Switzerland;National Day;National Day;Fête nationale suisse;Fiesta Nacional;Bundesfeier;Festa nazionale svizzera
+Switzerland;New Year's Day;New Year's Day;Jour de l'An;Año Nuevo;Neujahrstag;Capodanno
+Switzerland;Näfels Battle Day;Näfels Battle Day;Commémoration de la bataille de Näfels;Conmemoración de la batalla de Näfels;Fahrtsfest;Commemorazione della battaglia di Näfels
+Switzerland;Saints Peter and Paul;Saints Peter and Paul;Saints Pierre et Paul;San Pedro y San Pablo;Peter und Paul;San Pietro e Paolo
+Switzerland;St. Joseph's Day;St. Joseph's Day;Saint-Joseph;San José;Josephstag;San Giuseppe
+Uruguay;Carnival Monday;Carnival Monday;Lundi de Carnaval;Carnaval;Rosenmontag;Lunedì di Carnevale
+Uruguay;Carnival Tuesday;Carnival Tuesday;Mardi gras;Carnaval;Faschingsdienstag;Martedì grasso
+Uruguay;Constitution Day;Constitution Day;Jour de la Constitution;Jura de la Constitución;Tag der Verfassung;Giorno della Costituzione
+Uruguay;Epiphany;Epiphany;Épiphanie;Día de los Niños;Heilige Drei Könige;Epifania
+Uruguay;Independence Day;Independence Day;Fête de l'indépendance;Declaratoria de la Independencia;Unabhängigkeitstag;Festa dell'indipendenza
+Uruguay;Labour Day;Labour Day;Fête du Travail;Día de los Trabajadores;Tag der Arbeit;Festa del lavoro
+Venezuela;Carnival Monday;Carnival Monday;Lundi de Carnaval;Carnaval;Rosenmontag;Lunedì di Carnevale
+Venezuela;Carnival Tuesday;Carnival Tuesday;Mardi gras;Carnaval;Faschingsdienstag;Martedì grasso
+Venezuela;Labour Day;Labour Day;Fête du Travail;Día del Trabajador;Tag der Arbeit;Festa del lavoro
+Venezuela;New Year's Eve;New Year's Eve;Saint-Sylvestre;Fin de año;Silvester;San Silvestro

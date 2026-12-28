@@ -3,18 +3,80 @@
   "Country": "Argentina",
   "Culture": "es-AR",
   "Calendar": "Gregorian",
-  "Url": "https://www.argentina.gob.ar/interior/feriados-nacionales",
-  "Regions": [],
+  "Url": "https://www.argentina.gob.ar/feriados",
+  "Regions": [
+    {
+      "Key": "B",
+      "Periods": [
+        {
+          "Name": "Visit of Pope Leo XIV, Regional Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Visit of Pope Leo XIV, Regional Day" },
+            { "Language": "French", "Name": "Visite du pape Léon XIV (jour férié régional)" },
+            { "Language": "Spanish", "Name": "Visita del papa León XIV (feriado regional)" },
+            { "Language": "German", "Name": "Besuch von Papst Leo XIV. (regionaler Feiertag)" },
+            { "Language": "Italian", "Name": "Visita di papa Leone XIV (festività regionale)" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        }
+      ]
+    },
+    {
+      "Key": "C",
+      "Periods": [
+        {
+          "Name": "Visit of Pope Leo XIV, Regional Day",
+          "RuleDate": "11-10",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Visit of Pope Leo XIV, Regional Day" },
+            { "Language": "French", "Name": "Visite du pape Léon XIV (jour férié régional)" },
+            { "Language": "Spanish", "Name": "Visita del papa León XIV (feriado regional)" },
+            { "Language": "German", "Name": "Besuch von Papst Leo XIV. (regionaler Feiertag)" },
+            { "Language": "Italian", "Name": "Visita di papa Leone XIV (festività regionale)" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        }
+      ]
+    },
+    {
+      "Key": "X",
+      "Periods": [
+        {
+          "Name": "Visit of Pope Leo XIV, Regional Day",
+          "RuleDate": "11-10",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Visit of Pope Leo XIV, Regional Day" },
+            { "Language": "French", "Name": "Visite du pape Léon XIV (jour férié régional)" },
+            { "Language": "Spanish", "Name": "Visita del papa León XIV (feriado regional)" },
+            { "Language": "German", "Name": "Besuch von Papst Leo XIV. (regionaler Feiertag)" },
+            { "Language": "Italian", "Name": "Visita di papa Leone XIV (festività regionale)" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -23,10 +85,11 @@
       "RuleDate": "([EASTER]) - 48",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
       ],
       "Tags": []
     },
@@ -35,10 +98,11 @@
       "RuleDate": "([EASTER]) - 47",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
       ],
       "Tags": []
     },
@@ -47,10 +111,11 @@
       "RuleDate": "3-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día Nacional de la Memoria por la Verdad y la Justicia"
-        }
+        { "Language": "English", "Name": "Day of Remembrance for Truth and Justice" },
+        { "Language": "French", "Name": "Jour national de la mémoire pour la vérité et la justice" },
+        { "Language": "Spanish", "Name": "Día Nacional de la Memoria por la Verdad y la Justicia" },
+        { "Language": "German", "Name": "Nationaler Gedenktag für Wahrheit und Gerechtigkeit" },
+        { "Language": "Italian", "Name": "Giornata nazionale della memoria per la verità e la giustizia" }
       ],
       "Tags": []
     },
@@ -59,22 +124,56 @@
       "RuleDate": "4-2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
-        }
+        { "Language": "English", "Name": "Malvinas Veterans Day" },
+        { "Language": "French", "Name": "Jour des anciens combattants et des morts de la guerre des Malouines" },
+        { "Language": "Spanish", "Name": "Día del Veterano y de los Caídos en la Guerra de Malvinas" },
+        { "Language": "German", "Name": "Tag der Veteranen und Gefallenen des Malwinenkriegs" },
+        { "Language": "Italian", "Name": "Giorno dei veterani e dei caduti della guerra delle Malvine" }
       ],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Malvinas Veterans Day",
+      "RuleDate": "4-2",
+      "RuleObserved": "? THURSDAY : << TUESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Malvinas Veterans Day" },
+        { "Language": "French", "Name": "Jour des anciens combattants et des morts de la guerre des Malouines" },
+        { "Language": "Spanish", "Name": "Día del Veterano y de los Caídos en la Guerra de Malvinas" },
+        { "Language": "German", "Name": "Tag der Veteranen und Gefallenen des Malwinenkriegs" },
+        { "Language": "Italian", "Name": "Giorno dei veterani e dei caduti della guerra delle Malvine" }
+      ],
+      "Tags": [],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Malvinas Veterans Day",
+      "RuleDate": "4-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Malvinas Veterans Day" },
+        { "Language": "French", "Name": "Jour des anciens combattants et des morts de la guerre des Malouines" },
+        { "Language": "Spanish", "Name": "Día del Veterano y de los Caídos en la Guerra de Malvinas" },
+        { "Language": "German", "Name": "Tag der Veteranen und Gefallenen des Malwinenkriegs" },
+        { "Language": "Italian", "Name": "Giorno dei veterani e dei caduti della guerra delle Malvine" }
+      ],
+      "Tags": [],
+      "YearStart": 2021
     },
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
-      "Free": false,
+      "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Jueves Santo"
-        }
+        { "Language": "English", "Name": "Holy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
       ],
       "Tags": [
         "día no laborable (optional)"
@@ -85,10 +184,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -97,10 +197,11 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajador"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajador" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -109,10 +210,11 @@
       "RuleDate": "5-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Revolución de Mayo"
-        }
+        { "Language": "English", "Name": "May Revolution Day" },
+        { "Language": "French", "Name": "Révolution de Mai" },
+        { "Language": "Spanish", "Name": "Día de la Revolución de Mayo" },
+        { "Language": "German", "Name": "Tag der Mairevolution" },
+        { "Language": "Italian", "Name": "Rivoluzione di maggio" }
       ],
       "Tags": []
     },
@@ -122,24 +224,44 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Paso a la Inmortalidad del Gral. Don Martín Miguel de Güemes"
-        }
+        { "Language": "English", "Name": "Martin Miguel de Guemes Day" },
+        { "Language": "French", "Name": "Mort du général Martín Miguel de Güemes" },
+        { "Language": "Spanish", "Name": "Paso a la Inmortalidad del Gral. Don Martín Miguel de Güemes" },
+        { "Language": "German", "Name": "Todestag von General Martín Miguel de Güemes" },
+        { "Language": "Italian", "Name": "Morte del generale Martín Miguel de Güemes" }
       ],
       "Tags": [
         "trasladable"
-      ]
+      ],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Martin Miguel de Guemes Day",
+      "RuleDate": "6-17",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Martin Miguel de Guemes Day" },
+        { "Language": "French", "Name": "Mort du général Martín Miguel de Güemes" },
+        { "Language": "Spanish", "Name": "Paso a la Inmortalidad del Gral. Don Martín Miguel de Güemes" },
+        { "Language": "German", "Name": "Todestag von General Martín Miguel de Güemes" },
+        { "Language": "Italian", "Name": "Morte del generale Martín Miguel de Güemes" }
+      ],
+      "Tags": [
+        "trasladable"
+      ],
+      "YearStart": 2022
     },
     {
       "Name": "Flag Day",
       "RuleDate": "6-20",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Paso a la Inmortalidad del Gral. Manuel Belgrano"
-        }
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Paso a la Inmortalidad del Gral. Manuel Belgrano" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
       ],
       "Tags": []
     },
@@ -148,10 +270,11 @@
       "RuleDate": "7-9",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -161,10 +284,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Paso a la Inmortalidad del Gral. José de San Martín"
-        }
+        { "Language": "English", "Name": "San Martin Day" },
+        { "Language": "French", "Name": "Mort du général José de San Martín" },
+        { "Language": "Spanish", "Name": "Paso a la Inmortalidad del Gral. José de San Martín" },
+        { "Language": "German", "Name": "Todestag von General José de San Martín" },
+        { "Language": "Italian", "Name": "Morte del generale José de San Martín" }
       ],
       "Tags": [
         "trasladable"
@@ -176,14 +300,51 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Respeto a la Diversidad Cultural"
-        }
+        { "Language": "English", "Name": "Day of Respect for Cultural Diversity" },
+        { "Language": "French", "Name": "Jour du respect de la diversité culturelle" },
+        { "Language": "Spanish", "Name": "Día del Respeto a la Diversidad Cultural" },
+        { "Language": "German", "Name": "Tag des Respekts vor der kulturellen Vielfalt" },
+        { "Language": "Italian", "Name": "Giorno del rispetto della diversità culturale" }
       ],
       "Tags": [
         "trasladable"
-      ]
+      ],
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Day of Respect for Cultural Diversity",
+      "RuleDate": "10-12",
+      "RuleObserved": "? SUNDAY : << FRIDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of Respect for Cultural Diversity" },
+        { "Language": "French", "Name": "Jour du respect de la diversité culturelle" },
+        { "Language": "Spanish", "Name": "Día del Respeto a la Diversidad Cultural" },
+        { "Language": "German", "Name": "Tag des Respekts vor der kulturellen Vielfalt" },
+        { "Language": "Italian", "Name": "Giorno del rispetto della diversità culturale" }
+      ],
+      "Tags": [
+        "trasladable"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Day of Respect for Cultural Diversity",
+      "RuleDate": "10-12",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of Respect for Cultural Diversity" },
+        { "Language": "French", "Name": "Jour du respect de la diversité culturelle" },
+        { "Language": "Spanish", "Name": "Día del Respeto a la Diversidad Cultural" },
+        { "Language": "German", "Name": "Tag des Respekts vor der kulturellen Vielfalt" },
+        { "Language": "Italian", "Name": "Giorno del rispetto della diversità culturale" }
+      ],
+      "Tags": [
+        "trasladable"
+      ],
+      "YearStart": 2026
     },
     {
       "Name": "National Sovereignty Day",
@@ -191,10 +352,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Soberanía Nacional"
-        }
+        { "Language": "English", "Name": "National Sovereignty Day" },
+        { "Language": "French", "Name": "Jour de la souveraineté nationale" },
+        { "Language": "Spanish", "Name": "Día de la Soberanía Nacional" },
+        { "Language": "German", "Name": "Tag der nationalen Souveränität" },
+        { "Language": "Italian", "Name": "Giorno della sovranità nazionale" }
       ],
       "Tags": [
         "trasladable"
@@ -205,10 +367,11 @@
       "RuleDate": "12-8",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Inmaculada Concepción de María"
-        }
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción de María" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
       ],
       "Tags": []
     },
@@ -217,12 +380,436 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "3-23",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "7-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "12-7",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "5-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "10-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "11-22",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "10-7",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "11-21",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "12-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "5-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "6-19",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "10-13",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "4-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "6-21",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Bridge Holiday for Tourism",
+      "RuleDate": "10-11",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bridge Holiday for Tourism" },
+        { "Language": "French", "Name": "Pont touristique" },
+        { "Language": "Spanish", "Name": "Feriado con fines turísticos" },
+        { "Language": "German", "Name": "Brückentag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Ponte turistico" }
+      ],
+      "Tags": [
+        "feriado con fines turísticos"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Non-working Day for Tourism",
+      "RuleDate": "5-2",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Non-working Day for Tourism" },
+        { "Language": "French", "Name": "Jour chômé à des fins touristiques" },
+        { "Language": "Spanish", "Name": "Día no laborable con fines turísticos" },
+        { "Language": "German", "Name": "Arbeitsfreier Tag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Giorno non lavorativo a fini turistici" }
+      ],
+      "Tags": [
+        "día no laborable con fines turísticos (optional)"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Non-working Day for Tourism",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Non-working Day for Tourism" },
+        { "Language": "French", "Name": "Jour chômé à des fins touristiques" },
+        { "Language": "Spanish", "Name": "Día no laborable con fines turísticos" },
+        { "Language": "German", "Name": "Arbeitsfreier Tag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Giorno non lavorativo a fini turistici" }
+      ],
+      "Tags": [
+        "día no laborable con fines turísticos (optional)"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Non-working Day for Tourism",
+      "RuleDate": "11-21",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Non-working Day for Tourism" },
+        { "Language": "French", "Name": "Jour chômé à des fins touristiques" },
+        { "Language": "Spanish", "Name": "Día no laborable con fines turísticos" },
+        { "Language": "German", "Name": "Arbeitsfreier Tag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Giorno non lavorativo a fini turistici" }
+      ],
+      "Tags": [
+        "día no laborable con fines turísticos (optional)"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Non-working Day for Tourism",
+      "RuleDate": "3-23",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Non-working Day for Tourism" },
+        { "Language": "French", "Name": "Jour chômé à des fins touristiques" },
+        { "Language": "Spanish", "Name": "Día no laborable con fines turísticos" },
+        { "Language": "German", "Name": "Arbeitsfreier Tag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Giorno non lavorativo a fini turistici" }
+      ],
+      "Tags": [
+        "día no laborable con fines turísticos (optional)"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Non-working Day for Tourism",
+      "RuleDate": "7-10",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Non-working Day for Tourism" },
+        { "Language": "French", "Name": "Jour chômé à des fins touristiques" },
+        { "Language": "Spanish", "Name": "Día no laborable con fines turísticos" },
+        { "Language": "German", "Name": "Arbeitsfreier Tag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Giorno non lavorativo a fini turistici" }
+      ],
+      "Tags": [
+        "día no laborable con fines turísticos (optional)"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Non-working Day for Tourism",
+      "RuleDate": "12-7",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Non-working Day for Tourism" },
+        { "Language": "French", "Name": "Jour chômé à des fins touristiques" },
+        { "Language": "Spanish", "Name": "Día no laborable con fines turísticos" },
+        { "Language": "German", "Name": "Arbeitsfreier Tag zur Tourismusförderung" },
+        { "Language": "Italian", "Name": "Giorno non lavorativo a fini turistici" }
+      ],
+      "Tags": [
+        "día no laborable con fines turísticos (optional)"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National Census Day",
+      "RuleDate": "5-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Census Day" },
+        { "Language": "French", "Name": "Jour du recensement national" },
+        { "Language": "Spanish", "Name": "Día del Censo Nacional" },
+        { "Language": "German", "Name": "Tag der Volkszählung" },
+        { "Language": "Italian", "Name": "Giorno del censimento nazionale" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "National Holiday after the Attack on the Vice President",
+      "RuleDate": "9-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Holiday after the Attack on the Vice President" },
+        { "Language": "French", "Name": "Jour férié national après l'attentat contre la vice-présidente" },
+        { "Language": "Spanish", "Name": "Feriado nacional por el atentado contra la vicepresidenta" },
+        { "Language": "German", "Name": "Nationalfeiertag nach dem Anschlag auf die Vizepräsidentin" },
+        { "Language": "Italian", "Name": "Festività nazionale dopo l'attentato alla vicepresidente" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "World Cup Celebration",
+      "RuleDate": "12-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "World Cup Celebration" },
+        { "Language": "French", "Name": "Célébration de la Coupe du monde" },
+        { "Language": "Spanish", "Name": "Festejo del Mundial" },
+        { "Language": "German", "Name": "Feier zur Fußball-Weltmeisterschaft" },
+        { "Language": "Italian", "Name": "Festa per i mondiali" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Visit of Pope Leo XIV",
+      "RuleDate": "11-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Visit of Pope Leo XIV" },
+        { "Language": "French", "Name": "Visite du pape Léon XIV" },
+        { "Language": "Spanish", "Name": "Visita del papa León XIV" },
+        { "Language": "German", "Name": "Besuch von Papst Leo XIV." },
+        { "Language": "Italian", "Name": "Visita di papa Leone XIV" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

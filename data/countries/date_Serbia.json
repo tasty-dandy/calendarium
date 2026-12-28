@@ -3,6 +3,7 @@
   "Country": "Serbia",
   "Culture": "sr-Latn-RS",
   "Calendar": "Gregorian",
+  "Url": "https://www.minrzs.gov.rs/srb-lat/drzavni-i-verski-praznici-republike-srbije",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,14 +25,26 @@
       "RuleDate": "1-2",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year 2nd Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Christmas",
       "RuleDate": "1-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas" },
+        { "Language": "French", "Name": "Noël orthodoxe" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale ortodosso" }
+      ],
       "Tags": []
     },
     {
@@ -33,7 +52,13 @@
       "RuleDate": "2-15",
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Statehood Day" },
+        { "Language": "French", "Name": "Jour de l'État" },
+        { "Language": "Spanish", "Name": "Día del Estado" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit" },
+        { "Language": "Italian", "Name": "Festa dello Stato" }
+      ],
       "Tags": []
     },
     {
@@ -41,28 +66,52 @@
       "RuleDate": "2-16",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Statehood Day 2nd Day" },
+        { "Language": "French", "Name": "Jour de l'État (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Estado (2.º día)" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa dello Stato (2º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([ORTHODOX_EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[ORTHODOX_EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
@@ -70,7 +119,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -78,15 +133,129 @@
       "RuleDate": "5-2",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Labour Day 2nd Day",
+      "RuleDate": "5-2",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [
+        "the Monday is Easter Monday"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Labour Day 2nd Day",
+      "RuleDate": "5-2",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Labour Day 2nd Day",
+      "RuleDate": "5-2",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [
+        "the Monday is Easter Monday"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Labour Day 2nd Day",
+      "RuleDate": "5-2",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2028,
+      "YearEnd": 2031
+    },
+    {
+      "Name": "Labour Day 2nd Day",
+      "RuleDate": "5-2",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [
+        "the Monday is Easter Monday"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Labour Day 2nd Day",
+      "RuleDate": "5-2",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2033
     },
     {
       "Name": "Armistice Day",
       "RuleDate": "11-11",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Armistice Day" },
+        { "Language": "French", "Name": "Armistice" },
+        { "Language": "Spanish", "Name": "Día del Armisticio" },
+        { "Language": "German", "Name": "Tag des Waffenstillstands" },
+        { "Language": "Italian", "Name": "Giorno dell'Armistizio" }
+      ],
       "Tags": []
     }
   ]

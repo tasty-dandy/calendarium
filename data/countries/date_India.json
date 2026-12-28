@@ -9,24 +9,43 @@
       "Name": "Independence Day",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Republic Day",
       "RuleDate": "1-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day" },
+        { "Language": "French", "Name": "Fête de la République" },
+        { "Language": "Spanish", "Name": "Día de la República" },
+        { "Language": "German", "Name": "Tag der Republik" },
+        { "Language": "Italian", "Name": "Festa della Repubblica" }
+      ],
       "Tags": []
     },
     {
       "Name": "Gandhi Jayanti",
       "RuleDate": "10-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Gandhi Jayanti" },
+        { "Language": "French", "Name": "Anniversaire de Gandhi" },
+        { "Language": "Spanish", "Name": "Natalicio de Gandhi" },
+        { "Language": "German", "Name": "Gandhis Geburtstag" },
+        { "Language": "Italian", "Name": "Anniversario della nascita di Gandhi" }
+      ],
       "Tags": []
     }
   ],
   "Culture": "as-IN",
-  "Calendar": "Gregorian"
+  "Calendar": "Gregorian",
+  "Url": "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf"
 }

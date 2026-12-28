@@ -3,36 +3,1478 @@
   "Country": "Australia",
   "Culture": "en-AU",
   "Calendar": "Gregorian",
-  "Regions": [],
+  "Url": "https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays",
+  "Regions": [
+    {
+      "Key": "ACT",
+      "Periods": [
+        {
+          "Name": "Canberra Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canberra Day" },
+            { "Language": "French", "Name": "Fête de Canberra" },
+            { "Language": "Spanish", "Name": "Día de Canberra" },
+            { "Language": "German", "Name": "Canberra-Tag" },
+            { "Language": "Italian", "Name": "Festa di Canberra" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ]
+        },
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Anzac Day",
+          "RuleDate": "4-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Anzac Day" },
+            { "Language": "French", "Name": "Jour de l'ANZAC" },
+            { "Language": "Spanish", "Name": "Día del ANZAC" },
+            { "Language": "German", "Name": "ANZAC-Tag" },
+            { "Language": "Italian", "Name": "Giorno dell'ANZAC" }
+          ],
+          "Tags": [],
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Anzac Day",
+          "RuleDate": "4-25",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Anzac Day" },
+            { "Language": "French", "Name": "Jour de l'ANZAC" },
+            { "Language": "Spanish", "Name": "Día del ANZAC" },
+            { "Language": "German", "Name": "ANZAC-Tag" },
+            { "Language": "Italian", "Name": "Giorno dell'ANZAC" }
+          ],
+          "Tags": [],
+          "YearStart": 2028
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2021,
+          "YearEnd": 2021
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Reconciliation Day",
+          "RuleDate": "(5-27) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Reconciliation Day" },
+            { "Language": "French", "Name": "Jour de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día de la Reconciliación" },
+            { "Language": "German", "Name": "Tag der Versöhnung" },
+            { "Language": "Italian", "Name": "Giorno della riconciliazione" }
+          ],
+          "Tags": [
+            "27 May or the following Monday"
+          ]
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ]
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(10-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "first Monday of October"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NSW",
+      "Periods": [
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ]
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(10-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "first Monday of October"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NT",
+      "Periods": [
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": [],
+          "YearStart": 2023
+        },
+        {
+          "Name": "Anzac Day",
+          "RuleDate": "4-25",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Anzac Day" },
+            { "Language": "French", "Name": "Jour de l'ANZAC" },
+            { "Language": "Spanish", "Name": "Día del ANZAC" },
+            { "Language": "German", "Name": "ANZAC-Tag" },
+            { "Language": "Italian", "Name": "Giorno dell'ANZAC" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "May Day",
+          "RuleDate": "(5-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "May Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "first Monday of May"
+          ]
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ]
+        },
+        {
+          "Name": "Picnic Day",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Picnic Day" },
+            { "Language": "French", "Name": "Jour du pique-nique" },
+            { "Language": "Spanish", "Name": "Día del Picnic" },
+            { "Language": "German", "Name": "Picknicktag" },
+            { "Language": "Italian", "Name": "Giorno del picnic" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        },
+        {
+          "Name": "Christmas Eve",
+          "RuleDate": "12-24",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Eve" },
+            { "Language": "French", "Name": "Veille de Noël" },
+            { "Language": "Spanish", "Name": "Nochebuena" },
+            { "Language": "German", "Name": "Heiligabend" },
+            { "Language": "Italian", "Name": "Vigilia di Natale" }
+          ],
+          "Tags": [
+            "half day",
+            "from 7 pm"
+          ]
+        },
+        {
+          "Name": "New Year's Eve",
+          "RuleDate": "12-31",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Eve" },
+            { "Language": "French", "Name": "Saint-Sylvestre" },
+            { "Language": "Spanish", "Name": "Nochevieja" },
+            { "Language": "German", "Name": "Silvester" },
+            { "Language": "Italian", "Name": "San Silvestro" }
+          ],
+          "Tags": [
+            "half day",
+            "from 7 pm"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "QLD",
+      "Periods": [
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Anzac Day",
+          "RuleDate": "4-25",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Anzac Day" },
+            { "Language": "French", "Name": "Jour de l'ANZAC" },
+            { "Language": "Spanish", "Name": "Día del ANZAC" },
+            { "Language": "German", "Name": "ANZAC-Tag" },
+            { "Language": "Italian", "Name": "Giorno dell'ANZAC" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(5-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "first Monday of May"
+          ]
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(10-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "first Monday of October"
+          ]
+        },
+        {
+          "Name": "Christmas Eve",
+          "RuleDate": "12-24",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Eve" },
+            { "Language": "French", "Name": "Veille de Noël" },
+            { "Language": "Spanish", "Name": "Nochebuena" },
+            { "Language": "German", "Name": "Heiligabend" },
+            { "Language": "Italian", "Name": "Vigilia di Natale" }
+          ],
+          "Tags": [
+            "half day",
+            "from 6 pm"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "SA",
+      "Periods": [
+        {
+          "Name": "Adelaide Cup Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Adelaide Cup Day" },
+            { "Language": "French", "Name": "Jour de l'Adelaide Cup" },
+            { "Language": "Spanish", "Name": "Día de la Adelaide Cup" },
+            { "Language": "German", "Name": "Adelaide-Cup-Tag" },
+            { "Language": "Italian", "Name": "Giorno dell'Adelaide Cup" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ]
+        },
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": [],
+          "YearStart": 2024
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2021,
+          "YearEnd": 2021
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ]
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(10-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "first Monday of October"
+          ]
+        },
+        {
+          "Name": "Christmas Eve",
+          "RuleDate": "12-24",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Eve" },
+            { "Language": "French", "Name": "Veille de Noël" },
+            { "Language": "Spanish", "Name": "Nochebuena" },
+            { "Language": "German", "Name": "Heiligabend" },
+            { "Language": "Italian", "Name": "Vigilia di Natale" }
+          ],
+          "Tags": [
+            "half day",
+            "from 7 pm"
+          ]
+        },
+        {
+          "Name": "New Year's Eve",
+          "RuleDate": "12-31",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Eve" },
+            { "Language": "French", "Name": "Saint-Sylvestre" },
+            { "Language": "Spanish", "Name": "Nochevieja" },
+            { "Language": "German", "Name": "Silvester" },
+            { "Language": "Italian", "Name": "San Silvestro" }
+          ],
+          "Tags": [
+            "half day",
+            "from 7 pm"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "TAS",
+      "Periods": [
+        {
+          "Name": "Royal Hobart Regatta",
+          "RuleDate": "(2-8) >> MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Royal Hobart Regatta" },
+            { "Language": "French", "Name": "Régates royales de Hobart" },
+            { "Language": "Spanish", "Name": "Regata Real de Hobart" },
+            { "Language": "German", "Name": "Königliche Regatta von Hobart" },
+            { "Language": "Italian", "Name": "Regata reale di Hobart" }
+          ],
+          "Tags": [
+            "south of the state only"
+          ]
+        },
+        {
+          "Name": "Eight Hours Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Eight Hours Day" },
+            { "Language": "French", "Name": "Jour de la journée de huit heures" },
+            { "Language": "Spanish", "Name": "Día de las Ocho Horas" },
+            { "Language": "German", "Name": "Achtstundentag" },
+            { "Language": "Italian", "Name": "Giorno delle otto ore" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ]
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": [],
+          "YearStart": 2027
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ]
+        },
+        {
+          "Name": "Recreation Day",
+          "RuleDate": "(11-1) >> MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Recreation Day" },
+            { "Language": "French", "Name": "Jour des loisirs" },
+            { "Language": "Spanish", "Name": "Día del Ocio" },
+            { "Language": "German", "Name": "Tag der Erholung" },
+            { "Language": "Italian", "Name": "Giorno dello svago" }
+          ],
+          "Tags": [
+            "north of the state only"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "VIC",
+      "Periods": [
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ]
+        },
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ]
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "10-23",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2020,
+          "YearEnd": 2020
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "9-24",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2021,
+          "YearEnd": 2021
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "9-23",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2022,
+          "YearEnd": 2022
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "9-29",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2023,
+          "YearEnd": 2023
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "9-27",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2024,
+          "YearEnd": 2024
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "9-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2025,
+          "YearEnd": 2025
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "9-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        },
+        {
+          "Name": "Friday before the AFL Grand Final",
+          "RuleDate": "10-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Friday before the AFL Grand Final" },
+            { "Language": "French", "Name": "Vendredi avant la finale de l'AFL" },
+            { "Language": "Spanish", "Name": "Viernes anterior a la gran final de la AFL" },
+            { "Language": "German", "Name": "Freitag vor dem AFL-Finale" },
+            { "Language": "Italian", "Name": "Venerdì prima della finale dell'AFL" }
+          ],
+          "Tags": [],
+          "YearStart": 2027,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Melbourne Cup Day",
+          "RuleDate": "(11-1) >> TUESDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Melbourne Cup Day" },
+            { "Language": "French", "Name": "Jour de la Melbourne Cup" },
+            { "Language": "Spanish", "Name": "Día de la Melbourne Cup" },
+            { "Language": "German", "Name": "Melbourne-Cup-Tag" },
+            { "Language": "Italian", "Name": "Giorno della Melbourne Cup" }
+          ],
+          "Tags": [
+            "first Tuesday of November"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "WA",
+      "Periods": [
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "first Monday of March"
+          ],
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2028,
+          "YearEnd": 2028
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2030,
+          "YearEnd": 2032
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2034,
+          "YearEnd": 2036
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2038,
+          "YearEnd": 2040
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2042,
+          "YearEnd": 2044
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2046,
+          "YearEnd": 2048
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "second Monday of March"
+          ],
+          "YearStart": 2050,
+          "YearEnd": 2050
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "third Monday of March, State election year"
+          ],
+          "YearStart": 2029,
+          "YearEnd": 2029
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "third Monday of March, State election year"
+          ],
+          "YearStart": 2033,
+          "YearEnd": 2033
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "third Monday of March, State election year"
+          ],
+          "YearStart": 2037,
+          "YearEnd": 2037
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "third Monday of March, State election year"
+          ],
+          "YearStart": 2041,
+          "YearEnd": 2041
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "third Monday of March, State election year"
+          ],
+          "YearStart": 2045,
+          "YearEnd": 2045
+        },
+        {
+          "Name": "Labour Day",
+          "RuleDate": "(3-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Labour Day" },
+            { "Language": "French", "Name": "Fête du Travail" },
+            { "Language": "Spanish", "Name": "Día del Trabajo" },
+            { "Language": "German", "Name": "Tag der Arbeit" },
+            { "Language": "Italian", "Name": "Festa del lavoro" }
+          ],
+          "Tags": [
+            "third Monday of March, State election year"
+          ],
+          "YearStart": 2049,
+          "YearEnd": 2049
+        },
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": [
+            "most states"
+          ],
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Easter Saturday",
+          "RuleDate": "([EASTER]) - 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Saturday" },
+            { "Language": "French", "Name": "Samedi saint" },
+            { "Language": "Spanish", "Name": "Sábado Santo" },
+            { "Language": "German", "Name": "Karsamstag" },
+            { "Language": "Italian", "Name": "Sabato santo" }
+          ],
+          "Tags": [],
+          "YearStart": 2028
+        },
+        {
+          "Name": "Easter Sunday",
+          "RuleDate": "[EASTER]",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Sunday" },
+            { "Language": "French", "Name": "Dimanche de Pâques" },
+            { "Language": "Spanish", "Name": "Domingo de Pascua" },
+            { "Language": "German", "Name": "Ostersonntag" },
+            { "Language": "Italian", "Name": "Pasqua" }
+          ],
+          "Tags": [],
+          "YearStart": 2023
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2020,
+          "YearEnd": 2021
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2032,
+          "YearEnd": 2032
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2037,
+          "YearEnd": 2038
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2043,
+          "YearEnd": 2043
+        },
+        {
+          "Name": "Additional public holiday for Anzac Day",
+          "RuleDate": "(4-26) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Additional public holiday for Anzac Day" },
+            { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'ANZAC)" },
+            { "Language": "Spanish", "Name": "Festivo adicional (Día del ANZAC)" },
+            { "Language": "German", "Name": "Zusätzlicher Feiertag (ANZAC-Tag)" },
+            { "Language": "Italian", "Name": "Festività aggiuntiva (Giorno dell'ANZAC)" }
+          ],
+          "Tags": [],
+          "YearStart": 2048,
+          "YearEnd": 2049
+        },
+        {
+          "Name": "Western Australia Day",
+          "RuleDate": "(6-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Western Australia Day" },
+            { "Language": "French", "Name": "Fête de l'Australie-Occidentale" },
+            { "Language": "Spanish", "Name": "Día de Australia Occidental" },
+            { "Language": "German", "Name": "Tag von Westaustralien" },
+            { "Language": "Italian", "Name": "Festa dell'Australia Occidentale" }
+          ],
+          "Tags": [
+            "first Monday of June"
+          ],
+          "YearEnd": 2027
+        },
+        {
+          "Name": "Western Australia Day",
+          "RuleDate": "(11-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Western Australia Day" },
+            { "Language": "French", "Name": "Fête de l'Australie-Occidentale" },
+            { "Language": "Spanish", "Name": "Día de Australia Occidental" },
+            { "Language": "German", "Name": "Tag von Westaustralien" },
+            { "Language": "Italian", "Name": "Festa dell'Australia Occidentale" }
+          ],
+          "Tags": [
+            "second Monday of November"
+          ],
+          "YearStart": 2028
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(9-30) << MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "set each year by proclamation"
+          ],
+          "YearEnd": 2023
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "9-23",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "set each year by proclamation"
+          ],
+          "YearStart": 2024,
+          "YearEnd": 2024
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(9-30) << MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "set each year by proclamation"
+          ],
+          "YearStart": 2025,
+          "YearEnd": 2027
+        },
+        {
+          "Name": "King's Birthday",
+          "RuleDate": "(6-8) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "King's Birthday" },
+            { "Language": "French", "Name": "Anniversaire du Roi" },
+            { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+            { "Language": "German", "Name": "Geburtstag des Königs" },
+            { "Language": "Italian", "Name": "Compleanno del re" }
+          ],
+          "Tags": [
+            "second Monday of June"
+          ],
+          "YearStart": 2028
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Additional public holiday for New Year's Day",
+      "RuleDate": "(1-2) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for New Year's Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'An)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Año Nuevo)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Neujahr)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Capodanno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Additional public holiday for New Year's Day",
+      "RuleDate": "(1-2) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for New Year's Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'An)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Año Nuevo)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Neujahr)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Capodanno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2028,
+      "YearEnd": 2028
+    },
+    {
+      "Name": "Additional public holiday for New Year's Day",
+      "RuleDate": "(1-2) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for New Year's Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'An)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Año Nuevo)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Neujahr)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Capodanno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2033,
+      "YearEnd": 2034
+    },
+    {
+      "Name": "Additional public holiday for New Year's Day",
+      "RuleDate": "(1-2) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for New Year's Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'An)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Año Nuevo)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Neujahr)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Capodanno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2039,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "Additional public holiday for New Year's Day",
+      "RuleDate": "(1-2) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for New Year's Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'An)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Año Nuevo)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Neujahr)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Capodanno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2045,
+      "YearEnd": 2045
+    },
+    {
+      "Name": "Additional public holiday for New Year's Day",
+      "RuleDate": "(1-2) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for New Year's Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (jour de l'An)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Año Nuevo)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Neujahr)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Capodanno)" }
+      ],
+      "Tags": [],
+      "YearStart": 2050,
+      "YearEnd": 2050
     },
     {
       "Name": "Australia Day",
       "RuleDate": "1-26",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Australia Day" },
+        { "Language": "French", "Name": "Fête nationale de l'Australie" },
+        { "Language": "Spanish", "Name": "Día de Australia" },
+        { "Language": "German", "Name": "Australien-Tag" },
+        { "Language": "Italian", "Name": "Festa nazionale dell'Australia" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Saturday",
       "RuleDate": "([EASTER]) - 1",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
+      ],
       "Tags": [
         "most states"
       ]
@@ -41,14 +1483,26 @@
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Anzac Day",
       "RuleDate": "4-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Anzac Day" },
+        { "Language": "French", "Name": "Jour de l'ANZAC" },
+        { "Language": "Spanish", "Name": "Día del ANZAC" },
+        { "Language": "German", "Name": "ANZAC-Tag" },
+        { "Language": "Italian", "Name": "Giorno dell'ANZAC" }
+      ],
       "Tags": [
         "no national substitute day"
       ]
@@ -57,26 +1511,237 @@
       "Name": "King's Birthday",
       "RuleDate": "(6-8) >> MONDAY",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "King's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du Roi" },
+        { "Language": "Spanish", "Name": "Cumpleaños del Rey" },
+        { "Language": "German", "Name": "Geburtstag des Königs" },
+        { "Language": "Italian", "Name": "Compleanno del re" }
+      ],
       "Tags": [
         "second Monday of June in most states; QLD and WA differ"
       ]
     },
     {
+      "Name": "National Day of Mourning for Queen Elizabeth II",
+      "RuleDate": "9-22",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day of Mourning for Queen Elizabeth II" },
+        { "Language": "French", "Name": "Deuil national pour la reine Élisabeth II" },
+        { "Language": "Spanish", "Name": "Duelo nacional por la reina Isabel II" },
+        { "Language": "German", "Name": "Nationaler Trauertag für Königin Elisabeth II." },
+        { "Language": "Italian", "Name": "Lutto nazionale per la regina Elisabetta II" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
-      "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Additional public holiday for Christmas Day",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Christmas Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Navidad)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Weihnachten)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Natale)" }
+      ],
+      "Tags": [],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Additional public holiday for Christmas Day",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Christmas Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Navidad)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Weihnachten)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Natale)" }
+      ],
+      "Tags": [],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Additional public holiday for Christmas Day",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Christmas Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Navidad)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Weihnachten)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Natale)" }
+      ],
+      "Tags": [],
+      "YearStart": 2032,
+      "YearEnd": 2033
+    },
+    {
+      "Name": "Additional public holiday for Christmas Day",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Christmas Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Navidad)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Weihnachten)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Natale)" }
+      ],
+      "Tags": [],
+      "YearStart": 2038,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "Additional public holiday for Christmas Day",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Christmas Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Navidad)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Weihnachten)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Natale)" }
+      ],
+      "Tags": [],
+      "YearStart": 2044,
+      "YearEnd": 2044
+    },
+    {
+      "Name": "Additional public holiday for Christmas Day",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Christmas Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (Navidad)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (Weihnachten)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Natale)" }
+      ],
+      "Tags": [],
+      "YearStart": 2049,
+      "YearEnd": 2050
     },
     {
       "Name": "Boxing Day",
       "RuleDate": "12-26",
-      "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Additional public holiday for Boxing Day",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Boxing Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (lendemain de Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (San Esteban)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Santo Stefano)" }
+      ],
+      "Tags": [],
+      "YearStart": 2020,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Additional public holiday for Boxing Day",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Boxing Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (lendemain de Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (San Esteban)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Santo Stefano)" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Additional public holiday for Boxing Day",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Boxing Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (lendemain de Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (San Esteban)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Santo Stefano)" }
+      ],
+      "Tags": [],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Additional public holiday for Boxing Day",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Boxing Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (lendemain de Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (San Esteban)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Santo Stefano)" }
+      ],
+      "Tags": [],
+      "YearStart": 2037,
+      "YearEnd": 2038
+    },
+    {
+      "Name": "Additional public holiday for Boxing Day",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Boxing Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (lendemain de Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (San Esteban)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Santo Stefano)" }
+      ],
+      "Tags": [],
+      "YearStart": 2043,
+      "YearEnd": 2043
+    },
+    {
+      "Name": "Additional public holiday for Boxing Day",
+      "RuleDate": "12-28",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional public holiday for Boxing Day" },
+        { "Language": "French", "Name": "Jour férié supplémentaire (lendemain de Noël)" },
+        { "Language": "Spanish", "Name": "Festivo adicional (San Esteban)" },
+        { "Language": "German", "Name": "Zusätzlicher Feiertag (zweiter Weihnachtsfeiertag)" },
+        { "Language": "Italian", "Name": "Festività aggiuntiva (Santo Stefano)" }
+      ],
+      "Tags": [],
+      "YearStart": 2048,
+      "YearEnd": 2049
     }
   ]
 }

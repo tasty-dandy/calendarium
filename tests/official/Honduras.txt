@@ -1,0 +1,11 @@
+# source: https://www.trabajo.gob.hn/wp-content/uploads/2022/09/Codigo-del-Trabajo-y-sus-Reformas.pdf (labour code, art. 339: paid public holidays, also when on a Sunday)
+# source: https://portalunico.iaip.gob.hn/ver_archivo/OTk0Mzc0 (La Gaceta 33,834: decree 78-2015, the holidays of 3, 12 and 21 October are moved to the "Semana Morazánica")
+# read: search
+# optional: https://portalunico.iaip.gob.hn/ver_archivo/OTk0Mzc0 "a partir del primer miércoles del mes de octubre [public employees] [...] desde el día miércoles a las doce del mediodía (12 M.), hasta el sábado a las doce meridiano (12 M.) [private sector]"
+# note: dates derived from the law, not from a published calendar.
+# note: decree 78-2015 gives the private sector from noon on the first Wednesday of October to noon on Saturday: Thursday and Friday are full days, Saturday is a half day and is not listed. Wednesday is a full day for civil servants only and a half day (from noon) for private employers, hence optional.
+# note: 2020 is left out: decree 126-2020 moved these holidays to the first Wednesday of November, then hurricane Eta led the government to cancel or move them again (decree 145-2020).
+2021: 01-01 04-01 04-02 04-03 04-14 05-01 09-15 10-06? 10-07 10-08 12-25
+2025: 01-01 04-14 04-17 04-18 04-19 05-01 09-15 10-01? 10-02 10-03 12-25
+2026: 01-01 04-02 04-03 04-04 04-14 05-01 09-15 10-07? 10-08 10-09 12-25
+2027: 01-01 03-25 03-26 03-27 04-14 05-01 09-15 10-06? 10-07 10-08 12-25

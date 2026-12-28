@@ -1,0 +1,8 @@
+# source: https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=4954 (law 51 of 1983)
+# source: http://www.secretariasenado.gov.co/senado/basedoc/ley_2578_2026.html (law 2578 of 2026, art. 6: 9 July)
+# source: https://www.mininterior.gov.co/noticias/gobierno-sanciona-ley-que-convierte-el-9-de-julio-en-nuevo-festivo-nacional/ (interior ministry, first observed on Monday 13 July 2026)
+# read: search
+# note: all years are derived from the laws. Law 2578 was challenged before the constitutional court; no ruling was found.
+2025: 01-01 01-06 03-24 04-17 04-18 05-01 06-02 06-23 06-30 07-20 08-07 08-18 10-13 11-03 11-17 12-08 12-25
+2026: 01-01 01-12 03-23 04-02 04-03 05-01 05-18 06-08 06-15 06-29 07-13 07-20 08-07 08-17 10-12 11-02 11-16 12-08 12-25
+2027: 01-01 01-11 03-22 03-25 03-26 05-01 05-10 05-31 06-07 07-05 07-12 07-20 08-07 08-16 10-18 11-01 11-15 12-08 12-25

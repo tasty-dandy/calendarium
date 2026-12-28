@@ -30,6 +30,7 @@ pub fn dedupe_events(events: &[Arc<EventDate>]) -> Vec<RegionalEvent> {
             &event.name,
             event.observed,
             event.free,
+            event.optional,
         );
         groups.entry(key).or_default().push(event);
     }
@@ -52,6 +53,8 @@ pub fn dedupe_events(events: &[Arc<EventDate>]) -> Vec<RegionalEvent> {
 
 /// `date;name;observed;free;regions` records for the given years.
 ///
+/// `free` is `true`, `optional` (free, but not mandatory) or `false`.
+///
 /// Every region of the country is included; an event common to the whole
 /// country appears once with an empty `regions` field, a region-specific
 /// event once with its region keys joined by `|`.
@@ -72,12 +75,17 @@ pub fn snapshot_rows(
     Ok(dedupe_events(&events)
         .into_iter()
         .map(|RegionalEvent { event, regions }| {
+            let free = match (event.free, event.optional) {
+                (true, true) => "optional",
+                (true, false) => "true",
+                (false, _) => "false",
+            };
             format!(
                 "{};{};{};{};{}",
                 event.date,
                 event.name,
                 event.observed,
-                event.free,
+                free,
                 regions.join("|")
             )
         })

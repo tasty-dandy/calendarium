@@ -1,0 +1,12 @@
+# source: https://www.gov.me/clanak/saopstenje-povodom-netacnih-navoda-u-medijima-2 (labour ministry: articles 2, 3 and 3b of the law on state holidays)
+# source: https://www.gov.me/clanak/saopstenje-za-javnost-povodom-predstojeceg-drzavnog-praznika-13-novembar-njegosev-dan-crnogorski-praznik-kulture (13 and 14 November 2023)
+# read: direct
+# note: derived from the law: each holiday lasts two days; first day on a Sunday: the two following days are off; second day on a Sunday: the next day is off.
+# note: Njegos Day was added by gazette 145/21 of 31 December 2021, hence 2022, for one day and without substitute; two days since the amendments of 2023 (3/23 and 30/23).
+# note: religious holidays give a paid absence to the believers only: not free.
+2021: 01-01 01-02 05-01 05-03 05-21 05-22 07-13 07-14
+2022: 01-01 01-03 05-02 05-03 05-21 05-23 07-13 07-14 11-13
+2023: 01-02 01-03 05-01 05-02 05-22 05-23 07-13 07-14 11-13 11-14
+2025: 01-01 01-02 05-01 05-02 05-21 05-22 07-14 07-15 11-13 11-14
+2026: 01-01 01-02 05-01 05-02 05-21 05-22 07-13 07-14 11-13 11-14
+2027: 01-01 01-02 05-01 05-03 05-21 05-22 07-13 07-14 11-13 11-15

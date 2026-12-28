@@ -14,7 +14,7 @@ date;name;observed;free;regions
 2024-05-01;Labour Day;2024-05-01;true;
 2024-05-03;Orthodox Good Friday;2024-05-03;true;
 2024-05-06;Orthodox Easter Monday;2024-05-06;true;
-2024-05-25;Resistance and Liberation Day;2024-05-25;true;
+2024-05-25;Resistance and Liberation Day;2024-05-25;false;
 2024-06-17;Eid al-Adha;2024-06-17;true;
 2024-06-18;Eid al-Adha 2nd Day;2024-06-18;true;
 2024-07-08;Islamic New Year;2024-07-08;true;
@@ -34,7 +34,7 @@ date;name;observed;free;regions
 2025-04-21;Easter Monday;2025-04-21;true;
 2025-04-21;Orthodox Easter Monday;2025-04-21;true;
 2025-05-01;Labour Day;2025-05-01;true;
-2025-05-25;Resistance and Liberation Day;2025-05-25;true;
+2025-05-25;Resistance and Liberation Day;2025-05-25;false;
 2025-06-07;Eid al-Adha;2025-06-07;true;
 2025-06-08;Eid al-Adha 2nd Day;2025-06-08;true;
 2025-06-27;Islamic New Year;2025-06-27;true;

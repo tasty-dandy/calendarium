@@ -1,0 +1,7 @@
+# source: https://lex.ao/docs/assembleia-nacional/2018/lei-n-o-11-18-de-28-de-setembro/ (Law 11/18 of 28 September 2018 amending Law 10/11 on national holidays)
+# read: search
+# note: all years are derived from the law; there has been no change since 2020.
+# note: the bridge day (Monday or Friday) when a holiday falls on a Tuesday or Thursday is made up by extra hours and is not modelled.
+2025: 01-01 02-04 03-04 03-08 03-23 04-04 04-18 05-01 09-17 11-02 11-11 12-25
+2026: 01-01 02-04 02-17 03-08 03-23 04-04 04-03 05-01 09-17 11-02 11-11 12-25
+2027: 01-01 02-04 02-09 03-08 03-23 04-04 03-26 05-01 09-17 11-02 11-11 12-25

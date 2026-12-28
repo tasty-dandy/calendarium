@@ -1,0 +1,18 @@
+# source: https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/1970-1979/1972/07/886E0.PDF (labour code, decree 15 of 1972, art. 190: paid public holidays)
+# source: https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2016/04/B815C.PDF (decree 339 of 2016: 10 May, public and private sectors)
+# source: https://www.mtps.gob.sv/2019/06/14/mtps-17-de-junio-asueto-remunerado-para-las-personas-trabajadoras/ (labour ministry, decree 208 of 2012: 17 June, public and private sectors)
+# source: https://www.asamblea.gob.sv/node/12407 (16 September 2022), https://www.asamblea.gob.sv/node/12612 (26 December 2022 and 2 January 2023), https://www.asamblea.gob.sv/leyes-y-decretos/decretos-por-anios/2024/0 (1 June 2024, private sector), https://www.asamblea.gob.sv/node/13205 (18 June 2024)
+# source: https://www.transparencia.gob.sv/descarga_archivo.php?id=NTU4NjQz&inst=558643 (law of 1940 on the holidays, vacations and leave of public employees, art. 1)
+# read: search
+# optional: https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2000-2009/2005/12/88861.PDF "ocho días durante la Semana Santa; seis días, del 1 a [6] de agosto; y diez días, del 24 de diciembre al 2 de enero, ambas fechas inclusive" (vacations of public employees, instruction of the Supreme Court, which prints 16 for 6)
+# note: dates derived from the law, not from a published calendar.
+# note: art. 190 also gives 3 and 5 August in the city of San Salvador, and elsewhere the main day of the local festival: local, so 3 and 5 August are listed as optional like the rest of the vacation of civil servants.
+# note: the optional days are the vacations of public employees, which do not bind private employers. The law does not date the eight days of Easter week: Monday to Easter Monday is used, as the Legislative Assembly did in 2026 (30 March to 6 April, read in the press).
+# note: the decrees of 2022 and 2024 leave out some essential services (health, police, armed forces).
+2021: 01-01 01-02? 03-29? 03-30? 03-31? 04-01 04-02 04-03 04-04? 04-05? 05-01 05-10 06-17 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 11-02 12-24? 12-25 12-26? 12-27? 12-28? 12-29? 12-30? 12-31?
+2022: 01-01 01-02? 04-11? 04-12? 04-13? 04-14 04-15 04-16 04-17? 04-18? 05-01 05-10 06-17 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 09-16 11-02 12-24? 12-25 12-26 12-27? 12-28? 12-29? 12-30? 12-31?
+2023: 01-01 01-02 04-03? 04-04? 04-05? 04-06 04-07 04-08 04-09? 04-10? 05-01 05-10 06-17 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 11-02 12-24? 12-25 12-26? 12-27? 12-28? 12-29? 12-30? 12-31?
+2024: 01-01 01-02? 03-25? 03-26? 03-27? 03-28 03-29 03-30 03-31? 04-01? 05-01 05-10 06-01 06-17 06-18 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 11-02 12-24? 12-25 12-26? 12-27? 12-28? 12-29? 12-30? 12-31?
+2025: 01-01 01-02? 04-14? 04-15? 04-16? 04-17 04-18 04-19 04-20? 04-21? 05-01 05-10 06-17 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 11-02 12-24? 12-25 12-26? 12-27? 12-28? 12-29? 12-30? 12-31?
+2026: 01-01 01-02? 03-30? 03-31? 04-01? 04-02 04-03 04-04 04-05? 04-06? 05-01 05-10 06-17 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 11-02 12-24? 12-25 12-26? 12-27? 12-28? 12-29? 12-30? 12-31?
+2027: 01-01 01-02? 03-22? 03-23? 03-24? 03-25 03-26 03-27 03-28? 03-29? 05-01 05-10 06-17 08-01? 08-02? 08-03? 08-04? 08-05? 08-06 09-15 11-02 12-24? 12-25 12-26? 12-27? 12-28? 12-29? 12-30? 12-31?

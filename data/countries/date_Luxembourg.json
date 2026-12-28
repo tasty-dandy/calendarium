@@ -10,84 +10,156 @@
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Carnival",
       "RuleDate": "([EASTER]) - 48",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Carnival" },
+        { "Language": "French", "Name": "Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Karneval" },
+        { "Language": "Italian", "Name": "Carnevale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Grand Duc's Birthday National Day",
       "RuleDate": "6-23",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Grand Duke's Birthday, National Day" },
+        { "Language": "French", "Name": "Fête nationale (célébration publique de l'anniversaire du Grand-Duc)" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional (cumpleaños del Gran Duque)" },
+        { "Language": "German", "Name": "Nationalfeiertag (Großherzogs Geburtstag)" },
+        { "Language": "Italian", "Name": "Festa nazionale (compleanno del granduca)" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "St. Stephen's Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Stephen's Day" },
+        { "Language": "French", "Name": "Deuxième jour de Noël" },
+        { "Language": "Spanish", "Name": "San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     },
     {
       "Name": "Whit Monday",
       "RuleDate": "([EASTER]) + 50",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Whit Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Europe Day",
       "RuleDate": "5-9",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Europe Day" },
+        { "Language": "French", "Name": "Journée de l'Europe" },
+        { "Language": "Spanish", "Name": "Día de Europa" },
+        { "Language": "German", "Name": "Europatag" },
+        { "Language": "Italian", "Name": "Giornata dell'Europa" }
+      ],
       "Tags": [],
       "YearStart": 2019
     },
@@ -95,35 +167,65 @@
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
     }
   ],

@@ -33,7 +33,6 @@ Dominican_Republic;es-DO;https://raw.githubusercontent.com/tasty-dandy/calendari
 Ecuador;es-EC;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_Ecuador.json
 Egypt;ar-EG;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_Egypt.json
 El_Salvador;es-SV;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_El_Salvador.json
-Equatorial_Guinea;es-GQ;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_Equatorial_Guinea.json
 Estonia;et-EE;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_Estonia.json
 Finland;fi-FI;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_Finland.json
 France;fr-FR;https://raw.githubusercontent.com/tasty-dandy/calendarium/main/data/countries/date_France.json

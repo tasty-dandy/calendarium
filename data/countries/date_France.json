@@ -19,10 +19,11 @@
           "RuleDate": "([EASTER]) - 2",
           "Free": true,
           "Translations": [
-            {
-              "Name": "Vendredi saint",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
           ],
           "Tags": []
         },
@@ -31,10 +32,151 @@
           "RuleDate": "12-26",
           "Free": true,
           "Translations": [
-            {
-              "Name": "St étienne",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Christmas 2nd Day" },
+            { "Language": "French", "Name": "Saint-Étienne" },
+            { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        },
+        // local law (labour code L3134-13) forbids work on public holidays:
+        // the national ones, optional elsewhere, are mandatory here
+        {
+          "Name": "All Saints' Day",
+          "RuleDate": "11-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "All Saints' Day" },
+            { "Language": "French", "Name": "Toussaint" },
+            { "Language": "Spanish", "Name": "Todos los Santos" },
+            { "Language": "German", "Name": "Allerheiligen" },
+            { "Language": "Italian", "Name": "Ognissanti" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Armistice Day 1918",
+          "RuleDate": "11-11",
+          "RuleObserved": null,
+          "RuleDuration": null,
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Armistice Day 1918" },
+            { "Language": "French", "Name": "Armistice 1918" },
+            { "Language": "Spanish", "Name": "Armisticio de 1918" },
+            { "Language": "German", "Name": "Waffenstillstand von 1918" },
+            { "Language": "Italian", "Name": "Armistizio del 1918" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": null,
+          "RuleDuration": null,
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Victory Day",
+          "RuleDate": "5-8",
+          "RuleObserved": null,
+          "RuleDuration": null,
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Victory Day" },
+            { "Language": "French", "Name": "Victoire 1945" },
+            { "Language": "Spanish", "Name": "Día de la Victoria" },
+            { "Language": "German", "Name": "Tag des Sieges" },
+            { "Language": "Italian", "Name": "Giorno della vittoria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Bastille Day",
+          "RuleDate": "7-14",
+          "RuleObserved": null,
+          "RuleDuration": null,
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Bastille Day" },
+            { "Language": "French", "Name": "14 Juillet" },
+            { "Language": "Spanish", "Name": "Fiesta Nacional de Francia" },
+            { "Language": "German", "Name": "Französischer Nationalfeiertag" },
+            { "Language": "Italian", "Name": "Festa nazionale francese" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Ascension",
+          "RuleDate": "([EASTER]) + 39",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Ascension" },
+            { "Language": "French", "Name": "Ascension" },
+            { "Language": "Spanish", "Name": "Ascensión del Señor" },
+            { "Language": "German", "Name": "Christi Himmelfahrt" },
+            { "Language": "Italian", "Name": "Ascensione" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Assumption",
+          "RuleDate": "8-15",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assumption" },
+            { "Language": "French", "Name": "Assomption" },
+            { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+            { "Language": "German", "Name": "Mariä Himmelfahrt" },
+            { "Language": "Italian", "Name": "Assunzione di Maria" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Pentecost Monday",
+          "RuleDate": "([EASTER]) + 50",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Pentecost Monday" },
+            { "Language": "French", "Name": "Lundi de Pentecôte" },
+            { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+            { "Language": "German", "Name": "Pfingstmontag" },
+            { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
           ],
           "Tags": []
         }
@@ -52,11 +194,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "5-27",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": []
         }
@@ -69,11 +213,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "5-22",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": []
         }
@@ -86,11 +232,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "6-10",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": []
         }
@@ -103,11 +251,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "12-20",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": []
         }
@@ -120,11 +270,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "4-27",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": []
         }
@@ -137,11 +289,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "10-9",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": []
         }
@@ -154,11 +308,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "5-27",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": [],
           "YearEnd": 2017
@@ -167,11 +323,13 @@
           "Name": "Abolition of Slavery",
           "RuleDate": "5-28",
           "Free": true,
+          "Optional": true,
           "Translations": [
-            {
-              "Name": "Abolition de l'esclavage",
-              "Language": "French"
-            }
+            { "Language": "English", "Name": "Abolition of Slavery" },
+            { "Language": "French", "Name": "Abolition de l'esclavage" },
+            { "Language": "Spanish", "Name": "Abolición de la esclavitud" },
+            { "Language": "German", "Name": "Abschaffung der Sklaverei" },
+            { "Language": "Italian", "Name": "Abolizione della schiavitù" }
           ],
           "Tags": [],
           "YearStart": 2018
@@ -185,7 +343,14 @@
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": []
     },
     {
@@ -194,11 +359,13 @@
       "RuleObserved": null,
       "RuleDuration": null,
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Name": "Armistice Day 1918",
-          "Language": "French"
-        }
+        { "Language": "English", "Name": "Armistice Day 1918" },
+        { "Language": "French", "Name": "Armistice 1918" },
+        { "Language": "Spanish", "Name": "Armisticio de 1918" },
+        { "Language": "German", "Name": "Waffenstillstand von 1918" },
+        { "Language": "Italian", "Name": "Armistizio del 1918" }
       ],
       "Tags": []
     },
@@ -208,11 +375,13 @@
       "RuleObserved": null,
       "RuleDuration": null,
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Name": "New year's Day",
-          "Language": "French"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -222,11 +391,13 @@
       "RuleObserved": null,
       "RuleDuration": null,
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Name": "Victory Day",
-          "Language": "French"
-        }
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Victoire 1945" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
       ],
       "Tags": []
     },
@@ -237,10 +408,11 @@
       "RuleDuration": null,
       "Free": true,
       "Translations": [
-        {
-          "Name": "Labor Day",
-          "Language": "French"
-        }
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -250,11 +422,13 @@
       "RuleObserved": null,
       "RuleDuration": null,
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Name": "Bastille Day",
-          "Language": "French"
-        }
+        { "Language": "English", "Name": "Bastille Day" },
+        { "Language": "French", "Name": "14 Juillet" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional de Francia" },
+        { "Language": "German", "Name": "Französischer Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale francese" }
       ],
       "Tags": []
     },
@@ -262,49 +436,96 @@
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Pentecost Monday",
       "RuleDate": "([EASTER]) + 50",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Pentecost Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Pentecost",
       "RuleDate": "[EASTER] + 49",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Pentecost" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
+      ],
       "Tags": []
     }
   ]

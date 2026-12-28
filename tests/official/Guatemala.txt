@@ -1,0 +1,12 @@
+# source: https://mintrabajo.gob.gt/wp-content/uploads/2026/05/Guia-para-el-Trabajador.pdf (labour ministry, worker's guide 2026: list of the paid holidays, labour code art. 127)
+# source: https://agn.gt/mintrab-asueto-del-30-de-junio-debera-trasladarse-para-el-lunes-28/ (state news agency: 30 June moved to a Monday, decree 42-2010 amended by decree 19-2018)
+# read: search
+# note: 30 June is taken on the Monday before when on a Tuesday or Wednesday, on the Monday after when from Thursday to Sunday. The state agency gives the days of 2021, 2023, 2024, 2025 and 2026; the other dates are derived from the law.
+# note: 1 May and 20 October are no longer moved: Constitutional Court, case 5536-2018 (April 2020), known here through the press only.
+# note: 24 and 31 December are holidays from noon only (half days). The day of the local festival (15 August in Guatemala City) is local. None is listed here.
+2021: 01-01 04-01 04-02 04-03 05-01 06-28 09-15 10-20 11-01 12-25
+2023: 01-01 04-06 04-07 04-08 05-01 07-03 09-15 10-20 11-01 12-25
+2024: 01-01 03-28 03-29 03-30 05-01 07-01 09-15 10-20 11-01 12-25
+2025: 01-01 04-17 04-18 04-19 05-01 06-30 09-15 10-20 11-01 12-25
+2026: 01-01 04-02 04-03 04-04 05-01 06-29 09-15 10-20 11-01 12-25
+2027: 01-01 03-25 03-26 03-27 05-01 06-28 09-15 10-20 11-01 12-25

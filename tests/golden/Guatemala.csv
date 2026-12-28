@@ -8,8 +8,8 @@ date;name;observed;free;regions
 2024-03-29;Good Friday;2024-03-29;true;
 2024-03-30;Holy Saturday;2024-03-30;true;
 2024-05-01;Labour Day;2024-05-01;true;
-2024-06-30;Army Day;2024-06-30;true;
-2024-08-15;Assumption;2024-08-15;true;
+2024-06-30;Army Day;2024-07-01;true;
+2024-08-15;Assumption;2024-08-15;false;
 2024-09-15;Independence Day;2024-09-15;true;
 2024-10-20;Revolution Day;2024-10-20;true;
 2024-11-01;All Saints' Day;2024-11-01;true;
@@ -22,7 +22,7 @@ date;name;observed;free;regions
 2025-04-19;Holy Saturday;2025-04-19;true;
 2025-05-01;Labour Day;2025-05-01;true;
 2025-06-30;Army Day;2025-06-30;true;
-2025-08-15;Assumption;2025-08-15;true;
+2025-08-15;Assumption;2025-08-15;false;
 2025-09-15;Independence Day;2025-09-15;true;
 2025-10-20;Revolution Day;2025-10-20;true;
 2025-11-01;All Saints' Day;2025-11-01;true;
@@ -34,8 +34,8 @@ date;name;observed;free;regions
 2026-04-03;Good Friday;2026-04-03;true;
 2026-04-04;Holy Saturday;2026-04-04;true;
 2026-05-01;Labour Day;2026-05-01;true;
-2026-06-30;Army Day;2026-06-30;true;
-2026-08-15;Assumption;2026-08-15;true;
+2026-06-30;Army Day;2026-06-29;true;
+2026-08-15;Assumption;2026-08-15;false;
 2026-09-15;Independence Day;2026-09-15;true;
 2026-10-20;Revolution Day;2026-10-20;true;
 2026-11-01;All Saints' Day;2026-11-01;true;

@@ -3,6 +3,7 @@
   "Country": "Colombia",
   "Culture": "es-CO",
   "Calendar": "Gregorian",
+  "Url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2578_2026.html",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -23,10 +25,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Reyes Magos"
-        }
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Día de los Reyes Magos" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
       ],
       "Tags": [
         "Ley Emiliani"
@@ -38,10 +41,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de San José"
-        }
+        { "Language": "English", "Name": "St. Joseph's Day" },
+        { "Language": "French", "Name": "Saint-Joseph" },
+        { "Language": "Spanish", "Name": "Día de San José" },
+        { "Language": "German", "Name": "Josefstag" },
+        { "Language": "Italian", "Name": "San Giuseppe" }
       ],
       "Tags": [
         "Ley Emiliani"
@@ -52,10 +56,11 @@
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Jueves Santo"
-        }
+        { "Language": "English", "Name": "Maundy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
       ],
       "Tags": []
     },
@@ -64,10 +69,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -76,10 +82,11 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -88,10 +95,11 @@
       "RuleDate": "([EASTER]) + 43",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Ascensión del Señor"
-        }
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
       ],
       "Tags": [
         "observed the Monday six weeks after Easter"
@@ -102,10 +110,11 @@
       "RuleDate": "([EASTER]) + 64",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Corpus Christi"
-        }
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
       ],
       "Tags": [
         "observed on Monday"
@@ -116,10 +125,11 @@
       "RuleDate": "([EASTER]) + 71",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Sagrado Corazón de Jesús"
-        }
+        { "Language": "English", "Name": "Sacred Heart" },
+        { "Language": "French", "Name": "Sacré-Cœur de Jésus" },
+        { "Language": "Spanish", "Name": "Sagrado Corazón de Jesús" },
+        { "Language": "German", "Name": "Herz-Jesu-Fest" },
+        { "Language": "Italian", "Name": "Sacro Cuore di Gesù" }
       ],
       "Tags": [
         "observed on Monday"
@@ -131,24 +141,43 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "San Pedro y San Pablo"
-        }
+        { "Language": "English", "Name": "St. Peter and St. Paul" },
+        { "Language": "French", "Name": "Saints Pierre et Paul" },
+        { "Language": "Spanish", "Name": "San Pedro y San Pablo" },
+        { "Language": "German", "Name": "Peter und Paul" },
+        { "Language": "Italian", "Name": "Santi Pietro e Paolo" }
       ],
       "Tags": [
         "Ley Emiliani"
       ]
     },
     {
+      "Name": "Our Lady of the Rosary of Chiquinquira",
+      "RuleDate": "7-9",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Our Lady of the Rosary of Chiquinquira" },
+        { "Language": "French", "Name": "Notre-Dame du Rosaire de Chiquinquirá" },
+        { "Language": "Spanish", "Name": "Virgen del Rosario de Chiquinquirá" },
+        { "Language": "German", "Name": "Unsere Liebe Frau vom Rosenkranz von Chiquinquirá" },
+        { "Language": "Italian", "Name": "Nostra Signora del Rosario di Chiquinquirá" }
+      ],
+      "Tags": [
+        "Ley Emiliani"
+      ],
+      "YearStart": 2026
+    },
+    {
       "Name": "Independence Day",
       "RuleDate": "7-20",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -157,10 +186,11 @@
       "RuleDate": "8-7",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Batalla de Boyacá"
-        }
+        { "Language": "English", "Name": "Battle of Boyaca" },
+        { "Language": "French", "Name": "Bataille de Boyacá" },
+        { "Language": "Spanish", "Name": "Batalla de Boyacá" },
+        { "Language": "German", "Name": "Schlacht von Boyacá" },
+        { "Language": "Italian", "Name": "Battaglia di Boyacá" }
       ],
       "Tags": []
     },
@@ -170,10 +200,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Asunción de la Virgen"
-        }
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
       ],
       "Tags": [
         "Ley Emiliani"
@@ -185,10 +216,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Raza"
-        }
+        { "Language": "English", "Name": "Race Day" },
+        { "Language": "French", "Name": "Jour de Christophe Colomb" },
+        { "Language": "Spanish", "Name": "Día de la Raza" },
+        { "Language": "German", "Name": "Kolumbustag" },
+        { "Language": "Italian", "Name": "Giorno di Colombo" }
       ],
       "Tags": [
         "Ley Emiliani"
@@ -200,10 +232,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Todos los Santos"
-        }
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
       ],
       "Tags": [
         "Ley Emiliani"
@@ -215,10 +248,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Independencia de Cartagena"
-        }
+        { "Language": "English", "Name": "Independence of Cartagena" },
+        { "Language": "French", "Name": "Indépendance de Carthagène" },
+        { "Language": "Spanish", "Name": "Independencia de Cartagena" },
+        { "Language": "German", "Name": "Unabhängigkeit von Cartagena" },
+        { "Language": "Italian", "Name": "Indipendenza di Cartagena" }
       ],
       "Tags": [
         "Ley Emiliani"
@@ -229,10 +263,11 @@
       "RuleDate": "12-8",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Inmaculada Concepción"
-        }
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
       ],
       "Tags": []
     },
@@ -241,10 +276,11 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     }

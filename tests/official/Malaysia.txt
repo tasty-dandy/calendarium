@@ -1,0 +1,8 @@
+# source: https://www.kabinet.gov.my/hari-kelepasan-am/ (Prime Minister's Department, federal and state holidays; schedules hka_2025.pdf and HKA-2026.pdf)
+# read: search (the site sends an incomplete certificate chain, so the schedules were not downloaded)
+# optional: https://jtksm.mohr.gov.my/sites/default/files/2025-06/Cuti%20Kelepasan%20Am%20Bergaji.pdf "5 hari yang diwajibkan (tidak boleh diganti)" (of the 11 paid holidays due, five are imposed: National Day, the Agong's birthday, the state ruler's birthday or Federal Territory Day, Workers' Day, Malaysia Day; the employer chooses the other six)
+# note: seen in the official schedule of 2025: 29 and 30 January, 7 June, 27 June. The other days of 2025 were not seen: fixed dates and the first Monday of June are derived, Wesak, Deepavali and the other Islamic days are the computed ones, so they prove little.
+# note: 2026 is not listed: the official Hari Raya Aidilfitri is 21 and 22 March, the second a Sunday moved to 23 March, while the tabular calendar gives 20 and 21 March. Wesak 2026 (Sunday 31 May) is moved to 2 June, as published.
+# note: Monday 15 September 2025 was an additional holiday for Peninsular Malaysia only (P.U. (B) 305/2025): not in the data. The additional days of 2022-11-18, 2022-11-19, 2022-11-28 and 2023-04-21 were seen in the press only: not in the data.
+# note: only the federal list is in the data. State holidays, and the states whose weekly holiday is Friday (no Sunday substitute), are missing. Deepavali is in the federal list but is not a holiday in Sarawak.
+2025: 01-29? 01-30? ~03-31? ~04-01? 05-01 05-12? 06-02 ~06-07? ~06-27? 09-01 ~09-05? 09-16 10-20? 12-25?

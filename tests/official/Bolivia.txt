@@ -1,0 +1,33 @@
+# source: https://intranet.mineria.gob.bo/wp-content/uploads/2026/01/DS-5521.pdf (supreme decree 5521, holidays of 2026)
+# source: https://mintrabajo.gob.bo/wp-content/uploads/2026/01/COMUNICADO-DGTHSO-004-26.pdf (labour ministry; also its notices 044/2025, 045/2025 and those on departmental holidays)
+# source: http://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/280611 (official gazette, departmental holidays)
+# source: https://abi.bo/index.php/sociedad2/60563-decretan-feriados-departamentales-este-2025-para-celebrar-hechos-historicos-en-la-lucha-por-la-independencia (state news agency, the nine departmental holidays of 2025, decree 5328)
+# read: search
+# note: 2026 is decree 5521 plus decree 5510 (2 January); 2025 is decree 2750 plus decrees 5328, 5438 and 5483 and the ministry notices; 2023, 2024 and 2027 are derived from decree 2750 as amended.
+# note: 2027 can still receive holidays by decree.
+# note: Sunday to Monday applies to departmental holidays since decree 5019 of September 2023. Pando 2025: 9 February was a Sunday, so 10 February is derived; the press only names 9 February.
+# note: the 2026 notices for Potosi and Beni were seen without the exact day; 10 and 18 November are the usual dates. The extra day of 25 September 2026 comes from decrees 5711 (Santa Cruz) and 5725 (Pando).
+# note: census day, Saturday 23 March 2024, suspended activities but was not found declared a holiday; it is not listed.
+2023: 01-02 01-23 02-20 02-21 04-07 05-01 06-08 06-21 08-07 11-02 12-25
+2024: 01-01 01-22 02-12 02-13 03-29 05-01 05-30 06-21 08-06 11-02 12-25
+2025: 01-01 01-22 03-03 03-04 04-18 05-01 06-19 06-21 08-06 08-07 11-03 12-25 12-26
+2025 [B]: 01-01 01-22 03-03 03-04 04-18 04-22 05-01 06-19 06-21 08-06 08-07 11-03 11-18 12-25 12-26
+2025 [C]: 01-01 01-22 03-03 03-04 04-18 05-01 06-19 06-21 08-06 08-07 09-15 11-03 11-14 12-25 12-26
+2025 [H]: 01-01 01-22 03-03 03-04 04-18 05-01 05-26 06-19 06-21 08-06 08-07 09-29 11-03 12-25 12-26
+2025 [L]: 01-01 01-22 03-03 03-04 04-18 05-01 06-19 06-21 07-16 08-06 08-07 11-03 11-14 12-25 12-26
+2025 [N]: 01-01 01-22 02-10 03-03 03-04 04-18 05-01 06-19 06-21 08-06 08-07 09-24 11-03 12-25 12-26
+2025 [O]: 01-01 01-22 02-10 03-03 03-04 04-18 05-01 06-19 06-21 08-06 08-07 10-06 11-03 12-25 12-26
+2025 [P]: 01-01 01-22 03-03 03-04 04-01 04-18 05-01 06-19 06-21 08-06 08-07 11-03 11-10 12-25 12-26
+2025 [S]: 01-01 01-22 02-14 03-03 03-04 04-18 05-01 06-19 06-21 08-06 08-07 09-24 11-03 12-25 12-26
+2025 [T]: 01-01 01-22 03-03 03-04 04-15 04-18 05-01 06-19 06-21 08-06 08-07 11-03 11-07 12-25 12-26
+2026: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 11-02 12-25
+2026 [B]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 11-02 11-18 12-25
+2026 [C]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 09-14 11-02 12-25
+2026 [H]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 05-25 06-04 06-05 06-22 08-06 08-07 11-02 12-25
+2026 [L]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 07-16 08-06 08-07 11-02 12-25
+2026 [N]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 09-24 09-25 11-02 12-25
+2026 [O]: 01-01 01-02 01-23 02-10 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 11-02 12-25
+2026 [P]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 11-02 11-10 12-25
+2026 [S]: 01-01 01-02 01-23 02-16 02-17 04-03 05-01 06-04 06-05 06-22 08-06 08-07 09-24 09-25 11-02 12-25
+2026 [T]: 01-01 01-02 01-23 02-16 02-17 04-03 04-15 05-01 06-04 06-05 06-22 08-06 08-07 11-02 12-25
+2027: 01-01 01-22 02-08 02-09 03-26 05-01 05-27 06-21 08-06 11-02 12-25

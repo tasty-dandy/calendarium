@@ -1,0 +1,7 @@
+# source: https://www.pmo.gov.bn/04-2025-hari-hari-kelepasan-awam-tahun-2026/ (Prime Minister's Office circular, public holidays 2026; only its title was seen)
+# source: https://asean.org/wp-content/uploads/2026/01/2026-Calendar-Digital.pdf (ASEAN Secretariat, national holidays 2026)
+# read: search
+# optional: https://www.agc.gov.bn/wp-content/uploads/2026/07/cap-278-2026-ed-employment-act.pdf "SCHEDULE 3 PUBLIC HOLIDAYS" (section 70 gives a paid holiday on the 11 days of that schedule only; Isra and Miraj, Armed Forces Day and the 2nd and 3rd days of Hari Raya Aidilfitri are not in it)
+# note: the days seen for 2026 are 1 June (for Sunday 31 May) and 26 December (for Friday 25 December). The Islamic dates of 2026 were not seen: they are the computed ones with one day of tolerance.
+# note: Hari Raya Aidilfitri as a block of three days, Friday and Sunday moved after it, follows the ASEAN lists of 2023 (22-25 April) and 2024 (10-13 April).
+2026: 01-01 ~01-17? 02-17 ~02-19 02-23 ~03-07 ~03-21 ~03-23? ~03-24? ~05-27 06-01? ~06-17 07-15 ~08-25 12-26

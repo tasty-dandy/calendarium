@@ -1,0 +1,14 @@
+# source: https://www.hrsd.gov.sa/en/knowledge-centre/articles/322 (holidays and leaves, Ministry of Human Resources and Social Development)
+# source: https://laboreducation.hrsd.gov.sa/en/node/64535 (official holidays for workers, same ministry)
+# read: search
+# optional: https://www.hrsd.gov.sa/sites/default/files/2023-03/Regulations%20on%20Leaves.pdf "The bairam (Eid Al-Adha) starts from the fifth day of Dhu al-Hijja and ends at the end of the fifteenth day of the same month." (civil service only; the Labour Law gives four days from Arafat Day)
+# note: all years are derived from article 24 of the Implementing Regulations of the Labour Law, not from a published calendar.
+# note: four days from the day after 29 Ramadan (Umm al-Qura), four days from Arafat Day, 23 September, and 22 February from 2022.
+# note: a National or Founding Day on a Friday is given on the Thursday before, on a Saturday on the Sunday after; this precise direction comes from the ministry guidance and the civil service rule.
+# note: 13 and 14 Dhu al-Hijja are days off for the civil service only; its Eid holidays are longer still (25 Ramadan to 5 Shawwal, 5 to 15 Dhu al-Hijja) and the other days are not listed.
+# note: the compensation when an Eid overlaps the weekend is not modelled. Islamic dates come from the legal Hijri days and may differ by one day.
+2021: ~05-12 ~05-13 ~05-14 ~05-15 ~07-19 ~07-20 ~07-21 ~07-22 ~07-23? ~07-24? 09-23
+2022: 02-22 ~05-01 ~05-02 ~05-03 ~05-04 ~07-08 ~07-09 ~07-10 ~07-11 ~07-12? ~07-13? 09-22
+2025: 02-23 ~03-30 ~03-31 ~04-01 ~04-02 ~06-05 ~06-06 ~06-07 ~06-08 ~06-09? ~06-10? 09-23
+2026: 02-22 ~03-19 ~03-20 ~03-21 ~03-22 ~05-26 ~05-27 ~05-28 ~05-29 ~05-30? ~05-31? 09-23
+2027: 02-22 ~03-09 ~03-10 ~03-11 ~03-12 ~05-15 ~05-16 ~05-17 ~05-18 ~05-19? ~05-20? 09-23

@@ -1,0 +1,9 @@
+# source: https://www.moj.gov.iq/upload/pdf/4777_453.pdf (official holidays law 12 of 2024, Al-Waqai Al-Iraqiya 4777 of 27 May 2024; same list on https://cabinet.iq/ar/static/mFTR4SIxc!iRMmQ)
+# read: search
+# note: all years are derived from the general holidays of article 1, in force since 27 May 2024 (16 March therefore starts in 2025); Hijri dates converted by the writer.
+# note: 14 July, 3 October and 10 December are not in the law; Christmas is there for Christians only. The Cabinet still closes state offices on some of these days each year (10 December 2024, 25 December 2025, 24 December 2026): not counted.
+# note: the text of the former law (110 of 1972) was not found, so no year before 2024 is given.
+2024: 01-01 01-06 03-21 ~04-10 ~04-11 ~04-12 05-01 ~06-16 ~06-17 ~06-18 ~06-19 ~06-24 ~07-07 ~07-16 ~09-15
+2025: 01-01 01-06 03-16 03-21 ~03-31 ~04-01 ~04-02 05-01 ~06-06 ~06-07 ~06-08 ~06-09 ~06-14 ~06-27 ~07-06 ~09-05
+2026: 01-01 01-06 03-16 ~03-20 03-21 ~03-22 05-01 ~05-27 ~05-28 ~05-29 ~05-30 ~06-04 ~06-17 ~06-26 ~08-26
+2027: 01-01 01-06 ~03-10 ~03-11 ~03-12 03-16 03-21 05-01 ~05-16 ~05-17 ~05-18 ~05-19 ~05-24 ~06-06 ~06-15 ~08-14

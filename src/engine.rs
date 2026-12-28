@@ -164,6 +164,7 @@ impl Calendarium {
         rules.insert((country.clone(), String::new()), national.clone());
 
         // regions: own periods, those copied with `From`, then the national ones
+        // that the region does not redefine under the same name
         for region in &configuration.regions {
             let mut compiled = compile(&region.periods)?;
             if let Some(from) = &region.from_region {
@@ -178,7 +179,9 @@ impl Calendarium {
                     })?;
                 compiled.extend(compile(&source.periods)?);
             }
-            compiled.extend(national.iter().cloned());
+            let own: BTreeSet<String> = compiled.iter().map(|c| c.period.name.clone()).collect();
+            let inherited = national.iter().filter(|c| !own.contains(&c.period.name));
+            compiled.extend(inherited.cloned());
             rules.insert((country.clone(), region.key.clone()), compiled);
         }
         Ok(rules)
@@ -257,6 +260,22 @@ impl Calendarium {
     pub fn is_free(&self, d: NaiveDate, country: &str, region: &str) -> Result<bool> {
         let dates = self.observed(d.year(), country, region)?;
         Ok(dates.get(&d).is_some_and(IdentifiedDate::free))
+    }
+
+    /// True when the date is a non-working day that every employer of the
+    /// country must give: [`is_free`](Self::is_free) without the optional
+    /// holidays.
+    ///
+    /// ```
+    /// let cal = calendarium::Calendarium::bundled()?;
+    /// let christmas = "2026-12-25".parse().unwrap();
+    /// assert!(cal.is_free(christmas, "Macao_S_A_R", "")?);
+    /// assert!(!cal.is_mandatory(christmas, "Macao_S_A_R", "")?);
+    /// # Ok::<(), calendarium::Error>(())
+    /// ```
+    pub fn is_mandatory(&self, d: NaiveDate, country: &str, region: &str) -> Result<bool> {
+        let dates = self.observed(d.year(), country, region)?;
+        Ok(dates.get(&d).is_some_and(IdentifiedDate::mandatory))
     }
 
     /// Identified dates in the window `[start, start + count_days]`, for the
@@ -452,6 +471,7 @@ impl CompiledPeriod {
                         date,
                         observed,
                         free: self.period.free,
+                        optional: self.period.optional,
                         country: country.to_owned(),
                         region: region.to_owned(),
                         culture: self.culture.clone(),

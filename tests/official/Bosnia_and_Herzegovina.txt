@@ -1,0 +1,26 @@
+# source: https://fmrsp.gov.ba/neradni-dani-u-fbih-povodom-nove-godine-1.-i-2.-januara-2026.-1 (Federation, labour ministry: New Year; other notices of the same site and of fbihvlada.gov.ba for 1 March, 1 and 2 May, 25 November)
+# source: https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/muls/media/vijesti/Pages/Neradni_dan_3_januar.aspx (Republika Srpska, ministry of administration: second day on a Sunday moved to Monday; other notices of the same site)
+# source: https://skupstinabd.ba/3-zakon/hr/Zakon%20o%20praznicima%20Brc--ko%20Distrikta%20BiH/001%2019-02%20Zakon%20o%20praznicima%20Brc--ko%20Distrikta%20BiH.pdf (Brčko District, law on holidays)
+# read: search
+# note: there is no holiday law of the State: the country level holds what the two entities and the district have in common. FBiH = Federation, RS = Republika Srpska, BRC = Brčko District.
+# note: derived from the laws, except New Year and 1 May of 2022, 2023 and 2026, given by the ministries.
+# note: New Year and Labour Day: when one of the two days is a Sunday, the Federation (and Brčko) gives the first day after them; Republika Srpska moves only the second day. One-day holidays do not move, except in Brčko.
+# note: religious holidays give a paid absence to the believers only: not free. In Brčko a yearly decision closes the public bodies on some of them: not in the data.
+# note: 9 January is a day off by the law of Republika Srpska, although the Constitutional Court of Bosnia and Herzegovina ruled against it.
+# note: days added by the government of Republika Srpska (10 and 14 January 2022, 8 January 2024) are not in the data: not established that they bind every employer.
+2025: 01-01 01-02 05-01 05-02
+2026: 01-01 01-02 05-01 05-02
+2022 [FBiH]: 01-01 01-03 03-01 05-01 05-02 05-03 11-25
+2023 [FBiH]: 01-01 01-02 01-03 03-01 05-01 05-02 11-25
+2025 [FBiH]: 01-01 01-02 03-01 05-01 05-02 11-25
+2026 [FBiH]: 01-01 01-02 03-01 05-01 05-02 11-25
+2027 [FBiH]: 01-01 01-02 03-01 05-01 05-03 11-25
+2021 [RS]: 01-01 01-02 01-09 05-01 05-03 05-09 11-21
+2022 [RS]: 01-01 01-03 01-09 05-01 05-02 05-09 11-21
+2025 [RS]: 01-01 01-02 01-09 05-01 05-02 05-09 11-21
+2026 [RS]: 01-01 01-02 01-09 05-01 05-02 05-09 11-21
+2027 [RS]: 01-01 01-02 01-09 05-01 05-03 05-09 11-21
+2023 [BRC]: 01-01 01-02 01-03 03-08 05-01 05-02
+2025 [BRC]: 01-01 01-02 03-08 05-01 05-02
+2026 [BRC]: 01-01 01-02 03-09 05-01 05-02
+2027 [BRC]: 01-01 01-02 03-08 05-01 05-03

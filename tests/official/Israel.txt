@@ -1,0 +1,9 @@
+# source: https://www.gov.il/BlobFolder/policy/calendar_2026/he/calendar_2026.pdf (Civil Service Commission, holidays of 2026; same series for 2025 and 2027)
+# read: direct
+# note: the nine days are the holidays of Jewish employees listed by the Labour Ministry (https://www.gov.il/he/pages/weekends-and-holidays, seen through search); non-Jewish employees may take the holidays of their own religion instead.
+# note: Knesset election day is a day of rest under section 10 of Basic Law: The Knesset (https://www.gov.il/BlobFolder/dynamiccollectorresultitem/elections271026/he/workers-rights_elections271026.pdf). Local election days are a day of rest only where a vote is held: not counted.
+# note: Independence Day: 5 Iyar moved by law to Thursday when it falls on Friday or Saturday, to Tuesday when on Monday. 2024 is derived from the law.
+2024: 04-23 04-29 05-14 06-12 10-03 10-04 10-12 10-17 10-24
+2025: 04-13 04-19 05-01 06-02 09-23 09-24 10-02 10-07 10-14
+2026: 04-02 04-08 04-22 05-22 09-12 09-13 09-21 09-26 10-03 10-27
+2027: 04-22 04-28 05-12 06-11 10-02 10-03 10-11 10-16 10-23

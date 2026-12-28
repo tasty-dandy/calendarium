@@ -3,34 +3,59 @@
   "Country": "Philippines",
   "Culture": "en-PH",
   "Calendar": "Gregorian",
+  "Url": "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Maundy Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Maundy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Black Saturday",
       "RuleDate": "([EASTER]) - 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Black Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
+      ],
       "Tags": [
         "special non-working day"
       ]
@@ -39,39 +64,139 @@
       "Name": "Day of Valor",
       "RuleDate": "4-9",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of Valor" },
+        { "Language": "French", "Name": "Jour de la bravoure" },
+        { "Language": "Spanish", "Name": "Día del Valor" },
+        { "Language": "German", "Name": "Tag der Tapferkeit" },
+        { "Language": "Italian", "Name": "Giorno del valore" }
+      ],
       "Tags": [
         "Araw ng Kagitingan"
-      ]
+      ],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Day of Valor",
+      "RuleDate": "4-9",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of Valor" },
+        { "Language": "French", "Name": "Jour de la bravoure" },
+        { "Language": "Spanish", "Name": "Día del Valor" },
+        { "Language": "German", "Name": "Tag der Tapferkeit" },
+        { "Language": "Italian", "Name": "Giorno del valore" }
+      ],
+      "Tags": [
+        "Araw ng Kagitingan"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Day of Valor",
+      "RuleDate": "4-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day of Valor" },
+        { "Language": "French", "Name": "Jour de la bravoure" },
+        { "Language": "Spanish", "Name": "Día del Valor" },
+        { "Language": "German", "Name": "Tag der Tapferkeit" },
+        { "Language": "Italian", "Name": "Giorno del valore" }
+      ],
+      "Tags": [
+        "Araw ng Kagitingan"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "6-12",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Ninoy Aquino Day",
       "RuleDate": "8-21",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ninoy Aquino Day" },
+        { "Language": "French", "Name": "Jour de Ninoy Aquino" },
+        { "Language": "Spanish", "Name": "Día de Ninoy Aquino" },
+        { "Language": "German", "Name": "Ninoy-Aquino-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Ninoy Aquino" }
+      ],
       "Tags": [
         "special non-working day"
-      ]
+      ],
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Ninoy Aquino Day",
+      "RuleDate": "8-21",
+      "RuleObserved": "? WEDNESDAY : >> FRIDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Ninoy Aquino Day" },
+        { "Language": "French", "Name": "Jour de Ninoy Aquino" },
+        { "Language": "Spanish", "Name": "Día de Ninoy Aquino" },
+        { "Language": "German", "Name": "Ninoy-Aquino-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Ninoy Aquino" }
+      ],
+      "Tags": [
+        "special non-working day"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Ninoy Aquino Day",
+      "RuleDate": "8-21",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Ninoy Aquino Day" },
+        { "Language": "French", "Name": "Jour de Ninoy Aquino" },
+        { "Language": "Spanish", "Name": "Día de Ninoy Aquino" },
+        { "Language": "German", "Name": "Ninoy-Aquino-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Ninoy Aquino" }
+      ],
+      "Tags": [
+        "special non-working day"
+      ],
+      "YearStart": 2025
     },
     {
       "Name": "National Heroes Day",
       "RuleDate": "(8-31) << MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Heroes Day" },
+        { "Language": "French", "Name": "Jour des héros nationaux" },
+        { "Language": "Spanish", "Name": "Día de los Héroes Nacionales" },
+        { "Language": "German", "Name": "Tag der Nationalhelden" },
+        { "Language": "Italian", "Name": "Giorno degli eroi nazionali" }
+      ],
       "Tags": [
         "last Monday of August"
       ]
@@ -80,7 +205,13 @@
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": [
         "special non-working day"
       ]
@@ -89,23 +220,161 @@
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
       "Tags": [
-        "special working/non-working day, varies by proclamation"
-      ]
+        "set by yearly proclamation"
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special working day"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
+      "Tags": [
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2026
     },
     {
       "Name": "Bonifacio Day",
       "RuleDate": "11-30",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Bonifacio Day" },
+        { "Language": "French", "Name": "Jour d'Andrés Bonifacio" },
+        { "Language": "Spanish", "Name": "Día de Bonifacio" },
+        { "Language": "German", "Name": "Bonifacio-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Bonifacio" }
+      ],
+      "Tags": [],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Bonifacio Day",
+      "RuleDate": "11-30",
+      "RuleObserved": "? THURSDAY : << MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bonifacio Day" },
+        { "Language": "French", "Name": "Jour d'Andrés Bonifacio" },
+        { "Language": "Spanish", "Name": "Día de Bonifacio" },
+        { "Language": "German", "Name": "Bonifacio-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Bonifacio" }
+      ],
+      "Tags": [],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Bonifacio Day",
+      "RuleDate": "11-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Bonifacio Day" },
+        { "Language": "French", "Name": "Jour d'Andrés Bonifacio" },
+        { "Language": "Spanish", "Name": "Día de Bonifacio" },
+        { "Language": "German", "Name": "Bonifacio-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Bonifacio" }
+      ],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
+      ],
       "Tags": [
         "special non-working day"
       ]
@@ -114,40 +383,175 @@
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": [
-        "commonly proclaimed special day"
-      ]
+        "set by yearly proclamation"
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special working day"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
+      "Tags": [
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Rizal Day",
       "RuleDate": "12-30",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Rizal Day" },
+        { "Language": "French", "Name": "Jour de José Rizal" },
+        { "Language": "Spanish", "Name": "Día de Rizal" },
+        { "Language": "German", "Name": "Rizal-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Rizal" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": [
         "special non-working day"
-      ]
+      ],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "New Year's Eve",
+      "RuleDate": "12-31",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
+      "Tags": [
+        "special working day"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "New Year's Eve",
+      "RuleDate": "12-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
+      "Tags": [
+        "special non-working day"
+      ],
+      "YearStart": 2023
     },
     {
       "Name": "Eid al-Fitr",
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day",
         "date set by annual proclamation"
@@ -158,11 +562,198 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day",
         "date set by annual proclamation"
       ]
+    },
+    {
+      "Name": "Chinese New Year",
+      "RuleDate": "1-1",
+      "Free": true,
+      "Calendar": "Chinese",
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Chinese New Year",
+      "RuleDate": "1-1",
+      "Free": true,
+      "Calendar": "Chinese",
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2024
+    },
+    {
+      "Name": "EDSA People Power Revolution Anniversary",
+      "RuleDate": "2-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "EDSA People Power Revolution Anniversary" },
+        { "Language": "French", "Name": "Anniversaire de la révolution EDSA" },
+        { "Language": "Spanish", "Name": "Aniversario de la Revolución de EDSA" },
+        { "Language": "German", "Name": "Jahrestag der EDSA-Revolution" },
+        { "Language": "Italian", "Name": "Anniversario della rivoluzione EDSA" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "EDSA People Power Revolution Anniversary",
+      "RuleDate": "2-25",
+      "RuleObserved": "? SATURDAY : << FRIDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "EDSA People Power Revolution Anniversary" },
+        { "Language": "French", "Name": "Anniversaire de la révolution EDSA" },
+        { "Language": "Spanish", "Name": "Aniversario de la Revolución de EDSA" },
+        { "Language": "German", "Name": "Jahrestag der EDSA-Revolution" },
+        { "Language": "Italian", "Name": "Anniversario della rivoluzione EDSA" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "EDSA People Power Revolution Anniversary",
+      "RuleDate": "2-25",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "EDSA People Power Revolution Anniversary" },
+        { "Language": "French", "Name": "Anniversaire de la révolution EDSA" },
+        { "Language": "Spanish", "Name": "Aniversario de la Revolución de EDSA" },
+        { "Language": "German", "Name": "Jahrestag der EDSA-Revolution" },
+        { "Language": "Italian", "Name": "Anniversario della rivoluzione EDSA" }
+      ],
+      "Tags": [
+        "special working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2025
+    },
+    {
+      "Name": "All Saints' Day Eve",
+      "RuleDate": "10-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day Eve" },
+        { "Language": "French", "Name": "Veille de la Toussaint" },
+        { "Language": "Spanish", "Name": "Víspera de Todos los Santos" },
+        { "Language": "German", "Name": "Vorabend von Allerheiligen" },
+        { "Language": "Italian", "Name": "Vigilia di Ognissanti" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "All Saints' Day Eve",
+      "RuleDate": "10-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day Eve" },
+        { "Language": "French", "Name": "Veille de la Toussaint" },
+        { "Language": "Spanish", "Name": "Víspera de Todos los Santos" },
+        { "Language": "German", "Name": "Vorabend von Allerheiligen" },
+        { "Language": "Italian", "Name": "Vigilia di Ognissanti" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "New Year holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year holiday" },
+        { "Language": "French", "Name": "Congé du Nouvel An" },
+        { "Language": "Spanish", "Name": "Asueto de Año Nuevo" },
+        { "Language": "German", "Name": "Zusätzlicher Neujahrsfeiertag" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Christmas holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas holiday" },
+        { "Language": "French", "Name": "Congé de Noël" },
+        { "Language": "Spanish", "Name": "Asueto de Navidad" },
+        { "Language": "German", "Name": "Weihnachtsurlaub" },
+        { "Language": "Italian", "Name": "Festività natalizia" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Christmas holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas holiday" },
+        { "Language": "French", "Name": "Congé de Noël" },
+        { "Language": "Spanish", "Name": "Asueto de Navidad" },
+        { "Language": "German", "Name": "Weihnachtsurlaub" },
+        { "Language": "Italian", "Name": "Festività natalizia" }
+      ],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
     }
   ]
 }

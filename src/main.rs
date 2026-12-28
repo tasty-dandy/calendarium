@@ -221,7 +221,11 @@ fn compute(args: &Compute, out: &mut impl Write) -> Result<ExitCode> {
         if event.is_shifted() {
             write!(out, "  observed {}", event.observed)?;
         }
-        let free = if event.free { "free" } else { "worked" };
+        let free = match (event.free, event.optional) {
+            (true, true) => "free, optional",
+            (true, false) => "free",
+            (false, _) => "worked",
+        };
         write!(out, "  ({}, {free})", event.country)?;
         if !regions.is_empty() {
             write!(out, "  [{}]", regions.join(","))?;
@@ -300,8 +304,10 @@ fn show(args: &Show, out: &mut impl Write) -> Result<ExitCode> {
     }
 
     let free = |event: &EventDate| {
-        if event.is_free_on(d) {
+        if event.is_mandatory_on(d) {
             "free"
+        } else if event.is_free_on(d) {
+            "free, optional"
         } else {
             "worked"
         }

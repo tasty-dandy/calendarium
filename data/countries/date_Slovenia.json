@@ -3,112 +3,220 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Slovenia",
+  "Url": "https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/",
   "Regions": [],
   "Periods": [
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Culture Day",
       "RuleDate": "2-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Culture Day" },
+        { "Language": "French", "Name": "Jour de la culture" },
+        { "Language": "Spanish", "Name": "Día de la Cultura" },
+        { "Language": "German", "Name": "Tag der Kultur" },
+        { "Language": "Italian", "Name": "Giornata della cultura" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labor Day 2nd Day",
       "RuleDate": "5-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day 2nd Day" },
+        { "Language": "French", "Name": "Fête du Travail (2e jour)" },
+        { "Language": "Spanish", "Name": "Día del Trabajo (2.º día)" },
+        { "Language": "German", "Name": "Tag der Arbeit (2. Tag)" },
+        { "Language": "Italian", "Name": "Festa del lavoro (2º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day",
       "RuleDate": "6-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Resistance Day",
       "RuleDate": "4-27",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Resistance Day" },
+        { "Language": "French", "Name": "Jour du soulèvement contre l'occupant" },
+        { "Language": "Spanish", "Name": "Día de la Resistencia" },
+        { "Language": "German", "Name": "Tag des Widerstands" },
+        { "Language": "Italian", "Name": "Giorno della resistenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Reformation Day",
       "RuleDate": "10-31",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Reformation Day" },
+        { "Language": "French", "Name": "Fête de la Réformation" },
+        { "Language": "Spanish", "Name": "Día de la Reforma" },
+        { "Language": "German", "Name": "Reformationstag" },
+        { "Language": "Italian", "Name": "Festa della Riforma" }
+      ],
       "Tags": []
     },
     {
       "Name": "Remembrance Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Remembrance Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día del Recuerdo" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno del ricordo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
+      ],
       "Tags": []
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day 2nd Day",
       "RuleDate": "1-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day 2nd Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Solidarity Day",
+      "RuleDate": "8-14",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Solidarity Day" },
+        { "Language": "French", "Name": "Jour de la solidarité" },
+        { "Language": "Spanish", "Name": "Día de la Solidaridad" },
+        { "Language": "German", "Name": "Tag der Solidarität" },
+        { "Language": "Italian", "Name": "Giorno della solidarietà" }
+      ],
+      "Tags": [
+        "one-off, after the floods of August 2023"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
     }
   ],
   "Culture": "en-SI",

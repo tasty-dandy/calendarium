@@ -3,126 +3,293 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Croatia",
+  "Url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
   "Regions": [],
   "Periods": [
     {
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "St. Stephen's Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Stephen's Day" },
+        { "Language": "French", "Name": "Saint-Étienne" },
+        { "Language": "Spanish", "Name": "San Esteban" },
+        { "Language": "German", "Name": "Stephanstag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Corpus Christi",
       "RuleDate": "([EASTER]) + 60",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Epiphany",
       "RuleDate": "1-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
+      ],
       "Tags": []
     },
     {
       "Name": "Homeland Thanksgiving Day",
       "RuleDate": "8-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Homeland Thanksgiving Day" },
+        { "Language": "French", "Name": "Jour de la victoire et de la reconnaissance à la patrie" },
+        { "Language": "Spanish", "Name": "Día de la Victoria y de Acción de Gracias a la Patria" },
+        { "Language": "German", "Name": "Tag des Sieges und der heimatlichen Dankbarkeit" },
+        { "Language": "Italian", "Name": "Giorno della vittoria e del ringraziamento alla patria" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Statehood Day",
       "RuleDate": "6-25",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Statehood Day" },
+        { "Language": "French", "Name": "Jour de l'État" },
+        { "Language": "Spanish", "Name": "Día del Estado" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit" },
+        { "Language": "Italian", "Name": "Festa dello Stato" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "10-8",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
     },
     {
-      "Name": "Croatian Uprising Day",
+      "Name": "Anti-Fascist Struggle Day",
       "RuleDate": "6-22",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Anti-Fascist Struggle Day" },
+        { "Language": "French", "Name": "Jour de la lutte antifasciste" },
+        { "Language": "Spanish", "Name": "Día de la Lucha Antifascista" },
+        { "Language": "German", "Name": "Tag des antifaschistischen Kampfes" },
+        { "Language": "Italian", "Name": "Giornata della lotta antifascista" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Carnival",
       "RuleDate": "([EASTER]) - 47",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Carnival" },
+        { "Language": "French", "Name": "Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Karneval" },
+        { "Language": "Italian", "Name": "Carnevale" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Statehood Day",
+      "RuleDate": "5-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Statehood Day" },
+        { "Language": "French", "Name": "Jour de l'État" },
+        { "Language": "Spanish", "Name": "Día del Estado" },
+        { "Language": "German", "Name": "Tag der Staatlichkeit" },
+        { "Language": "Italian", "Name": "Festa dello Stato" }
+      ],
+      "Tags": [],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Remembrance Day",
+      "RuleDate": "11-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Remembrance Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día del Recuerdo" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno del ricordo" }
+      ],
+      "Tags": [
+        "victims of the Homeland War, Vukovar and Škabrnja"
+      ],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "6-25",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
+      "Tags": [
+        "memorial day"
+      ],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Day of the Croatian Parliament",
+      "RuleDate": "10-8",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Croatian Parliament" },
+        { "Language": "French", "Name": "Jour du Parlement croate" },
+        { "Language": "Spanish", "Name": "Día del Parlamento Croata" },
+        { "Language": "German", "Name": "Tag des kroatischen Parlaments" },
+        { "Language": "Italian", "Name": "Giorno del Parlamento croato" }
+      ],
+      "Tags": [
+        "memorial day"
+      ],
+      "YearStart": 2020
     }
   ],
   "Culture": "hr",

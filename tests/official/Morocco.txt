@@ -1,0 +1,11 @@
+# source: https://adala.justice.gov.ma/api/uploads/2026/02/12/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.04.426%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A3%D9%8A%D8%A7%D9%85%20%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF%20%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D8%A7%D8%A9-1770895995044.pdf (Decree 2.04.426, paid holidays in the private sector, consolidated, Ministry of Justice)
+# read: search
+# optional: https://www.sgg.gov.ma/Portals/1/textesconsolides/2_77_169.pdf "لائحة أيام الأعياد المسموح فيها بالعطلة في الإدارات العمومية والمؤسسات العمومية والمصالح ذات الامتياز" (list for the public administrations only)
+# note: all years are derived from the decree: 14 January from 2024, 31 October from 2026 (decree 2.26.14 of 27 January 2026).
+# note: 1 January and the second day of the Prophet's Birthday are holidays of the public administrations (decree 2.77.169) and are not in the private-sector decree, hence optional.
+# note: the second day of each Eid is kept as a day off, but no official text was found that settles it. Islamic dates come from the legal Hijri days and may differ by one day.
+2023: 01-01? 01-11 ~04-22 ~04-23 05-01 ~06-29 ~06-30 ~07-19 07-30 08-14 08-20 08-21 ~09-29? ~09-28 11-06 11-18
+2024: 01-01? 01-11 01-14 ~04-10 ~04-11 05-01 ~06-17 ~06-18 ~07-07 07-30 08-14 08-20 08-21 ~09-16 ~09-17? 11-06 11-18
+2025: 01-01? 01-11 01-14 ~03-31 ~04-01 05-01 ~06-07 ~06-08 ~06-27 07-30 08-14 08-20 08-21 ~09-05 ~09-06? 11-06 11-18
+2026: 01-01? 01-11 01-14 ~03-20 ~03-21 05-01 ~05-27 ~05-28 ~06-17 07-30 08-14 08-20 08-21 ~08-26 ~08-27? 10-31 11-06 11-18
+2027: 01-01? 01-11 01-14 ~03-10 ~03-11 05-01 ~05-17 ~05-18 ~06-06 07-30 08-14 08-20 08-21 ~08-15 ~08-16? 10-31 11-06 11-18

@@ -3,6 +3,7 @@
   "Country": "Finland",
   "Culture": "fi-FI",
   "Calendar": "Gregorian",
+  "Url": "https://evl.fi/documents/1327140/120033715/Kirkkolaki_652-2023.pdf/e02f4114-7ceb-7db1-7067-b942a08caa54",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,12 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Uudenvuodenpäivä"
-        }
+        { "Language": "Finnish", "Name": "Uudenvuodenpäivä" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,10 +25,12 @@
       "RuleDate": "1-6",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Loppiainen"
-        }
+        { "Language": "Finnish", "Name": "Loppiainen" },
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
       ],
       "Tags": []
     },
@@ -34,10 +39,12 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Pitkäperjantai"
-        }
+        { "Language": "Finnish", "Name": "Pitkäperjantai" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -46,10 +53,12 @@
       "RuleDate": "[EASTER]",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Pääsiäispäivä"
-        }
+        { "Language": "Finnish", "Name": "Pääsiäispäivä" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -58,10 +67,12 @@
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Toinen pääsiäispäivä"
-        }
+        { "Language": "Finnish", "Name": "Toinen pääsiäispäivä" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -70,10 +81,12 @@
       "RuleDate": "4-30",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Vappuaatto"
-        }
+        { "Language": "Finnish", "Name": "Vappuaatto" },
+        { "Language": "English", "Name": "May Day Eve" },
+        { "Language": "French", "Name": "Veille du 1er mai" },
+        { "Language": "Spanish", "Name": "Víspera del Primero de Mayo" },
+        { "Language": "German", "Name": "Vorabend des 1. Mai" },
+        { "Language": "Italian", "Name": "Vigilia del primo maggio" }
       ],
       "Tags": []
     },
@@ -82,10 +95,12 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Vappu"
-        }
+        { "Language": "Finnish", "Name": "Vappu" },
+        { "Language": "English", "Name": "May Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -94,10 +109,12 @@
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Helatorstai"
-        }
+        { "Language": "Finnish", "Name": "Helatorstai" },
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
       ],
       "Tags": []
     },
@@ -106,22 +123,26 @@
       "RuleDate": "([EASTER]) + 49",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Helluntaipäivä"
-        }
+        { "Language": "Finnish", "Name": "Helluntaipäivä" },
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
       ],
       "Tags": []
     },
     {
       "Name": "Midsummer Eve",
       "RuleDate": "(6-19) >> FRIDAY",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Juhannusaatto"
-        }
+        { "Language": "Finnish", "Name": "Juhannusaatto" },
+        { "Language": "English", "Name": "Midsummer Eve" },
+        { "Language": "French", "Name": "Veille de la Saint-Jean" },
+        { "Language": "Spanish", "Name": "Víspera del solsticio de verano" },
+        { "Language": "German", "Name": "Mittsommerabend" },
+        { "Language": "Italian", "Name": "Vigilia della festa di mezza estate" }
       ],
       "Tags": [
         "de facto full holiday"
@@ -132,10 +153,12 @@
       "RuleDate": "(6-20) >> SATURDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Juhannuspäivä"
-        }
+        { "Language": "Finnish", "Name": "Juhannuspäivä" },
+        { "Language": "English", "Name": "Midsummer Day" },
+        { "Language": "French", "Name": "Saint-Jean, fête de l'été" },
+        { "Language": "Spanish", "Name": "Fiesta del solsticio de verano" },
+        { "Language": "German", "Name": "Mittsommer" },
+        { "Language": "Italian", "Name": "Festa di mezza estate" }
       ],
       "Tags": []
     },
@@ -144,10 +167,12 @@
       "RuleDate": "(10-31) >> SATURDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Pyhäinpäivä"
-        }
+        { "Language": "Finnish", "Name": "Pyhäinpäivä" },
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
       ],
       "Tags": []
     },
@@ -156,22 +181,26 @@
       "RuleDate": "12-6",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Itsenäisyyspäivä"
-        }
+        { "Language": "Finnish", "Name": "Itsenäisyyspäivä" },
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Jouluaatto"
-        }
+        { "Language": "Finnish", "Name": "Jouluaatto" },
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": [
         "de facto full holiday"
@@ -182,10 +211,12 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Joulupäivä"
-        }
+        { "Language": "Finnish", "Name": "Joulupäivä" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -194,10 +225,12 @@
       "RuleDate": "12-26",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Tapaninpäivä"
-        }
+        { "Language": "Finnish", "Name": "Tapaninpäivä" },
+        { "Language": "English", "Name": "St. Stephen's Day" },
+        { "Language": "French", "Name": "Saint-Étienne" },
+        { "Language": "Spanish", "Name": "San Esteban" },
+        { "Language": "German", "Name": "Stephanstag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     },
@@ -206,10 +239,12 @@
       "RuleDate": "12-31",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Finnish",
-          "Name": "Uudenvuodenaatto"
-        }
+        { "Language": "Finnish", "Name": "Uudenvuodenaatto" },
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
       ],
       "Tags": []
     }

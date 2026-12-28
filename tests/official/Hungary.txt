@@ -1,0 +1,9 @@
+# source: https://njt.jog.gov.hu/jogszabaly/2012-1-00-00 (Labour Code, section 102: public holidays; section 140 (3): Easter Sunday and Whit Sunday)
+# source: https://njt.jog.gov.hu/jogszabaly/2026-72-00-00.0 (Act LXXII of 2026: 24 December becomes a public holiday)
+# read: search
+# note: 24 December is a public holiday from 2026.
+# note: Easter Sunday and Whit Sunday are not in section 102, but section 140 (3) gives them the premium of a public holiday: they are written here.
+# note: rest days exchanged for a worked Saturday are not written. All dates are derived from the law.
+2025: 01-01 03-15 04-18 04-20 04-21 05-01 06-08 06-09 08-20 10-23 11-01 12-25 12-26
+2026: 01-01 03-15 04-03 04-05 04-06 05-01 05-24 05-25 08-20 10-23 11-01 12-24 12-25 12-26
+2027: 01-01 03-15 03-26 03-28 03-29 05-01 05-16 05-17 08-20 10-23 11-01 12-24 12-25 12-26

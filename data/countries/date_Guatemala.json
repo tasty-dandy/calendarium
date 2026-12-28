@@ -3,6 +3,7 @@
   "Country": "Guatemala",
   "Culture": "es-GT",
   "Calendar": "Gregorian",
+  "Url": "https://mintrabajo.gob.gt/wp-content/uploads/2026/05/Guia-para-el-Trabajador.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,10 +24,11 @@
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Jueves Santo"
-        }
+        { "Language": "English", "Name": "Maundy Thursday" },
+        { "Language": "French", "Name": "Jeudi saint" },
+        { "Language": "Spanish", "Name": "Jueves Santo" },
+        { "Language": "German", "Name": "Gründonnerstag" },
+        { "Language": "Italian", "Name": "Giovedì santo" }
       ],
       "Tags": []
     },
@@ -34,10 +37,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -46,10 +50,11 @@
       "RuleDate": "([EASTER]) - 1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Sábado Santo"
-        }
+        { "Language": "English", "Name": "Holy Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
       ],
       "Tags": []
     },
@@ -58,34 +63,40 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
     {
       "Name": "Army Day",
       "RuleDate": "6-30",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Ejército"
-        }
+        { "Language": "English", "Name": "Army Day" },
+        { "Language": "French", "Name": "Jour de l'armée" },
+        { "Language": "Spanish", "Name": "Día del Ejército" },
+        { "Language": "German", "Name": "Tag der Armee" },
+        { "Language": "Italian", "Name": "Giornata dell'esercito" }
       ],
-      "Tags": []
+      "Tags": [
+        "movable, decree 19-2018"
+      ]
     },
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Asunción"
-        }
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Día de la Asunción" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
       ],
       "Tags": [
         "Guatemala City only"
@@ -96,10 +107,11 @@
       "RuleDate": "9-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -108,10 +120,11 @@
       "RuleDate": "10-20",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Revolución"
-        }
+        { "Language": "English", "Name": "Revolution Day" },
+        { "Language": "French", "Name": "Jour de la Révolution" },
+        { "Language": "Spanish", "Name": "Día de la Revolución" },
+        { "Language": "German", "Name": "Tag der Revolution" },
+        { "Language": "Italian", "Name": "Giorno della rivoluzione" }
       ],
       "Tags": []
     },
@@ -120,10 +133,11 @@
       "RuleDate": "11-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Todos los Santos"
-        }
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
       ],
       "Tags": []
     },
@@ -132,10 +146,11 @@
       "RuleDate": "12-24",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Nochebuena"
-        }
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": [
         "half day from noon"
@@ -146,10 +161,11 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -158,10 +174,11 @@
       "RuleDate": "12-31",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Fin de año"
-        }
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Fin de año" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
       ],
       "Tags": [
         "half day from noon"

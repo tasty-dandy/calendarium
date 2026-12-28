@@ -3,6 +3,7 @@
   "Country": "Latvia",
   "Culture": "lv-LV",
   "Calendar": "Gregorian",
+  "Url": "https://likumi.lv/ta/id/72608",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,12 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Jaunais gads"
-        }
+        { "Language": "Latvian", "Name": "Jaunais gads" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,10 +25,12 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Lielā piektdiena"
-        }
+        { "Language": "Latvian", "Name": "Lielā piektdiena" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -34,10 +39,12 @@
       "RuleDate": "[EASTER]",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Lieldienas"
-        }
+        { "Language": "Latvian", "Name": "Lieldienas" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -46,10 +53,12 @@
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Otrās Lieldienas"
-        }
+        { "Language": "Latvian", "Name": "Otrās Lieldienas" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -58,10 +67,12 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Darba svētki"
-        }
+        { "Language": "Latvian", "Name": "Darba svētki" },
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -71,10 +82,12 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Neatkarības atjaunošanas diena"
-        }
+        { "Language": "Latvian", "Name": "Neatkarības atjaunošanas diena" },
+        { "Language": "English", "Name": "Restoration of Independence Day" },
+        { "Language": "French", "Name": "Restauration de l'indépendance" },
+        { "Language": "Spanish", "Name": "Restauración de la Independencia" },
+        { "Language": "German", "Name": "Wiederherstellung der Unabhängigkeit" },
+        { "Language": "Italian", "Name": "Restaurazione dell'indipendenza" }
       ],
       "Tags": [
         "moved to Monday from a weekend"
@@ -85,10 +98,12 @@
       "RuleDate": "(5-8) >> SUNDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Mātes diena"
-        }
+        { "Language": "Latvian", "Name": "Mātes diena" },
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
       ],
       "Tags": [
         "second Sunday of May"
@@ -99,10 +114,12 @@
       "RuleDate": "6-23",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Līgo diena"
-        }
+        { "Language": "Latvian", "Name": "Līgo diena" },
+        { "Language": "English", "Name": "Midsummer Eve" },
+        { "Language": "French", "Name": "Veille de la Saint-Jean" },
+        { "Language": "Spanish", "Name": "Víspera del solsticio de verano" },
+        { "Language": "German", "Name": "Mittsommerabend" },
+        { "Language": "Italian", "Name": "Vigilia della festa di mezza estate" }
       ],
       "Tags": []
     },
@@ -111,10 +128,12 @@
       "RuleDate": "6-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Jāņi"
-        }
+        { "Language": "Latvian", "Name": "Jāņi" },
+        { "Language": "English", "Name": "St. John's Day" },
+        { "Language": "French", "Name": "Saint-Jean" },
+        { "Language": "Spanish", "Name": "San Juan" },
+        { "Language": "German", "Name": "Johannistag" },
+        { "Language": "Italian", "Name": "San Giovanni" }
       ],
       "Tags": []
     },
@@ -124,10 +143,12 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Latvijas Republikas proklamēšanas diena"
-        }
+        { "Language": "Latvian", "Name": "Latvijas Republikas proklamēšanas diena" },
+        { "Language": "English", "Name": "Proclamation Day" },
+        { "Language": "French", "Name": "Proclamation de la République" },
+        { "Language": "Spanish", "Name": "Proclamación de la República" },
+        { "Language": "German", "Name": "Tag der Ausrufung der Republik" },
+        { "Language": "Italian", "Name": "Proclamazione della Repubblica" }
       ],
       "Tags": [
         "moved to Monday from a weekend"
@@ -138,10 +159,12 @@
       "RuleDate": "12-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Ziemassvētku vakars"
-        }
+        { "Language": "Latvian", "Name": "Ziemassvētku vakars" },
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": []
     },
@@ -150,10 +173,12 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Ziemassvētki"
-        }
+        { "Language": "Latvian", "Name": "Ziemassvētki" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -162,10 +187,12 @@
       "RuleDate": "12-26",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Otrie Ziemassvētki"
-        }
+        { "Language": "Latvian", "Name": "Otrie Ziemassvētki" },
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     },
@@ -174,12 +201,79 @@
       "RuleDate": "12-31",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Latvian",
-          "Name": "Vecgada diena"
-        }
+        { "Language": "Latvian", "Name": "Vecgada diena" },
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Whit Sunday",
+      "RuleDate": "([EASTER]) + 49",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
+      ],
+      "Tags": []
+    },
+    {
+      "Name": "Ice Hockey Bronze Medal Day",
+      "RuleDate": "5-29",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Ice Hockey Bronze Medal Day" },
+        { "Language": "French", "Name": "Jour de la médaille de bronze de hockey sur glace" },
+        { "Language": "Spanish", "Name": "Día de la medalla de bronce de hockey sobre hielo" },
+        { "Language": "German", "Name": "Tag der Eishockey-Bronzemedaille" },
+        { "Language": "Italian", "Name": "Giorno della medaglia di bronzo di hockey su ghiaccio" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Song and Dance Festival closing day",
+      "RuleDate": "7-9",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Song and Dance Festival closing day" },
+        { "Language": "French", "Name": "Clôture du festival de chant et de danse" },
+        { "Language": "Spanish", "Name": "Clausura del festival de canto y danza" },
+        { "Language": "German", "Name": "Abschluss des Lieder- und Tanzfestes" },
+        { "Language": "Italian", "Name": "Chiusura del festival del canto e della danza" }
+      ],
+      "Tags": [
+        "every five years, date set by the government"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Visit of Pope Francis",
+      "RuleDate": "9-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Visit of Pope Francis" },
+        { "Language": "French", "Name": "Visite du pape François" },
+        { "Language": "Spanish", "Name": "Visita del papa Francisco" },
+        { "Language": "German", "Name": "Besuch von Papst Franziskus" },
+        { "Language": "Italian", "Name": "Visita di papa Francesco" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2018,
+      "YearEnd": 2018
     }
   ]
 }

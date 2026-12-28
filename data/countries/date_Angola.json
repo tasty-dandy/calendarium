@@ -3,6 +3,7 @@
   "Country": "Angola",
   "Culture": "pt-AO",
   "Calendar": "Gregorian",
+  "Url": "https://lex.ao/docs/assembleia-nacional/2018/lei-n-o-11-18-de-28-de-setembro/",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,12 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Ano Novo"
-        }
+        { "Language": "Portuguese", "Name": "Ano Novo" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -22,10 +25,12 @@
       "RuleDate": "2-4",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia do Início da Luta Armada"
-        }
+        { "Language": "Portuguese", "Name": "Dia do Início da Luta Armada" },
+        { "Language": "English", "Name": "Liberation Movement Day" },
+        { "Language": "French", "Name": "Début de la lutte armée de libération nationale" },
+        { "Language": "Spanish", "Name": "Inicio de la lucha armada de liberación nacional" },
+        { "Language": "German", "Name": "Beginn des bewaffneten Befreiungskampfes" },
+        { "Language": "Italian", "Name": "Inizio della lotta armata di liberazione nazionale" }
       ],
       "Tags": []
     },
@@ -34,10 +39,12 @@
       "RuleDate": "([EASTER]) - 47",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Carnaval"
-        }
+        { "Language": "Portuguese", "Name": "Carnaval" },
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Martes de Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
       ],
       "Tags": []
     },
@@ -46,10 +53,12 @@
       "RuleDate": "3-8",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia Internacional da Mulher"
-        }
+        { "Language": "Portuguese", "Name": "Dia Internacional da Mulher" },
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
       ],
       "Tags": []
     },
@@ -58,10 +67,12 @@
       "RuleDate": "3-23",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia da Libertação da África Austral"
-        }
+        { "Language": "Portuguese", "Name": "Dia da Libertação da África Austral" },
+        { "Language": "English", "Name": "Southern Africa Liberation Day" },
+        { "Language": "French", "Name": "Jour de la libération de l'Afrique australe" },
+        { "Language": "Spanish", "Name": "Día de la Liberación del África Austral" },
+        { "Language": "German", "Name": "Tag der Befreiung des südlichen Afrika" },
+        { "Language": "Italian", "Name": "Giorno della liberazione dell'Africa australe" }
       ],
       "Tags": [],
       "YearStart": 2019
@@ -71,10 +82,12 @@
       "RuleDate": "4-4",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia da Paz e Reconciliação"
-        }
+        { "Language": "Portuguese", "Name": "Dia da Paz e Reconciliação" },
+        { "Language": "English", "Name": "Peace Day" },
+        { "Language": "French", "Name": "Jour de la paix" },
+        { "Language": "Spanish", "Name": "Día de la Paz" },
+        { "Language": "German", "Name": "Tag des Friedens" },
+        { "Language": "Italian", "Name": "Giorno della pace" }
       ],
       "Tags": []
     },
@@ -83,10 +96,12 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Sexta-feira Santa"
-        }
+        { "Language": "Portuguese", "Name": "Sexta-feira Santa" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -95,10 +110,12 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia do Trabalhador"
-        }
+        { "Language": "Portuguese", "Name": "Dia do Trabalhador" },
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -107,10 +124,12 @@
       "RuleDate": "9-17",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia do Herói Nacional"
-        }
+        { "Language": "Portuguese", "Name": "Dia do Herói Nacional" },
+        { "Language": "English", "Name": "National Heroes' Day" },
+        { "Language": "French", "Name": "Jour du héros national" },
+        { "Language": "Spanish", "Name": "Día del Héroe Nacional" },
+        { "Language": "German", "Name": "Tag des Nationalhelden" },
+        { "Language": "Italian", "Name": "Giorno dell'eroe nazionale" }
       ],
       "Tags": []
     },
@@ -119,10 +138,12 @@
       "RuleDate": "11-2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia dos Finados"
-        }
+        { "Language": "Portuguese", "Name": "Dia dos Finados" },
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
       ],
       "Tags": []
     },
@@ -131,10 +152,12 @@
       "RuleDate": "11-11",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Dia da Independência"
-        }
+        { "Language": "Portuguese", "Name": "Dia da Independência" },
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -143,10 +166,12 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Portuguese",
-          "Name": "Natal"
-        }
+        { "Language": "Portuguese", "Name": "Natal" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     }

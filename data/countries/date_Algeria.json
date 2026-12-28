@@ -4,12 +4,19 @@
   "Regions": [],
   "Culture": "ar-DZ",
   "Calendar": "Gregorian",
+  "Url": "https://www.joradp.dz/FTP/jo-francais/2023/F2023043.pdf",
   "Periods": [
     {
       "Name": "Eid al Adha",
       "RuleDate": "12-10",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
     },
@@ -17,15 +24,44 @@
       "Name": "Eid al Adha 2nd Day",
       "RuleDate": "12-11",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
+    },
+    {
+      "Name": "Eid al Adha 3rd Day",
+      "RuleDate": "12-12",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Adha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
+      "Tags": [
+        "added by law 23-10"
+      ],
+      "YearStart": 2023
     },
     {
       "Name": "Eid al Fitr",
       "RuleDate": "10-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
     },
@@ -33,15 +69,44 @@
       "Name": "Eid al Fitr 2nd Day",
       "RuleDate": "10-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
+    },
+    {
+      "Name": "Eid al Fitr 3rd Day",
+      "RuleDate": "10-3",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Eid al Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
+      "Tags": [
+        "added by law 23-10"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Hijri New Year",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hijri New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
     },
@@ -49,29 +114,53 @@
       "Name": "Independence Day",
       "RuleDate": "7-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Prophet Mohammed's Birthday",
       "RuleDate": "3-12",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet Mohammed's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
     },
     {
       "Name": "Ashoora",
-      "RuleDate": "1-9",
+      "RuleDate": "1-10",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ashoora" },
+        { "Language": "French", "Name": "Achoura" },
+        { "Language": "Spanish", "Name": "Ashura" },
+        { "Language": "German", "Name": "Aschura" },
+        { "Language": "Italian", "Name": "Ashura" }
+      ],
       "Tags": [],
       "Calendar": "Hijri"
     },
@@ -79,28 +168,54 @@
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Revolution Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day" },
+        { "Language": "French", "Name": "Jour de la Révolution" },
+        { "Language": "Spanish", "Name": "Día de la Revolución" },
+        { "Language": "German", "Name": "Tag der Revolution" },
+        { "Language": "Italian", "Name": "Giorno della rivoluzione" }
+      ],
       "Tags": []
     },
     {
       "Name": "Commemoration Day",
       "RuleDate": "7-19",
-      "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Commemoration Day" },
+        { "Language": "French", "Name": "Jour de commémoration" },
+        { "Language": "Spanish", "Name": "Día de la Conmemoración" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno della commemorazione" }
+      ],
+      "Tags": [
+        "not a legal holiday (law 05-06)"
+      ]
     },
     {
       "Name": "Yennayer",
       "RuleDate": "1-12",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Yennayer" },
+        { "Language": "French", "Name": "Nouvel An amazigh" },
+        { "Language": "Spanish", "Name": "Año Nuevo amazig" },
+        { "Language": "German", "Name": "Amazigh-Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno amazigh" }
+      ],
       "Tags": []
     }
   ]

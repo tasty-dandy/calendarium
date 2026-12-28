@@ -168,7 +168,13 @@ trailing commas are tolerated, as with the original Json.NET loader):
       "RuleObserved": null,
       "RuleDuration": null,
       "Free": false,
-      "Translations": [ { "Language": "French", "Name": "Jeudi gras" } ],
+      "Translations": [
+        { "Language": "English", "Name": "Fat Thursday" },
+        { "Language": "French", "Name": "Jeudi gras" },
+        { "Language": "Spanish", "Name": "Jueves Lardero" },
+        { "Language": "German", "Name": "Fetter Donnerstag" },
+        { "Language": "Italian", "Name": "Giovedì grasso" }
+      ],
       "Tags": [],
       "YearStart": 2014
     }
@@ -179,7 +185,8 @@ trailing commas are tolerated, as with the original Json.NET loader):
 * **Country** – key used to query the engine.
 * **Calendar** – default calendar of the file; can be overridden per period.
 * **Regions** – sub-country rule sets. A region inherits every country-level
-  period, plus its own; `From` additionally copies the periods of another
+  period, plus its own; one of the same `Name` replaces the country-level
+  one. `From` additionally copies the periods of another
   region of the same country (France: regions `57` and `68` copy region `67`).
 * **Periods** – the date rules:
   * **Name** – English name (by convention);
@@ -188,9 +195,15 @@ trailing commas are tolerated, as with the original Json.NET loader):
     from the actual date (e.g. a holiday falling on a weekend);
   * **RuleDuration** – rule computing the end date of a multi-day festivity;
   * **Free** – whether the day is non-worked;
+  * **Optional** – `true` for a free day that employers may choose not to
+    give; when absent, a free day is mandatory;
   * **YearStart** / **YearEnd** – inclusive year bounds of the festivity
     (`YearFrom` is accepted as an alias of `YearStart`);
-  * **Translations**, **Tags**, **Culture** – metadata carried to the events.
+  * **Translations** – the name in English, French, Spanish, German and
+    Italian, and possibly in the language of the country. The five come from
+    `data/names.csv`, where a line with a country gives the official name used
+    there: edit that file, then run `cargo xtask fill-names`;
+  * **Tags**, **Culture** – metadata carried to the events.
 * **Defaults** – comma-separated names of shared `date_<Name>.Default.json`
   configurations whose periods are imported (tagged with the default's name).
 
@@ -291,6 +304,7 @@ Each computed event carries both dates:
 * `event.observed` — the date it is observed (`RuleObserved`), equal to
   `event.date` when no rule applies;
 * `event.free` — whether the festivity grants a non-working day;
+* `event.optional` — whether employers may choose not to give that day;
 * `event.is_shifted()` — `true` when the two differ.
 
 **Rule: the non-working day of a free festivity is its observed date.**
@@ -312,17 +326,23 @@ Concretely:
   events by observed day, including observances shifted in from an adjacent
   year (a 31 December holiday observed the following Monday appears in
   January of the next year);
+* `event.is_mandatory_on(d)`, `identified.mandatory()` and
+  `Calendarium::is_mandatory(d, country, region)` do the same without the
+  optional holidays: in Macao, 20 public holidays are free, and 10 of them
+  bind every employer;
 * weekends themselves are not modelled: `is_free` only reflects
   festivity-driven days off.
 
 ## Data tiers
 
-* `data/countries/` — verified configurations (111 countries — the whole
-  referential). Each was reviewed against its official holiday list, with
-  substitute-day and moving rules encoded (see the per-country git
-  history), and is pinned by a golden snapshot in `tests/golden/`.
-* `data/countries/not_checked/` — staging area for new, not yet verified
-  configurations (currently empty); they load only with
+* `data/countries/` — 110 countries, each compared with an official source,
+  named in the `Url` of its file, and pinned by a golden snapshot in
+  `tests/golden/`. Their official lists are written by hand in
+  `tests/official/<Country>.txt` or `tests/legal_holidays.rs`. Where a list
+  says `# read: search`, the official site refuses automated reading: its text
+  was seen through search results only, and the notes give the doubts left.
+* `data/countries/not_checked/` — the configurations without an official
+  source (currently Equatorial Guinea); they load only with
   `Calendarium::bundled_with_not_checked()` or the CLI flag `--all`.
 
 Dates on the tabular Islamic calendar are tagged in the files: countries
@@ -341,7 +361,12 @@ Every country file is validated by the test suite, in layers:
    week of the actual day, and no dead rule (each period produces its dates
    in every year it applies to; lunar-calendar periods may skip around the
    Gregorian year boundary and are checked over two-year windows).
-3. **Golden snapshots** (`tests/golden/<Country>.csv`, `tests/golden.rs`)
+3. **Official lists** (`tests/official/`, `tests/legal_holidays.rs`) — the
+   days off, region by region, copied from the official sources, with the
+   optional ones.
+4. **Names** (`tests/names.rs`) — every festivity has its name in five
+   languages, and every country its source.
+5. **Golden snapshots** (`tests/golden/<Country>.csv`, `tests/golden.rs`)
    — the business truth. A golden file is the human-reviewed output of a
    country for pinned years; the suite recomputes and compares exactly.
    Code cannot know that Bastille Day is correct: the review of the golden
@@ -356,7 +381,8 @@ cargo xtask update-golden --all-checked   # the whole verified tier
 
 **Promoting a country from `not_checked` to verified:**
 
-1. review and fix its `date_<Country>.json` against official sources;
+1. review and fix its `date_<Country>.json` against official sources and
+   write its official list in `tests/official/`;
 2. move the file from `data/countries/not_checked/` to `data/countries/`;
 3. generate its golden file (`cargo xtask update-golden`) and review every
    line of it — `cargo xtask review-country <Country>` prints the rules next
@@ -370,7 +396,8 @@ one no longer covers next year. A monthly workflow runs it and opens an issue.
 
 ## Differences from the Python version
 
-Computed dates and CLI output are the same. The API follows Rust conventions:
+Computed dates and CLI output are the same, except for the optional holidays
+and the region rule below. The API follows Rust conventions:
 
 | Python | Rust |
 |---|---|
@@ -387,6 +414,9 @@ Computed dates and CLI output are the same. The API follows Rust conventions:
   `bundled_data_path()`.
 * Every error of the CLI is reported as `error: ...` with exit code 2 (some
   were Python tracebacks).
+* A region period replaces the country-level one of the same `Name`; the
+  Python version keeps both, so a national holiday that a region does not give
+  (Victoria Day in New Brunswick) stays free there.
 * `add_configuration` leaves the engine unchanged when the configuration is
   invalid.
 

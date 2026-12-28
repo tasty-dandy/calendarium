@@ -3,6 +3,7 @@
   "Country": "Israel",
   "Culture": "he-IL",
   "Calendar": "Gregorian",
+  "Url": "https://www.gov.il/BlobFolder/policy/calendar_2026/he/calendar_2026.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "7-1",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Rosh Hashanah" },
+        { "Language": "French", "Name": "Roch Hachana" },
+        { "Language": "Spanish", "Name": "Rosh Hashaná" },
+        { "Language": "German", "Name": "Rosch ha-Schana" },
+        { "Language": "Italian", "Name": "Rosh haShanah" }
+      ],
       "Tags": []
     },
     {
@@ -18,7 +25,13 @@
       "RuleDate": "7-2",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Rosh Hashanah 2nd Day" },
+        { "Language": "French", "Name": "Roch Hachana (2e jour)" },
+        { "Language": "Spanish", "Name": "Rosh Hashaná (2.º día)" },
+        { "Language": "German", "Name": "Rosch ha-Schana (2. Tag)" },
+        { "Language": "Italian", "Name": "Rosh haShanah (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -26,7 +39,13 @@
       "RuleDate": "7-10",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Yom Kippur" },
+        { "Language": "French", "Name": "Yom Kippour" },
+        { "Language": "Spanish", "Name": "Yom Kipur" },
+        { "Language": "German", "Name": "Jom Kippur" },
+        { "Language": "Italian", "Name": "Yom Kippur" }
+      ],
       "Tags": []
     },
     {
@@ -34,7 +53,13 @@
       "RuleDate": "7-15",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sukkot" },
+        { "Language": "French", "Name": "Souccot" },
+        { "Language": "Spanish", "Name": "Sucot" },
+        { "Language": "German", "Name": "Sukkot" },
+        { "Language": "Italian", "Name": "Sukkot" }
+      ],
       "Tags": []
     },
     {
@@ -42,7 +67,13 @@
       "RuleDate": "7-22",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Shemini Atzeret - Simchat Torah" },
+        { "Language": "French", "Name": "Chemini Atseret et Sim'hat Torah" },
+        { "Language": "Spanish", "Name": "Sheminí Atzeret y Simjat Torá" },
+        { "Language": "German", "Name": "Schemini Azeret und Simchat Tora" },
+        { "Language": "Italian", "Name": "Shemini Atzeret e Simchat Torah" }
+      ],
       "Tags": []
     },
     {
@@ -50,7 +81,13 @@
       "RuleDate": "1-15",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Passover" },
+        { "Language": "French", "Name": "Pessah" },
+        { "Language": "Spanish", "Name": "Pésaj" },
+        { "Language": "German", "Name": "Pessach" },
+        { "Language": "Italian", "Name": "Pesach" }
+      ],
       "Tags": []
     },
     {
@@ -58,7 +95,13 @@
       "RuleDate": "1-21",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Seventh Day of Passover" },
+        { "Language": "French", "Name": "Septième jour de Pessah" },
+        { "Language": "Spanish", "Name": "Séptimo día de Pésaj" },
+        { "Language": "German", "Name": "Siebter Tag von Pessach" },
+        { "Language": "Italian", "Name": "Settimo giorno di Pesach" }
+      ],
       "Tags": []
     },
     {
@@ -67,7 +110,13 @@
       "RuleObserved": "? FRIDAY : - 1 ; ? SATURDAY : - 2 ; ? MONDAY : + 1",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": [
         "5 Iyar; advanced from Fri/Sat, postponed from Monday"
       ]
@@ -77,8 +126,74 @@
       "RuleDate": "3-6",
       "Free": true,
       "Calendar": "Hebrew",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Shavuot" },
+        { "Language": "French", "Name": "Chavouot" },
+        { "Language": "Spanish", "Name": "Shavuot" },
+        { "Language": "German", "Name": "Schawuot" },
+        { "Language": "Italian", "Name": "Shavuot" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Knesset Election Day",
+      "RuleDate": "3-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Knesset Election Day" },
+        { "Language": "French", "Name": "Élections à la Knesset" },
+        { "Language": "Spanish", "Name": "Elecciones a la Knéset" },
+        { "Language": "German", "Name": "Wahl zur Knesset" },
+        { "Language": "Italian", "Name": "Elezioni della Knesset" }
+      ],
+      "Tags": [],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Knesset Election Day",
+      "RuleDate": "3-23",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Knesset Election Day" },
+        { "Language": "French", "Name": "Élections à la Knesset" },
+        { "Language": "Spanish", "Name": "Elecciones a la Knéset" },
+        { "Language": "German", "Name": "Wahl zur Knesset" },
+        { "Language": "Italian", "Name": "Elezioni della Knesset" }
+      ],
+      "Tags": [],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Knesset Election Day",
+      "RuleDate": "11-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Knesset Election Day" },
+        { "Language": "French", "Name": "Élections à la Knesset" },
+        { "Language": "Spanish", "Name": "Elecciones a la Knéset" },
+        { "Language": "German", "Name": "Wahl zur Knesset" },
+        { "Language": "Italian", "Name": "Elezioni della Knesset" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Knesset Election Day",
+      "RuleDate": "10-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Knesset Election Day" },
+        { "Language": "French", "Name": "Élections à la Knesset" },
+        { "Language": "Spanish", "Name": "Elecciones a la Knéset" },
+        { "Language": "German", "Name": "Wahl zur Knesset" },
+        { "Language": "Italian", "Name": "Elezioni della Knesset" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

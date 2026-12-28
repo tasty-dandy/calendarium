@@ -3,6 +3,7 @@
   "Country": "Uruguay",
   "Culture": "es-UY",
   "Calendar": "Gregorian",
+  "Url": "https://www.impo.com.uy/bases/decretos-ley/14977-1979",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": [
         "feriado no laborable pago"
@@ -23,11 +25,13 @@
       "Name": "Epiphany",
       "RuleDate": "1-6",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Niños"
-        }
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Día de los Niños" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
       ],
       "Tags": []
     },
@@ -35,11 +39,13 @@
       "Name": "Carnival Monday",
       "RuleDate": "([EASTER]) - 48",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
       ],
       "Tags": []
     },
@@ -47,11 +53,55 @@
       "Name": "Carnival Tuesday",
       "RuleDate": "([EASTER]) - 47",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
+      ],
+      "Tags": []
+    },
+    {
+      "Name": "Tourism Week Monday",
+      "RuleDate": "([EASTER]) - 6",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Tourism Week Monday" },
+        { "Language": "French", "Name": "Lundi de la semaine du tourisme" },
+        { "Language": "Spanish", "Name": "Lunes de la Semana de Turismo" },
+        { "Language": "German", "Name": "Montag der Tourismuswoche" },
+        { "Language": "Italian", "Name": "Lunedì della settimana del turismo" }
+      ],
+      "Tags": []
+    },
+    {
+      "Name": "Tourism Week Tuesday",
+      "RuleDate": "([EASTER]) - 5",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Tourism Week Tuesday" },
+        { "Language": "French", "Name": "Mardi de la semaine du tourisme" },
+        { "Language": "Spanish", "Name": "Martes de la Semana de Turismo" },
+        { "Language": "German", "Name": "Dienstag der Tourismuswoche" },
+        { "Language": "Italian", "Name": "Martedì della settimana del turismo" }
+      ],
+      "Tags": []
+    },
+    {
+      "Name": "Tourism Week Wednesday",
+      "RuleDate": "([EASTER]) - 4",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Tourism Week Wednesday" },
+        { "Language": "French", "Name": "Mercredi de la semaine du tourisme" },
+        { "Language": "Spanish", "Name": "Miércoles de la Semana de Turismo" },
+        { "Language": "German", "Name": "Mittwoch der Tourismuswoche" },
+        { "Language": "Italian", "Name": "Mercoledì della settimana del turismo" }
       ],
       "Tags": []
     },
@@ -59,11 +109,13 @@
       "Name": "Tourism Week Thursday",
       "RuleDate": "([EASTER]) - 3",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Semana de Turismo"
-        }
+        { "Language": "English", "Name": "Tourism Week Thursday" },
+        { "Language": "French", "Name": "Jeudi de la semaine du tourisme" },
+        { "Language": "Spanish", "Name": "Jueves de la Semana de Turismo" },
+        { "Language": "German", "Name": "Donnerstag der Tourismuswoche" },
+        { "Language": "Italian", "Name": "Giovedì della settimana del turismo" }
       ],
       "Tags": []
     },
@@ -71,24 +123,28 @@
       "Name": "Tourism Week Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Semana de Turismo"
-        }
+        { "Language": "English", "Name": "Tourism Week Friday" },
+        { "Language": "French", "Name": "Vendredi de la semaine du tourisme" },
+        { "Language": "Spanish", "Name": "Viernes de la Semana de Turismo" },
+        { "Language": "German", "Name": "Freitag der Tourismuswoche" },
+        { "Language": "Italian", "Name": "Venerdì della settimana del turismo" }
       ],
       "Tags": []
     },
     {
       "Name": "Landing of the 33 Patriots",
       "RuleDate": "4-19",
-      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Desembarco de los 33 Orientales"
-        }
+        { "Language": "English", "Name": "Landing of the 33 Patriots" },
+        { "Language": "French", "Name": "Débarquement des 33 Orientaux" },
+        { "Language": "Spanish", "Name": "Desembarco de los 33 Orientales" },
+        { "Language": "German", "Name": "Landung der 33 Orientales" },
+        { "Language": "Italian", "Name": "Sbarco dei 33 Orientali" }
       ],
       "Tags": [
         "trasladable"
@@ -99,10 +155,11 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Trabajadores"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día de los Trabajadores" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": [
         "feriado no laborable pago"
@@ -111,13 +168,15 @@
     {
       "Name": "Battle of Las Piedras",
       "RuleDate": "5-18",
-      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Batalla de Las Piedras"
-        }
+        { "Language": "English", "Name": "Battle of Las Piedras" },
+        { "Language": "French", "Name": "Bataille de Las Piedras" },
+        { "Language": "Spanish", "Name": "Batalla de Las Piedras" },
+        { "Language": "German", "Name": "Schlacht von Las Piedras" },
+        { "Language": "Italian", "Name": "Battaglia di Las Piedras" }
       ],
       "Tags": [
         "trasladable"
@@ -127,11 +186,13 @@
       "Name": "Artigas' Birthday",
       "RuleDate": "6-19",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Natalicio de Artigas"
-        }
+        { "Language": "English", "Name": "Artigas' Birthday" },
+        { "Language": "French", "Name": "Anniversaire de José Artigas" },
+        { "Language": "Spanish", "Name": "Natalicio de Artigas" },
+        { "Language": "German", "Name": "Geburtstag von José Artigas" },
+        { "Language": "Italian", "Name": "Anniversario della nascita di José Artigas" }
       ],
       "Tags": []
     },
@@ -140,10 +201,11 @@
       "RuleDate": "7-18",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Jura de la Constitución"
-        }
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Jura de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
       ],
       "Tags": [
         "feriado no laborable pago"
@@ -154,10 +216,11 @@
       "RuleDate": "8-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Declaratoria de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Declaratoria de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": [
         "feriado no laborable pago"
@@ -166,13 +229,15 @@
     {
       "Name": "Race Day",
       "RuleDate": "10-12",
-      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY | SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Raza"
-        }
+        { "Language": "English", "Name": "Race Day" },
+        { "Language": "French", "Name": "Jour de Christophe Colomb" },
+        { "Language": "Spanish", "Name": "Día de la Raza" },
+        { "Language": "German", "Name": "Kolumbustag" },
+        { "Language": "Italian", "Name": "Giorno di Colombo" }
       ],
       "Tags": [
         "trasladable"
@@ -182,11 +247,13 @@
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Difuntos"
-        }
+        { "Language": "English", "Name": "All Souls' Day" },
+        { "Language": "French", "Name": "Jour des Morts" },
+        { "Language": "Spanish", "Name": "Día de los Difuntos" },
+        { "Language": "German", "Name": "Allerseelen" },
+        { "Language": "Italian", "Name": "Commemorazione dei defunti" }
       ],
       "Tags": []
     },
@@ -195,14 +262,134 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": [
         "feriado no laborable pago"
       ]
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2030,
+      "YearEnd": 2030
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2035,
+      "YearEnd": 2035
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2045,
+      "YearEnd": 2045
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "feriado no laborable pago"
+      ],
+      "YearStart": 2050,
+      "YearEnd": 2050
     }
   ]
 }

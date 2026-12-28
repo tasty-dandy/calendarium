@@ -1,7 +1,7 @@
 // Verified against the Bank of Thailand holiday calendar.
-// Not expressible here: the Royal Ploughing Ceremony Day (a government
-// holiday whose date is set each year by the court astrologers) and the
-// extra bridge/substitute days the Cabinet resolves year by year.
+// The Royal Ploughing Ceremony Day (date set each year by the court
+// astrologers) and the extra days the Cabinet resolves year by year are
+// listed only for the years found in an official source.
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Thailand",
@@ -15,7 +15,14 @@
       "RuleDate": "1-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -23,7 +30,14 @@
       "RuleDate": "[MAKHA_BUCHA]",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Makha Bucha" },
+        { "Language": "French", "Name": "Magha Puja" },
+        { "Language": "Spanish", "Name": "Magha Puja" },
+        { "Language": "German", "Name": "Magha Puja" },
+        { "Language": "Italian", "Name": "Magha Puja" }
+      ],
       "Tags": [
         "Thai lunar calendar; gazetted table encoded through 2027"
       ],
@@ -35,34 +49,65 @@
       "RuleDate": "4-6",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Chakri Memorial Day" },
+        { "Language": "French", "Name": "Jour de la dynastie Chakri" },
+        { "Language": "Spanish", "Name": "Día de la dinastía Chakri" },
+        { "Language": "German", "Name": "Chakri-Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno della dinastia Chakri" }
+      ],
       "Tags": []
     },
     {
       "Name": "Songkran Festival",
       "RuleDate": "4-13",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 3",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Songkran Festival" },
+        { "Language": "French", "Name": "Songkran, Nouvel An thaï" },
+        { "Language": "Spanish", "Name": "Songkran, Año Nuevo tailandés" },
+        { "Language": "German", "Name": "Songkran, thailändisches Neujahr" },
+        { "Language": "Italian", "Name": "Songkran, Capodanno thailandese" }
+      ],
       "Tags": [
-        "weekend substitute days are set by annual Cabinet resolution; not encoded"
+        "one substitute day when it falls on a weekend"
       ]
     },
     {
       "Name": "Songkran Festival 2nd Day",
       "RuleDate": "4-14",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Songkran Festival 2nd Day" },
+        { "Language": "French", "Name": "Songkran, Nouvel An thaï (2e jour)" },
+        { "Language": "Spanish", "Name": "Songkran, Año Nuevo tailandés (2.º día)" },
+        { "Language": "German", "Name": "Songkran, thailändisches Neujahr (2. Tag)" },
+        { "Language": "Italian", "Name": "Songkran, Capodanno thailandese (2º giorno)" }
+      ],
       "Tags": [
-        "weekend substitute days are set by annual Cabinet resolution; not encoded"
+        "one substitute day when it falls on a weekend"
       ]
     },
     {
       "Name": "Songkran Festival 3rd Day",
       "RuleDate": "4-15",
+      "RuleObserved": "? SATURDAY : + 2 ; ? SUNDAY : + 1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Songkran Festival 3rd Day" },
+        { "Language": "French", "Name": "Songkran, Nouvel An thaï (3e jour)" },
+        { "Language": "Spanish", "Name": "Songkran, Año Nuevo tailandés (3.º día)" },
+        { "Language": "German", "Name": "Songkran, thailändisches Neujahr (3. Tag)" },
+        { "Language": "Italian", "Name": "Songkran, Capodanno thailandese (3º giorno)" }
+      ],
       "Tags": [
-        "weekend substitute days are set by annual Cabinet resolution; not encoded"
+        "one substitute day when it falls on a weekend"
       ]
     },
     {
@@ -70,7 +115,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": [
         "private sector; not a government holiday"
       ]
@@ -80,18 +131,68 @@
       "RuleDate": "5-4",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Coronation Day" },
+        { "Language": "French", "Name": "Jour du couronnement" },
+        { "Language": "Spanish", "Name": "Día de la Coronación" },
+        { "Language": "German", "Name": "Krönungstag" },
+        { "Language": "Italian", "Name": "Giorno dell'incoronazione" }
+      ],
       "Tags": [
         "King Rama X, since 2019"
       ],
       "YearStart": 2019
     },
     {
+      "Name": "Royal Ploughing Ceremony Day",
+      "RuleDate": "5-9",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Royal Ploughing Ceremony Day" },
+        { "Language": "French", "Name": "Cérémonie royale du labour" },
+        { "Language": "Spanish", "Name": "Ceremonia Real de la Labranza" },
+        { "Language": "German", "Name": "Königliche Pflugzeremonie" },
+        { "Language": "Italian", "Name": "Cerimonia reale dell'aratura" }
+      ],
+      "Tags": [
+        "not a bank holiday; date set each year"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Royal Ploughing Ceremony Day",
+      "RuleDate": "5-13",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Royal Ploughing Ceremony Day" },
+        { "Language": "French", "Name": "Cérémonie royale du labour" },
+        { "Language": "Spanish", "Name": "Ceremonia Real de la Labranza" },
+        { "Language": "German", "Name": "Königliche Pflugzeremonie" },
+        { "Language": "Italian", "Name": "Cerimonia reale dell'aratura" }
+      ],
+      "Tags": [
+        "not a bank holiday; date set each year"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
       "Name": "Visakha Bucha",
       "RuleDate": "[VISAKHA_BUCHA]",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Visakha Bucha" },
+        { "Language": "French", "Name": "Vesak, naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Vesak, nacimiento de Buda" },
+        { "Language": "German", "Name": "Vesakh, Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Vesak, nascita di Buddha" }
+      ],
       "Tags": [
         "Thai lunar calendar; gazetted table encoded through 2027"
       ],
@@ -103,16 +204,30 @@
       "RuleDate": "6-3",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Queen Suthida's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de la reine Suthida" },
+        { "Language": "Spanish", "Name": "Cumpleaños de la reina Suthida" },
+        { "Language": "German", "Name": "Geburtstag von Königin Suthida" },
+        { "Language": "Italian", "Name": "Compleanno della regina Suthida" }
+      ],
       "Tags": [],
       "YearStart": 2019
     },
     {
       "Name": "Asarnha Bucha",
       "RuleDate": "[ASARNHA_BUCHA]",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Asarnha Bucha" },
+        { "Language": "French", "Name": "Asalha Puja" },
+        { "Language": "Spanish", "Name": "Asalha Puja" },
+        { "Language": "German", "Name": "Asalha Puja" },
+        { "Language": "Italian", "Name": "Asalha Puja" }
+      ],
       "Tags": [
         "Thai lunar calendar; gazetted table encoded through 2027"
       ],
@@ -124,7 +239,14 @@
       "RuleDate": "([ASARNHA_BUCHA]) + 1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Khao Phansa" },
+        { "Language": "French", "Name": "Début du carême bouddhique" },
+        { "Language": "Spanish", "Name": "Inicio de la Cuaresma budista" },
+        { "Language": "German", "Name": "Beginn der buddhistischen Fastenzeit" },
+        { "Language": "Italian", "Name": "Inizio della Quaresima buddista" }
+      ],
       "Tags": [
         "government offices only; not a private-sector holiday"
       ],
@@ -136,7 +258,14 @@
       "RuleDate": "7-28",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "King Vajiralongkorn's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du roi Vajiralongkorn" },
+        { "Language": "Spanish", "Name": "Cumpleaños del rey Vajiralongkorn" },
+        { "Language": "German", "Name": "Geburtstag von König Vajiralongkorn" },
+        { "Language": "Italian", "Name": "Compleanno del re Vajiralongkorn" }
+      ],
       "Tags": [],
       "YearStart": 2017
     },
@@ -145,7 +274,14 @@
       "RuleDate": "8-12",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Queen Mother Sirikit's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de la reine mère Sirikit" },
+        { "Language": "Spanish", "Name": "Cumpleaños de la reina madre Sirikit" },
+        { "Language": "German", "Name": "Geburtstag von Königinmutter Sirikit" },
+        { "Language": "Italian", "Name": "Compleanno della regina madre Sirikit" }
+      ],
       "Tags": [
         "Mother's Day"
       ]
@@ -155,7 +291,14 @@
       "RuleDate": "10-13",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Navamindra Maharaj Day" },
+        { "Language": "French", "Name": "Mort du roi Bhumibol" },
+        { "Language": "Spanish", "Name": "Muerte del rey Bhumibol" },
+        { "Language": "German", "Name": "Todestag von König Bhumibol" },
+        { "Language": "Italian", "Name": "Morte del re Bhumibol" }
+      ],
       "Tags": [
         "King Bhumibol Memorial Day"
       ],
@@ -166,7 +309,14 @@
       "RuleDate": "10-23",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Chulalongkorn Day" },
+        { "Language": "French", "Name": "Jour de Chulalongkorn" },
+        { "Language": "Spanish", "Name": "Día de Chulalongkorn" },
+        { "Language": "German", "Name": "Chulalongkorn-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Chulalongkorn" }
+      ],
       "Tags": []
     },
     {
@@ -174,7 +324,14 @@
       "RuleDate": "12-5",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "King Bhumibol's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du roi Bhumibol" },
+        { "Language": "Spanish", "Name": "Cumpleaños del rey Bhumibol" },
+        { "Language": "German", "Name": "Geburtstag von König Bhumibol" },
+        { "Language": "Italian", "Name": "Compleanno del re Bhumibol" }
+      ],
       "Tags": [
         "National Day and Father's Day"
       ]
@@ -184,18 +341,138 @@
       "RuleDate": "12-10",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
+      "Tags": [],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "New Year's Eve",
+      "RuleDate": "12-31",
+      "RuleObserved": "? SUNDAY : << FRIDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
       "Tags": [
-        "cascading year-end substitutes may be adjusted by Cabinet"
-      ]
+        "substitute day brought forward by the Cabinet"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "New Year's Eve",
+      "RuleDate": "12-31",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : + 2",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
+      ],
+      "Tags": [],
+      "YearStart": 2024
+    },
+    {
+      "Name": "Additional Special Holiday",
+      "RuleDate": "6-2",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional Special Holiday" },
+        { "Language": "French", "Name": "Jour férié exceptionnel" },
+        { "Language": "Spanish", "Name": "Feriado especial adicional" },
+        { "Language": "German", "Name": "Zusätzlicher Sonderfeiertag" },
+        { "Language": "Italian", "Name": "Festività speciale aggiuntiva" }
+      ],
+      "Tags": [
+        "Cabinet resolution, one-off"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Additional Special Holiday",
+      "RuleDate": "8-11",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional Special Holiday" },
+        { "Language": "French", "Name": "Jour férié exceptionnel" },
+        { "Language": "Spanish", "Name": "Feriado especial adicional" },
+        { "Language": "German", "Name": "Zusätzlicher Sonderfeiertag" },
+        { "Language": "Italian", "Name": "Festività speciale aggiuntiva" }
+      ],
+      "Tags": [
+        "Cabinet resolution, one-off"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Additional Special Holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Additional Special Holiday" },
+        { "Language": "French", "Name": "Jour férié exceptionnel" },
+        { "Language": "Spanish", "Name": "Feriado especial adicional" },
+        { "Language": "German", "Name": "Zusätzlicher Sonderfeiertag" },
+        { "Language": "Italian", "Name": "Festività speciale aggiuntiva" }
+      ],
+      "Tags": [
+        "Cabinet resolution, one-off"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Royal Cremation of Queen Sirikit",
+      "RuleDate": "12-16",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Royal Cremation of Queen Sirikit" },
+        { "Language": "French", "Name": "Crémation royale de la reine Sirikit" },
+        { "Language": "Spanish", "Name": "Cremación real de la reina Sirikit" },
+        { "Language": "German", "Name": "Königliche Einäscherung von Königin Sirikit" },
+        { "Language": "Italian", "Name": "Cremazione reale della regina Sirikit" }
+      ],
+      "Tags": [
+        "Cabinet resolution, one-off"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

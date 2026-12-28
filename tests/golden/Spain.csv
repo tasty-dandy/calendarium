@@ -5,31 +5,108 @@
 date;name;observed;free;regions
 2024-01-01;New Year's Day;2024-01-01;true;
 2024-01-06;Epiphany;2024-01-06;true;
+2024-02-13;Carnival Tuesday;2024-02-13;true;EX
+2024-02-28;Day of Andalusia;2024-02-28;true;AN
+2024-03-01;Day of the Balearic Islands;2024-03-01;true;IB
+2024-03-19;St. Joseph's Day;2024-03-19;true;MC|VC
+2024-03-28;Holy Thursday;2024-03-28;true;AN|AR|AS|CB|CE|CL|CM|CN|EX|GA|IB|MC|MD|ML|NC|PV|RI
 2024-03-29;Good Friday;2024-03-29;true;
+2024-04-01;Easter Monday;2024-04-01;true;CB|CT|IB|NC|PV|RI|VC
+2024-04-23;Day of Aragon;2024-04-23;true;AR
+2024-04-23;Day of Castile and León;2024-04-23;true;CL
 2024-05-01;Labour Day;2024-05-01;true;
+2024-05-02;Day of the Community of Madrid;2024-05-02;true;MD
+2024-05-17;Galician Literature Day;2024-05-17;true;GA
+2024-05-30;Corpus Christi;2024-05-30;true;CM
+2024-05-30;Day of the Canary Islands;2024-05-30;true;CN
+2024-05-31;Day of Castile-La Mancha;2024-05-31;true;CM
+2024-06-09;Day of La Rioja;2024-06-10;true;RI
+2024-06-17;Eid al-Adha;2024-06-17;true;CE|ML
+2024-06-24;St. John's Day;2024-06-24;true;CT|VC
+2024-07-25;St. James's Day;2024-07-25;true;CB|GA|MD|NC|PV
+2024-08-05;Our Lady of Africa;2024-08-05;true;CE
 2024-08-15;Assumption;2024-08-15;true;
+2024-09-08;Day of Asturias;2024-09-09;true;AS
+2024-09-11;National Day of Catalonia;2024-09-11;true;CT
+2024-10-09;Day of the Valencian Community;2024-10-09;true;VC
 2024-10-12;National Day;2024-10-12;true;
 2024-11-01;All Saints' Day;2024-11-01;true;
 2024-12-06;Constitution Day;2024-12-06;true;
 2024-12-08;Immaculate Conception;2024-12-08;true;
+2024-12-08;Immaculate Conception;2024-12-09;true;AN|AR|AS|CL|EX|MC|ML
 2024-12-25;Christmas Day;2024-12-25;true;
+2024-12-26;St. Stephen's Day;2024-12-26;true;CT
 2025-01-01;New Year's Day;2025-01-01;true;
 2025-01-06;Epiphany;2025-01-06;true;
+2025-02-28;Day of Andalusia;2025-02-28;true;AN
+2025-03-01;Day of the Balearic Islands;2025-03-01;true;IB
+2025-03-19;St. Joseph's Day;2025-03-19;true;MC|VC
+2025-03-31;Eid al-Fitr;2025-03-31;true;ML
+2025-04-17;Holy Thursday;2025-04-17;true;AN|AR|AS|CB|CE|CL|CM|CN|EX|GA|IB|MC|MD|ML|NC|PV|RI
 2025-04-18;Good Friday;2025-04-18;true;
+2025-04-21;Easter Monday;2025-04-21;true;CT|NC|PV|RI|VC
+2025-04-23;Day of Aragon;2025-04-23;true;AR
+2025-04-23;Day of Castile and León;2025-04-23;true;CL
 2025-05-01;Labour Day;2025-05-01;true;
+2025-05-02;Day of the Community of Madrid;2025-05-02;true;MD
+2025-05-17;Galician Literature Day;2025-05-17;true;GA
+2025-05-30;Day of the Canary Islands;2025-05-30;true;CN
+2025-05-31;Day of Castile-La Mancha;2025-05-31;true;CM
+2025-06-06;Eid al-Adha;2025-06-06;true;CE|ML
+2025-06-09;Day of La Rioja;2025-06-09;true;RI
+2025-06-09;Day of the Region of Murcia;2025-06-09;true;MC
+2025-06-19;Corpus Christi;2025-06-19;true;CM
+2025-06-24;St. John's Day;2025-06-24;true;CT|VC
+2025-07-25;St. James's Day;2025-07-25;true;GA|MD|NC|PV
+2025-07-28;Day of the Institutions of Cantabria;2025-07-28;true;CB
+2025-08-05;Our Lady of Africa;2025-08-05;true;CE
 2025-08-15;Assumption;2025-08-15;true;
+2025-09-08;Day of Asturias;2025-09-08;true;AS
+2025-09-08;Day of Extremadura;2025-09-08;true;EX
+2025-09-11;National Day of Catalonia;2025-09-11;true;CT
+2025-09-15;Our Lady of Bien Aparecida;2025-09-15;true;CB
+2025-10-09;Day of the Valencian Community;2025-10-09;true;VC
 2025-10-12;National Day;2025-10-12;true;
+2025-10-12;National Day;2025-10-13;true;AN|AR|AS|CL|EX
 2025-11-01;All Saints' Day;2025-11-01;true;
 2025-12-06;Constitution Day;2025-12-06;true;
 2025-12-08;Immaculate Conception;2025-12-08;true;
 2025-12-25;Christmas Day;2025-12-25;true;
+2025-12-26;St. Stephen's Day;2025-12-26;true;CT|IB
 2026-01-01;New Year's Day;2026-01-01;true;
 2026-01-06;Epiphany;2026-01-06;true;
+2026-02-28;Day of Andalusia;2026-02-28;true;AN
+2026-03-01;Day of the Balearic Islands;2026-03-02;true;IB
+2026-03-19;St. Joseph's Day;2026-03-19;true;GA|MC|NC|PV|VC
+2026-03-20;Eid al-Fitr;2026-03-20;true;ML
+2026-04-02;Holy Thursday;2026-04-02;true;AN|AR|AS|CB|CE|CL|CM|CN|EX|GA|IB|MC|MD|ML|NC|PV|RI
 2026-04-03;Good Friday;2026-04-03;true;
+2026-04-06;Easter Monday;2026-04-06;true;CM|CT|IB|NC|PV|RI|VC
+2026-04-23;Day of Aragon;2026-04-23;true;AR
+2026-04-23;Day of Castile and León;2026-04-23;true;CL
 2026-05-01;Labour Day;2026-05-01;true;
+2026-05-02;Day of the Community of Madrid;2026-05-02;true;MD
+2026-05-27;Eid al-Adha;2026-05-27;true;CE|ML
+2026-05-30;Day of the Canary Islands;2026-05-30;true;CN
+2026-06-04;Corpus Christi;2026-06-04;true;CM
+2026-06-09;Day of La Rioja;2026-06-09;true;RI
+2026-06-09;Day of the Region of Murcia;2026-06-09;true;MC
+2026-06-24;St. John's Day;2026-06-24;true;CT|GA|VC
+2026-07-25;St. James's Day;2026-07-25;true;GA|PV
+2026-07-28;Day of the Institutions of Cantabria;2026-07-28;true;CB
+2026-08-05;Our Lady of Africa;2026-08-05;true;CE
 2026-08-15;Assumption;2026-08-15;true;
+2026-09-02;Day of Ceuta;2026-09-02;true;CE
+2026-09-08;Day of Asturias;2026-09-08;true;AS
+2026-09-08;Day of Extremadura;2026-09-08;true;EX
+2026-09-11;National Day of Catalonia;2026-09-11;true;CT
+2026-09-15;Our Lady of Bien Aparecida;2026-09-15;true;CB
+2026-10-09;Day of the Valencian Community;2026-10-09;true;VC
 2026-10-12;National Day;2026-10-12;true;
 2026-11-01;All Saints' Day;2026-11-01;true;
+2026-11-01;All Saints' Day;2026-11-02;true;AN|AR|AS|CL|CM|CN|EX|MD|NC
 2026-12-06;Constitution Day;2026-12-06;true;
+2026-12-06;Constitution Day;2026-12-07;true;AN|AR|AS|CB|CL|EX|MC|MD|ML|RI
 2026-12-08;Immaculate Conception;2026-12-08;true;
 2026-12-25;Christmas Day;2026-12-25;true;
+2026-12-26;St. Stephen's Day;2026-12-26;true;CT|IB

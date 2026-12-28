@@ -1,0 +1,11 @@
+# source: https://adilet.zan.kz/rus/docs/Z010000267_ (Law of 13 December 2001 No. 267 on holidays, articles 2, 3 and 5, current and earlier versions)
+# read: direct
+# note: 7 January and the first day of Kurban Ait are days off under article 84 of the Labour Code and are not moved (egov.kz, seen through search).
+# note: article 5: a holiday falling on a weekend gives the next working day after the holiday. 2025, 2026 and 2027 agree with the Labour Ministry calendars (2027: https://www.gov.kz/org/enbek/documents/details/1119065?lang=ru, seen through search); 2021 and 2022 are derived from the law.
+# note: Constitution Day moved from 30 August to 15 March on 1 July 2026, so 2026 has none.
+# note: weekend days exchanged by the ministry to make bridges (for instance 3 July and 11 December 2027) are not counted.
+2021: 01-01 01-04 01-07 03-08 03-22 03-23 03-24 05-03 05-07 05-10 07-06 ~07-20 08-30 12-01 12-16 12-17
+2022: 01-03 01-04 01-07 03-08 03-21 03-22 03-23 05-02 05-09 05-10 07-06 ~07-09 08-30 10-25 12-16
+2025: 01-01 01-02 01-07 03-10 03-21 03-24 03-25 05-01 05-07 05-09 ~06-06 07-07 09-01 10-27 12-16
+2026: 01-01 01-02 01-07 03-09 03-23 03-24 03-25 05-01 05-07 05-11 ~05-27 07-06 10-26 12-16
+2027: 01-01 01-04 01-07 03-08 03-15 03-22 03-23 03-24 05-03 05-07 05-10 ~05-16 07-06 10-25 12-16

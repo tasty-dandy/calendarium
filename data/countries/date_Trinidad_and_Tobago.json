@@ -3,6 +3,7 @@
   "Country": "Trinidad_and_Tobago",
   "Culture": "en-TT",
   "Calendar": "Gregorian",
+  "Url": "https://laws.gov.tt/ttdll-web2/revision/download/78757?type=act",
   "Regions": [],
   "Periods": [
     {
@@ -10,14 +11,26 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Carnival Monday",
       "RuleDate": "([EASTER]) - 48",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Lunes de Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
+      ],
       "Tags": [
         "customary, not a statutory holiday"
       ]
@@ -26,7 +39,13 @@
       "Name": "Carnival Tuesday",
       "RuleDate": "([EASTER]) - 47",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Martes de Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
+      ],
       "Tags": [
         "customary, not a statutory holiday"
       ]
@@ -36,21 +55,175 @@
       "RuleDate": "3-30",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [],
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [
+        "Monday is Eid-ul-Fitr: next day off, section 3(2)"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [],
+      "YearStart": 2026,
+      "YearEnd": 2028
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? FRIDAY : + 1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [
+        "same day as Good Friday: next day off, section 3(2)"
+      ],
+      "YearStart": 2029,
+      "YearEnd": 2029
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [],
+      "YearStart": 2030,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? FRIDAY : + 1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [
+        "same day as Good Friday: next day off, section 3(2)"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [],
+      "YearStart": 2041,
+      "YearEnd": 2042
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? MONDAY : + 1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [
+        "same day as Easter Monday: next day off, section 3(2)"
+      ],
+      "YearStart": 2043,
+      "YearEnd": 2043
+    },
+    {
+      "Name": "Spiritual Baptist Liberation Day",
+      "RuleDate": "3-30",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spiritual Baptist Liberation Day" },
+        { "Language": "French", "Name": "Libération des baptistes spirituels" },
+        { "Language": "Spanish", "Name": "Liberación de los Bautistas Espirituales" },
+        { "Language": "German", "Name": "Befreiungstag der Spiritual Baptists" },
+        { "Language": "Italian", "Name": "Liberazione dei battisti spirituali" }
+      ],
+      "Tags": [],
+      "YearStart": 2044
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
@@ -58,30 +231,121 @@
       "RuleDate": "5-30",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Indian Arrival Day" },
+        { "Language": "French", "Name": "Jour de l'arrivée des Indiens" },
+        { "Language": "Spanish", "Name": "Día de la Llegada de los Indios" },
+        { "Language": "German", "Name": "Tag der Ankunft der Inder" },
+        { "Language": "Italian", "Name": "Giorno dell'arrivo degli indiani" }
+      ],
       "Tags": []
     },
     {
       "Name": "Corpus Christi",
       "RuleDate": "([EASTER]) + 60",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
+      ],
+      "Tags": [],
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Corpus Christi",
+      "RuleDate": "([EASTER]) + 60",
+      "RuleObserved": "? THURSDAY : + 1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
+      ],
+      "Tags": [
+        "same day as Indian Arrival Day: next day off, section 3(2)"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Corpus Christi",
+      "RuleDate": "([EASTER]) + 60",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
+      ],
+      "Tags": [],
+      "YearStart": 2025
     },
     {
       "Name": "Labour Day",
       "RuleDate": "6-19",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "6-19",
+      "RuleObserved": "? THURSDAY : + 1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "same day as Corpus Christi: next day off, section 3(2)"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "6-19",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearStart": 2026
     },
     {
       "Name": "Emancipation Day",
       "RuleDate": "8-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Emancipation Day" },
+        { "Language": "French", "Name": "Jour de l'émancipation" },
+        { "Language": "Spanish", "Name": "Día de la Emancipación" },
+        { "Language": "German", "Name": "Tag der Emanzipation" },
+        { "Language": "Italian", "Name": "Giorno dell'emancipazione" }
+      ],
       "Tags": []
     },
     {
@@ -89,7 +353,13 @@
       "RuleDate": "8-31",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -97,7 +367,13 @@
       "RuleDate": "9-24",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Republic Day" },
+        { "Language": "French", "Name": "Fête de la République" },
+        { "Language": "Spanish", "Name": "Día de la República" },
+        { "Language": "German", "Name": "Tag der Republik" },
+        { "Language": "Italian", "Name": "Festa della Repubblica" }
+      ],
       "Tags": []
     },
     {
@@ -105,7 +381,13 @@
       "RuleDate": "[DEEPAVALI]",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Divali" },
+        { "Language": "French", "Name": "Divali" },
+        { "Language": "Spanish", "Name": "Diwali" },
+        { "Language": "German", "Name": "Diwali" },
+        { "Language": "Italian", "Name": "Diwali" }
+      ],
       "Tags": [
         "gazetted annually; table encoded through 2027"
       ],
@@ -118,7 +400,13 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid-ul-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "gazetted",
         "tabular Islamic calendar; may differ by one day"
@@ -129,7 +417,13 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -137,7 +431,13 @@
       "RuleDate": "12-26",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     }
   ]

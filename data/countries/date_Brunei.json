@@ -3,6 +3,7 @@
   "Country": "Brunei",
   "Culture": "ms-BN",
   "Calendar": "Gregorian",
+  "Url": "https://www.pmo.gov.bn/04-2025-hari-hari-kelepasan-awam-tahun-2026/",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -19,7 +26,13 @@
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
       "Tags": []
     },
     {
@@ -27,7 +40,13 @@
       "RuleDate": "2-23",
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
     },
     {
@@ -35,7 +54,14 @@
       "RuleDate": "5-31",
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
       "Tags": []
     },
     {
@@ -43,7 +69,13 @@
       "RuleDate": "7-15",
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sultan's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du sultan" },
+        { "Language": "Spanish", "Name": "Cumpleaños del sultán" },
+        { "Language": "German", "Name": "Geburtstag des Sultans" },
+        { "Language": "Italian", "Name": "Compleanno del sultano" }
+      ],
       "Tags": []
     },
     {
@@ -51,7 +83,13 @@
       "RuleDate": "12-25",
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -59,8 +97,15 @@
       "RuleDate": "7-27",
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Isra and Miraj" },
+        { "Language": "French", "Name": "Isra et Miraj" },
+        { "Language": "Spanish", "Name": "Isra y Miraj" },
+        { "Language": "German", "Name": "Isra und Miradsch" },
+        { "Language": "Italian", "Name": "Isra e Miraj" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -71,7 +116,13 @@
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "First Day of Ramadan" },
+        { "Language": "French", "Name": "Premier jour du ramadan" },
+        { "Language": "Spanish", "Name": "Primer día de ramadán" },
+        { "Language": "German", "Name": "Erster Tag des Ramadan" },
+        { "Language": "Italian", "Name": "Primo giorno di ramadan" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -82,7 +133,13 @@
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nuzul Al-Quran" },
+        { "Language": "French", "Name": "Révélation du Coran" },
+        { "Language": "Spanish", "Name": "Revelación del Corán" },
+        { "Language": "German", "Name": "Offenbarung des Korans" },
+        { "Language": "Italian", "Name": "Rivelazione del Corano" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -90,10 +147,16 @@
     {
       "Name": "Hari Raya Aidilfitri",
       "RuleDate": "10-1",
-      "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
+      "RuleObserved": "? (FRIDAY | SUNDAY) : + 1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Aidilfitri" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -101,10 +164,17 @@
     {
       "Name": "Hari Raya Aidilfitri 2nd Day",
       "RuleDate": "10-2",
-      "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
+      "RuleObserved": "? (FRIDAY | SUNDAY | MONDAY) : + 1 ; ? SATURDAY : + 2",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Aidilfitri 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -112,10 +182,17 @@
     {
       "Name": "Hari Raya Aidilfitri 3rd Day",
       "RuleDate": "10-3",
-      "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
+      "RuleObserved": "? (FRIDAY | MONDAY | TUESDAY) : + 1 ; ? (SATURDAY | SUNDAY) : + 2",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Aidilfitri 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -126,7 +203,13 @@
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Aidiladha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -137,7 +220,13 @@
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -148,7 +237,13 @@
       "RuleObserved": "? FRIDAY : >> SATURDAY ; ? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet Muhammad's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]

@@ -20,7 +20,7 @@ function el(tag, properties = {}, ...children) {
 }
 
 const label = (event) =>
-  event.french && event.french !== event.name ? `${event.name} (${event.french})` : event.name;
+  event.french && event.french !== event.name ? `${event.french} (${event.name})` : event.name;
 
 const isoDate = (year, month, day) =>
   `${String(year).padStart(4, "0")}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
@@ -96,7 +96,8 @@ function update() {
   const count = result.free.length;
   const place = countries.get(country).name + (region ? `, région ${region}` : "");
   $("summary").textContent =
-    `${place} : ${count} ${count > 1 ? "jours chômés" : "jour chômé"} en ${year}`;
+    `${place} : ${count} ${count > 1 ? "jours chômés" : "jour chômé"} en ${year}` +
+    (result.optional.length ? `, dont ${result.optional.length} au choix de l'employeur` : "");
   $("unpublished").textContent = unpublishedNote(result.unpublished, year);
   $("unpublished").hidden = result.unpublished.length === 0;
   showMonths(year, result);
@@ -113,8 +114,9 @@ function unpublishedNote(names, year) {
     : `Il manque une fête : ${list}. Sa date officielle pour ${year} n'est pas encore connue ici.`;
 }
 
-function showMonths(year, { events, free }) {
+function showMonths(year, { events, free, optional }) {
   const freeDays = new Set(free);
+  const optionalDays = new Set(optional);
   const names = new Map();
   const add = (day, name) => names.set(day, [...(names.get(day) ?? []), name]);
   for (const event of events) {
@@ -131,7 +133,8 @@ function showMonths(year, { events, free }) {
     for (let day = 1; day <= length; day++) {
       const iso = isoDate(year, month, day);
       const cell = el("td", {}, String(day));
-      if (freeDays.has(iso)) cell.className = "free";
+      if (optionalDays.has(iso)) cell.className = "optional";
+      else if (freeDays.has(iso)) cell.className = "free";
       else if (names.has(iso)) cell.className = "worked";
       if (names.has(iso)) cell.title = names.get(iso).join("\n");
       cells.push(cell);
@@ -155,11 +158,12 @@ function showList(events) {
   $("list").hidden = events.length === 0;
   $("list").tBodies[0].replaceChildren(
     ...events.map((event) => {
-      const name = el("td", {}, event.name);
-      if (event.french && event.french !== event.name) name.append(el("small", {}, event.french));
+      const name = el("td", {}, event.french ?? event.name);
+      if (event.french && event.french !== event.name) name.append(el("small", {}, event.name));
       let status = "non chômé";
       if (event.free) {
         status = event.observed === event.date ? "chômé" : `reporté au ${format(longDate, event.observed)}`;
+        if (event.optional) status += ", au choix de l'employeur";
       }
       return el("tr", {}, el("td", {}, format(longDate, event.date)), name, el("td", {}, status));
     }),
@@ -184,7 +188,8 @@ function updateDay() {
     return;
   }
   const day = `${format(fullDate, date)} (${countries.get(country).name})`;
-  const answer = result.free ? `Oui, jour chômé le ${day}.` : `Non, pas de jour chômé le ${day}.`;
+  let answer = result.free ? `Oui, jour chômé le ${day}` : `Non, pas de jour chômé le ${day}`;
+  answer += result.optional ? ", au choix de l'employeur." : ".";
   const events = result.events.map((event) => {
     let note = "";
     if (event.date !== date) note = `, fête du ${format(longDate, event.date)}`;

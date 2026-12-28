@@ -1,0 +1,9 @@
+# source: https://www.minrzs.gov.rs/srb-lat/drzavni-i-verski-praznici-republike-srbije (labour ministry: state and religious holidays, and the Sunday rule)
+# read: direct
+# note: derived from the law: a state holiday on a Sunday gives the next working day; religious holidays (Christmas, Easter) are not moved.
+# note: 2 May on Easter Sunday (2021, 2027, 2032): Monday is Easter Monday, so the day off is Tuesday 4 May (opinion of the ministry 011-00-530/2020-02, reported by paragraf.rs).
+# note: days for the believers of other religions, and 27 January, 28 June and the like, are not free.
+2021: 01-01 01-02 01-07 02-15 02-16 04-30 05-01 05-02 05-03 05-04 11-11
+2025: 01-01 01-02 01-07 02-15 02-17 04-18 04-20 04-21 05-01 05-02 11-11
+2026: 01-01 01-02 01-07 02-16 02-17 04-10 04-12 04-13 05-01 05-02 11-11
+2027: 01-01 01-02 01-07 02-15 02-16 04-30 05-01 05-02 05-03 05-04 11-11

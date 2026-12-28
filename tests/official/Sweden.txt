@@ -1,0 +1,6 @@
+# source: https://data.riksdagen.se/dokument/sfs-1989-253.html (Lag 1989:253 om allmänna helgdagar)
+# read: direct for the two acts; search for the page of the Work Environment Authority
+# optional: https://www.av.se/arbetsmiljoarbete-och-inspektioner/lagar-och-regler-om-arbetsmiljo/om-arbetstidslagen/ "Vilka dagar som man ska arbeta på och vilka dagar som är "röda" regleras inte i arbetstidslagen [...] det brukar vara reglerat i arbetstidsavtal (kollektivavtal) mellan arbetsgivaren och facket."
+# note: law 1989:253 only lists the public holidays. The Working Hours Act (https://data.riksdagen.se/dokument/sfs-1982-673.html) never mentions them: it gives 36 hours of weekly rest, placed at the weekend "så långt möjligt", and no premium pay. Days off and holiday pay come from collective agreements, hence every day is optional.
+# note: the dates are derived from the rules of the law, not from a published calendar.
+2026: 01-01? 01-06? 04-03? 04-05? 04-06? 05-01? 05-14? 05-24? 06-06? 06-20? 10-31? 12-25? 12-26?

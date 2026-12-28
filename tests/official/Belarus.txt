@@ -1,0 +1,9 @@
+# source: https://pravo.by/document/?guid=3871&p0=P39800157 (decree 157 of 26 March 1998, holidays declared non-working)
+# source: https://mintrud.gov.by/uploads/files/Proizvodstvennyj-kalendar-2026.pdf (labour ministry, production calendar; also those of 2025 and 2027)
+# read: search
+# note: 2025, 2026 and 2027 are published calendars; 2020 is derived from the decree.
+# note: a holiday on a weekend is not moved. Working days moved to a Saturday around Radunitsa are not listed.
+2020: 01-01 01-02 01-07 03-08 04-28 05-01 05-09 07-03 11-07 12-25
+2025: 01-01 01-02 01-07 03-08 04-29 05-01 05-09 07-03 11-07 12-25
+2026: 01-01 01-02 01-07 03-08 04-21 05-01 05-09 07-03 11-07 12-25
+2027: 01-01 01-02 01-07 03-08 05-01 05-09 05-11 07-03 11-07 12-25

@@ -1,0 +1,64 @@
+# source: https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html (Canada Labour Code, general holidays; section 193 for the substitute day)
+# source: ON https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays
+# source: QC https://www.cnt.gouv.qc.ca/guide-interpretation-et-jurisprudence/partie-i/la-loi-sur-les-normes-du-travail/les-normes-du-travail-art-391-a-97/les-jours-feries-chomes-et-payes-art-591-a-65/60/index.html
+# source: BC https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays
+# source: AB https://www.alberta.ca/alberta-general-holidays
+# source: SK https://www.saskatchewan.ca/business/employment-standards/public-statutory-holidays/list-of-saskatchewan-public-holidays
+# source: MB https://www.gov.mb.ca/labour/standards/doc,gen-holidays-after-april-30-07,factsheet.html
+# source: NB https://www2.gnb.ca/content/gnb/en/departments/elg/local_government/content/governance/content/days_of_rest_act/faq.html
+# source: NS https://novascotia.ca/lae/employmentrights/holidaypay.asp and https://novascotia.ca/lae/employmentrights/remembrance.asp
+# source: PE https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/paid-holidays
+# source: NL https://assembly.nl.ca/legislation/sr/statutes/l02.htm
+# source: YT https://yukon.ca/sites/default/files/2025-12/cs-general-holiday-pay-fact-sheet-dec-2025.pdf
+# source: NT https://www.ece.gov.nt.ca/en/services/employment-standards/frequently-asked-questions
+# source: NU https://www.gov.nu.ca/sites/default/files/policies-legislations/2025-11/Labour_Standards_Act__2022_.pdf
+# read: search
+# optional: https://www.alberta.ca/alberta-general-holidays "Employers can choose to recognize additional days as holidays" (Alberta optional holidays); https://www.cnt.gouv.qc.ca "le Vendredi saint ou le lundi de Pâques, au choix de l'employeur" (Quebec: one of the two days is due)
+# note: the line without region is the list of the federally regulated workplaces (banks, telecoms, interprovincial transport, federal administration). Each province or territory line is its own employment standards list, which binds the other employers.
+# note: the dates are derived from the laws. No day is optional except in Alberta and Quebec.
+# note: weekend rule. Federal: the working day before or after, the following one is taken. MB, NL, PE, YT: next working day. SK: Monday, for a Sunday New Year, Remembrance Day or Christmas. ON, NS: a day chosen by the employer, so the real date is kept. AB, BC, NB, NT, NU, QC: no fixed substitute found.
+# note: Canada Day is 2 July when 1 July is a Sunday (BC, MB and QC say so; applied to every province).
+# note: Remembrance Day in NS comes from its own act; in MB it is not a general holiday. The days of rest of NB that are not paid holidays (Victoria Day, Thanksgiving, Boxing Day) are not free.
+# note: Truth and Reconciliation Day starts in 2021 (federal), 2022 (NT, NU, PE), 2023 (BC, YT) and 2024 (MB). The first year of BC, MB and PE comes from general knowledge of the acts, not from a page read.
+2025: 01-01 04-18 05-19 07-01 09-01 09-30 10-13 11-11 12-25 12-26
+2025 [ON]: 01-01 02-17 04-18 05-19 07-01 09-01 10-13 12-25 12-26
+2025 [QC]: 01-01 04-18? 04-21? 05-19 06-24 07-01 09-01 10-13 12-25
+2025 [BC]: 01-01 02-17 04-18 05-19 07-01 08-04 09-01 09-30 10-13 11-11 12-25
+2025 [AB]: 01-01 02-17 04-18 04-21? 05-19 07-01 08-04? 09-01 09-30? 10-13 11-11 12-25 12-26?
+2025 [SK]: 01-01 02-17 04-18 05-19 07-01 08-04 09-01 10-13 11-11 12-25
+2025 [MB]: 01-01 02-17 04-18 05-19 07-01 09-01 09-30 10-13 12-25
+2025 [NB]: 01-01 02-17 04-18 07-01 08-04 09-01 11-11 12-25
+2025 [NS]: 01-01 02-17 04-18 07-01 09-01 11-11 12-25
+2025 [PE]: 01-01 02-17 04-18 07-01 09-01 09-30 11-11 12-25
+2025 [NL]: 01-01 04-18 07-01 09-01 11-11 12-25
+2025 [YT]: 01-01 04-18 05-19 06-23 07-01 08-18 09-01 09-30 10-13 11-11 12-25
+2025 [NT]: 01-01 04-18 05-19 06-21 07-01 08-04 09-01 09-30 10-13 11-11 12-25
+2025 [NU]: 01-01 04-18 05-19 07-01 07-09 08-04 09-01 09-30 10-13 11-11 12-25
+2026: 01-01 04-03 05-18 07-01 09-07 09-30 10-12 11-11 12-25 12-28
+2026 [ON]: 01-01 02-16 04-03 05-18 07-01 09-07 10-12 12-25 12-26
+2026 [QC]: 01-01 04-03? 04-06? 05-18 06-24 07-01 09-07 10-12 12-25
+2026 [BC]: 01-01 02-16 04-03 05-18 07-01 08-03 09-07 09-30 10-12 11-11 12-25
+2026 [AB]: 01-01 02-16 04-03 04-06? 05-18 07-01 08-03? 09-07 09-30? 10-12 11-11 12-25 12-26?
+2026 [SK]: 01-01 02-16 04-03 05-18 07-01 08-03 09-07 10-12 11-11 12-25
+2026 [MB]: 01-01 02-16 04-03 05-18 07-01 09-07 09-30 10-12 12-25
+2026 [NB]: 01-01 02-16 04-03 07-01 08-03 09-07 11-11 12-25
+2026 [NS]: 01-01 02-16 04-03 07-01 09-07 11-11 12-25
+2026 [PE]: 01-01 02-16 04-03 07-01 09-07 09-30 11-11 12-25
+2026 [NL]: 01-01 04-03 07-01 09-07 11-11 12-25
+2026 [YT]: 01-01 04-03 05-18 06-22 07-01 08-17 09-07 09-30 10-12 11-11 12-25
+2026 [NT]: 01-01 04-03 05-18 06-21 07-01 08-03 09-07 09-30 10-12 11-11 12-25
+2026 [NU]: 01-01 04-03 05-18 07-01 07-09 08-03 09-07 09-30 10-12 11-11 12-25
+2027: 01-01 03-26 05-24 07-01 09-06 09-30 10-11 11-11 12-27 12-28
+2027 [ON]: 01-01 02-15 03-26 05-24 07-01 09-06 10-11 12-25 12-26
+2027 [QC]: 01-01 03-26? 03-29? 05-24 06-24 07-01 09-06 10-11 12-25
+2027 [BC]: 01-01 02-15 03-26 05-24 07-01 08-02 09-06 09-30 10-11 11-11 12-25
+2027 [AB]: 01-01 02-15 03-26 03-29? 05-24 07-01 08-02? 09-06 09-30? 10-11 11-11 12-25 12-26?
+2027 [SK]: 01-01 02-15 03-26 05-24 07-01 08-02 09-06 10-11 11-11 12-25
+2027 [MB]: 01-01 02-15 03-26 05-24 07-01 09-06 09-30 10-11 12-27
+2027 [NB]: 01-01 02-15 03-26 07-01 08-02 09-06 11-11 12-25
+2027 [NS]: 01-01 02-15 03-26 07-01 09-06 11-11 12-25
+2027 [PE]: 01-01 02-15 03-26 07-01 09-06 09-30 11-11 12-27
+2027 [NL]: 01-01 03-26 07-01 09-06 11-11 12-27
+2027 [YT]: 01-01 03-26 05-24 06-21 07-01 08-16 09-06 09-30 10-11 11-11 12-27
+2027 [NT]: 01-01 03-26 05-24 06-21 07-01 08-02 09-06 09-30 10-11 11-11 12-25
+2027 [NU]: 01-01 03-26 05-24 07-01 07-09 08-02 09-06 09-30 10-11 11-11 12-25

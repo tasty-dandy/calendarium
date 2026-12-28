@@ -3,7 +3,7 @@
   "Country": "Mexico",
   "Culture": "es-MX",
   "Calendar": "Gregorian",
-  "Url": "https://www.gob.mx/",
+  "Url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -11,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -23,10 +24,11 @@
       "RuleDate": "2-5",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Constitución"
-        }
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
       ],
       "Tags": [],
       "YearEnd": 2005
@@ -36,10 +38,11 @@
       "RuleDate": "(2-1) >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Constitución"
-        }
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
       ],
       "Tags": [
         "first Monday of February since 2006"
@@ -51,10 +54,11 @@
       "RuleDate": "3-21",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Natalicio de Benito Juárez"
-        }
+        { "Language": "English", "Name": "Benito Juarez's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de Benito Juárez" },
+        { "Language": "Spanish", "Name": "Natalicio de Benito Juárez" },
+        { "Language": "German", "Name": "Geburtstag von Benito Juárez" },
+        { "Language": "Italian", "Name": "Anniversario della nascita di Benito Juárez" }
       ],
       "Tags": [],
       "YearEnd": 2005
@@ -64,10 +68,11 @@
       "RuleDate": "(3-15) >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Natalicio de Benito Juárez"
-        }
+        { "Language": "English", "Name": "Benito Juarez's Birthday" },
+        { "Language": "French", "Name": "Anniversaire de Benito Juárez" },
+        { "Language": "Spanish", "Name": "Natalicio de Benito Juárez" },
+        { "Language": "German", "Name": "Geburtstag von Benito Juárez" },
+        { "Language": "Italian", "Name": "Anniversario della nascita di Benito Juárez" }
       ],
       "Tags": [
         "third Monday of March since 2006"
@@ -79,10 +84,11 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -91,10 +97,11 @@
       "RuleDate": "9-16",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -103,10 +110,11 @@
       "RuleDate": "11-20",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Revolución"
-        }
+        { "Language": "English", "Name": "Revolution Day" },
+        { "Language": "French", "Name": "Jour de la Révolution" },
+        { "Language": "Spanish", "Name": "Día de la Revolución" },
+        { "Language": "German", "Name": "Tag der Revolution" },
+        { "Language": "Italian", "Name": "Giorno della rivoluzione" }
       ],
       "Tags": [],
       "YearEnd": 2005
@@ -116,10 +124,11 @@
       "RuleDate": "(11-15) >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Revolución"
-        }
+        { "Language": "English", "Name": "Revolution Day" },
+        { "Language": "French", "Name": "Jour de la Révolution" },
+        { "Language": "Spanish", "Name": "Día de la Revolución" },
+        { "Language": "German", "Name": "Tag der Revolution" },
+        { "Language": "Italian", "Name": "Giorno della rivoluzione" }
       ],
       "Tags": [
         "third Monday of November since 2006"
@@ -131,10 +140,11 @@
       "RuleDate": "12-12",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Virgen de Guadalupe"
-        }
+        { "Language": "English", "Name": "Our Lady of Guadalupe" },
+        { "Language": "French", "Name": "Notre-Dame de Guadalupe" },
+        { "Language": "Spanish", "Name": "Día de la Virgen de Guadalupe" },
+        { "Language": "German", "Name": "Unsere Liebe Frau von Guadalupe" },
+        { "Language": "Italian", "Name": "Nostra Signora di Guadalupe" }
       ],
       "Tags": []
     },
@@ -143,12 +153,258 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2030,
+      "YearEnd": 2030
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2033,
+      "YearEnd": 2033
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2036,
+      "YearEnd": 2036
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2039,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2042,
+      "YearEnd": 2042
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2045,
+      "YearEnd": 2045
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "(6-1) >> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "federal ordinary elections"
+      ],
+      "YearStart": 2048,
+      "YearEnd": 2048
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "10-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "10-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [],
+      "YearStart": 2030,
+      "YearEnd": 2030
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "10-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [],
+      "YearStart": 2036,
+      "YearEnd": 2036
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "10-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [],
+      "YearStart": 2042,
+      "YearEnd": 2042
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "10-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [],
+      "YearStart": 2048,
+      "YearEnd": 2048
     }
   ]
 }

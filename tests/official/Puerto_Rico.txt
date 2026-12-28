@@ -1,0 +1,12 @@
+# source: https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/PDF/26-2017.pdf (law 26-2017, article 2.05, legal holidays, revision of May 2026)
+# source: https://oatrh.pr.gov/DAS%20FERIADOS (yearly holiday memoranda of the government human resources office)
+# read: search
+# optional: https://www.dol.gov/general/topic/workhours/holidays "The Fair Labor Standards Act (FLSA) does not require payment for time not worked, such as vacations or holidays (federal or otherwise)."
+# note: the list binds the government; the FLSA applies in Puerto Rico and no law found makes private employers give these days, so they are optional. The closing of some shops on Good Friday is not modelled.
+# note: only parts of the law and of the yearly lists were seen; the 18 days of 2026 and 2027 were completed from press reproductions of the OATRH lists.
+# note: a holiday on a Sunday moves to Monday (article 387 of the Political Code, seen as quoted by 1 L.P.R.A. 71); nothing moves a Saturday holiday.
+# note: Constitution Day and Barbosa Day were restored by law 8-2021 of 16 June 2021, 19 November by law 117-2022. Juneteenth: no Puerto Rican law found, it is in the OATRH lists.
+# note: 2025 is derived from the law; the extra days given to public employees by executive order are not listed.
+2025: 01-01? 01-06? 01-20? 02-17? 03-03? 03-22? 04-18? 05-26? 06-19? 07-04? 07-25? 07-28? 09-01? 10-13? 11-11? 11-19? 11-27? 12-25?
+2026: 01-01? 01-06? 01-19? 02-16? 03-02? 03-23? 04-03? 05-25? 06-19? 07-04? 07-25? 07-27? 09-07? 10-12? 11-11? 11-19? 11-26? 12-25?
+2027: 01-01? 01-06? 01-18? 02-15? 03-02? 03-22? 03-26? 05-31? 06-19? 07-05? 07-26? 07-27? 09-06? 10-11? 11-11? 11-19? 11-25? 12-25?

@@ -3,6 +3,7 @@
   "Country": "South_Africa",
   "Culture": "en-ZA",
   "Calendar": "Gregorian",
+  "Url": "https://www.gov.za/about-sa/public-holidays",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,21 +25,39 @@
       "RuleDate": "3-21",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Human Rights Day" },
+        { "Language": "French", "Name": "Jour des droits de l'homme" },
+        { "Language": "Spanish", "Name": "Día de los Derechos Humanos" },
+        { "Language": "German", "Name": "Tag der Menschenrechte" },
+        { "Language": "Italian", "Name": "Giornata dei diritti umani" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Family Day",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Family Day" },
+        { "Language": "French", "Name": "Jour de la famille" },
+        { "Language": "Spanish", "Name": "Día de la Familia" },
+        { "Language": "German", "Name": "Familientag" },
+        { "Language": "Italian", "Name": "Giornata della famiglia" }
+      ],
       "Tags": []
     },
     {
@@ -40,7 +65,13 @@
       "RuleDate": "4-27",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Freedom Day" },
+        { "Language": "French", "Name": "Jour de la liberté" },
+        { "Language": "Spanish", "Name": "Día de la Libertad" },
+        { "Language": "German", "Name": "Tag der Freiheit" },
+        { "Language": "Italian", "Name": "Giorno della libertà" }
+      ],
       "Tags": []
     },
     {
@@ -48,7 +79,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Workers' Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -56,7 +93,13 @@
       "RuleDate": "6-16",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Youth Day" },
+        { "Language": "French", "Name": "Fête de la jeunesse" },
+        { "Language": "Spanish", "Name": "Día de la Juventud" },
+        { "Language": "German", "Name": "Tag der Jugend" },
+        { "Language": "Italian", "Name": "Festa della gioventù" }
+      ],
       "Tags": []
     },
     {
@@ -64,7 +107,13 @@
       "RuleDate": "8-9",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Women's Day" },
+        { "Language": "French", "Name": "Jour national de la femme" },
+        { "Language": "Spanish", "Name": "Día Nacional de la Mujer" },
+        { "Language": "German", "Name": "Nationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata nazionale della donna" }
+      ],
       "Tags": []
     },
     {
@@ -72,7 +121,13 @@
       "RuleDate": "9-24",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Heritage Day" },
+        { "Language": "French", "Name": "Jour du patrimoine" },
+        { "Language": "Spanish", "Name": "Día del Patrimonio" },
+        { "Language": "German", "Name": "Tag des Kulturerbes" },
+        { "Language": "Italian", "Name": "Giornata del patrimonio" }
+      ],
       "Tags": []
     },
     {
@@ -80,7 +135,13 @@
       "RuleDate": "12-16",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of Reconciliation" },
+        { "Language": "French", "Name": "Jour de la réconciliation" },
+        { "Language": "Spanish", "Name": "Día de la Reconciliación" },
+        { "Language": "German", "Name": "Tag der Versöhnung" },
+        { "Language": "Italian", "Name": "Giorno della riconciliazione" }
+      ],
       "Tags": []
     },
     {
@@ -88,16 +149,113 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Day of Goodwill",
       "RuleDate": "12-26",
-      "RuleObserved": "? SUNDAY : >> MONDAY ; ? MONDAY : >> TUESDAY",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of Goodwill" },
+        { "Language": "French", "Name": "Jour de la bonne volonté" },
+        { "Language": "Spanish", "Name": "Día de la Buena Voluntad" },
+        { "Language": "German", "Name": "Tag des guten Willens" },
+        { "Language": "Italian", "Name": "Giorno della buona volontà" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Local Government Election Day",
+      "RuleDate": "11-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Local Government Election Day" },
+        { "Language": "French", "Name": "Élections locales" },
+        { "Language": "Spanish", "Name": "Elecciones locales" },
+        { "Language": "German", "Name": "Kommunalwahl" },
+        { "Language": "Italian", "Name": "Elezioni locali" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Christmas Day holiday",
+      "RuleDate": "12-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day holiday" },
+        { "Language": "French", "Name": "Congé de Noël" },
+        { "Language": "Spanish", "Name": "Asueto de Navidad" },
+        { "Language": "German", "Name": "Weihnachtsurlaub" },
+        { "Language": "Italian", "Name": "Festività natalizia" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Springboks World Cup victory holiday",
+      "RuleDate": "12-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Springboks World Cup victory holiday" },
+        { "Language": "French", "Name": "Jour férié pour la victoire des Springboks en Coupe du monde" },
+        { "Language": "Spanish", "Name": "Feriado por la victoria de los Springboks en la Copa del Mundo" },
+        { "Language": "German", "Name": "Feiertag zum WM-Sieg der Springboks" },
+        { "Language": "Italian", "Name": "Festività per la vittoria degli Springboks ai mondiali" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "General Election Day",
+      "RuleDate": "5-29",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "General Election Day" },
+        { "Language": "French", "Name": "Élections générales" },
+        { "Language": "Spanish", "Name": "Elecciones generales" },
+        { "Language": "German", "Name": "Allgemeine Wahlen" },
+        { "Language": "Italian", "Name": "Elezioni generali" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Local Government Election Day",
+      "RuleDate": "11-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Local Government Election Day" },
+        { "Language": "French", "Name": "Élections locales" },
+        { "Language": "Spanish", "Name": "Elecciones locales" },
+        { "Language": "German", "Name": "Kommunalwahl" },
+        { "Language": "Italian", "Name": "Elezioni locali" }
+      ],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

@@ -3,17 +3,21 @@
   "Country": "Sweden",
   "Culture": "sv-SE",
   "Calendar": "Gregorian",
+  "Url": "https://data.riksdagen.se/dokument/sfs-1989-253.html",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Nyårsdagen"
-        }
+        { "Language": "Swedish", "Name": "Nyårsdagen" },
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -21,11 +25,14 @@
       "Name": "Epiphany",
       "RuleDate": "1-6",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Trettondedag jul"
-        }
+        { "Language": "Swedish", "Name": "Trettondedag jul" },
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
       ],
       "Tags": []
     },
@@ -33,11 +40,14 @@
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Långfredagen"
-        }
+        { "Language": "Swedish", "Name": "Långfredagen" },
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -45,11 +55,14 @@
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Påskdagen"
-        }
+        { "Language": "Swedish", "Name": "Påskdagen" },
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
       ],
       "Tags": []
     },
@@ -57,11 +70,14 @@
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Annandag påsk"
-        }
+        { "Language": "Swedish", "Name": "Annandag påsk" },
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
       ],
       "Tags": []
     },
@@ -70,10 +86,12 @@
       "RuleDate": "4-30",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Valborgsmässoafton"
-        }
+        { "Language": "Swedish", "Name": "Valborgsmässoafton" },
+        { "Language": "English", "Name": "Walpurgis Night" },
+        { "Language": "French", "Name": "Nuit de Walpurgis" },
+        { "Language": "Spanish", "Name": "Noche de Walpurgis" },
+        { "Language": "German", "Name": "Walpurgisnacht" },
+        { "Language": "Italian", "Name": "Notte di Valpurga" }
       ],
       "Tags": []
     },
@@ -81,11 +99,14 @@
       "Name": "May Day",
       "RuleDate": "5-1",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Första maj"
-        }
+        { "Language": "Swedish", "Name": "Första maj" },
+        { "Language": "English", "Name": "May Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -93,11 +114,14 @@
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Kristi himmelsfärdsdag"
-        }
+        { "Language": "Swedish", "Name": "Kristi himmelsfärdsdag" },
+        { "Language": "English", "Name": "Ascension" },
+        { "Language": "French", "Name": "Ascension" },
+        { "Language": "Spanish", "Name": "Ascensión del Señor" },
+        { "Language": "German", "Name": "Christi Himmelfahrt" },
+        { "Language": "Italian", "Name": "Ascensione" }
       ],
       "Tags": []
     },
@@ -105,11 +129,14 @@
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Pingstdagen"
-        }
+        { "Language": "Swedish", "Name": "Pingstdagen" },
+        { "Language": "English", "Name": "Whit Sunday" },
+        { "Language": "French", "Name": "Pentecôte" },
+        { "Language": "Spanish", "Name": "Pentecostés" },
+        { "Language": "German", "Name": "Pfingstsonntag" },
+        { "Language": "Italian", "Name": "Pentecoste" }
       ],
       "Tags": []
     },
@@ -117,11 +144,14 @@
       "Name": "Whit Monday",
       "RuleDate": "([EASTER]) + 50",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Annandag pingst"
-        }
+        { "Language": "Swedish", "Name": "Annandag pingst" },
+        { "Language": "English", "Name": "Whit Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
       ],
       "Tags": [
         "abolished from 2005"
@@ -132,11 +162,14 @@
       "Name": "National Day",
       "RuleDate": "6-6",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Sveriges nationaldag"
-        }
+        { "Language": "Swedish", "Name": "Sveriges nationaldag" },
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
       ],
       "Tags": [
         "public holiday since 2005"
@@ -146,12 +179,14 @@
     {
       "Name": "Midsummer Eve",
       "RuleDate": "(6-19) >> FRIDAY",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Midsommarafton"
-        }
+        { "Language": "Swedish", "Name": "Midsommarafton" },
+        { "Language": "English", "Name": "Midsummer Eve" },
+        { "Language": "French", "Name": "Veille de la Saint-Jean" },
+        { "Language": "Spanish", "Name": "Víspera del solsticio de verano" },
+        { "Language": "German", "Name": "Mittsommerabend" },
+        { "Language": "Italian", "Name": "Vigilia della festa di mezza estate" }
       ],
       "Tags": [
         "de facto full holiday"
@@ -161,11 +196,14 @@
       "Name": "Midsummer Day",
       "RuleDate": "(6-20) >> SATURDAY",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Midsommardagen"
-        }
+        { "Language": "Swedish", "Name": "Midsommardagen" },
+        { "Language": "English", "Name": "Midsummer Day" },
+        { "Language": "French", "Name": "Saint-Jean, fête de l'été" },
+        { "Language": "Spanish", "Name": "Fiesta del solsticio de verano" },
+        { "Language": "German", "Name": "Mittsommer" },
+        { "Language": "Italian", "Name": "Festa di mezza estate" }
       ],
       "Tags": []
     },
@@ -173,11 +211,14 @@
       "Name": "All Saints' Day",
       "RuleDate": "(10-31) >> SATURDAY",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Alla helgons dag"
-        }
+        { "Language": "Swedish", "Name": "Alla helgons dag" },
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
       ],
       "Tags": []
     },
@@ -186,22 +227,26 @@
       "RuleDate": "12-13",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Luciadagen"
-        }
+        { "Language": "Swedish", "Name": "Luciadagen" },
+        { "Language": "English", "Name": "St. Lucia" },
+        { "Language": "French", "Name": "Sainte-Lucie" },
+        { "Language": "Spanish", "Name": "Santa Lucía" },
+        { "Language": "German", "Name": "Luciafest" },
+        { "Language": "Italian", "Name": "Santa Lucia" }
       ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Julafton"
-        }
+        { "Language": "Swedish", "Name": "Julafton" },
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
       ],
       "Tags": [
         "de facto full holiday"
@@ -211,11 +256,14 @@
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Juldagen"
-        }
+        { "Language": "Swedish", "Name": "Juldagen" },
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     },
@@ -223,23 +271,28 @@
       "Name": "Boxing Day",
       "RuleDate": "12-26",
       "Free": true,
+      "Optional": true,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Annandag jul"
-        }
+        { "Language": "Swedish", "Name": "Annandag jul" },
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
       ],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Swedish",
-          "Name": "Nyårsafton"
-        }
+        { "Language": "Swedish", "Name": "Nyårsafton" },
+        { "Language": "English", "Name": "New Year's Eve" },
+        { "Language": "French", "Name": "Saint-Sylvestre" },
+        { "Language": "Spanish", "Name": "Nochevieja" },
+        { "Language": "German", "Name": "Silvester" },
+        { "Language": "Italian", "Name": "San Silvestro" }
       ],
       "Tags": [
         "de facto full holiday"

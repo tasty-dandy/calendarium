@@ -3,7 +3,7 @@
   "Country": "Egypt",
   "Culture": "ar-EG",
   "Calendar": "Gregorian",
-  "Url": "https://www.presidency.eg/",
+  "Url": "https://sis.gov.eg/en/media-center/news/cabinet-jan-29-paid-holiday-marking-january-25-revolution-anniversary-police-day/",
   "Regions": [],
   "Periods": [
     {
@@ -11,7 +11,13 @@
       "RuleDate": "12-25",
       "Free": true,
       "Calendar": "Julian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Coptic Christmas" },
+        { "Language": "French", "Name": "Noël copte" },
+        { "Language": "Spanish", "Name": "Navidad copta" },
+        { "Language": "German", "Name": "Koptisches Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale copto" }
+      ],
       "Tags": [
         "7 January Gregorian"
       ]
@@ -20,16 +26,100 @@
       "Name": "Revolution Day January 25",
       "RuleDate": "1-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day January 25" },
+        { "Language": "French", "Name": "Révolution du 25 janvier" },
+        { "Language": "Spanish", "Name": "Revolución del 25 de enero" },
+        { "Language": "German", "Name": "Tag der Revolution vom 25. Januar" },
+        { "Language": "Italian", "Name": "Rivoluzione del 25 gennaio" }
+      ],
       "Tags": [
         "also Police Day"
-      ]
+      ],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Revolution Day January 25",
+      "RuleDate": "1-25",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day January 25" },
+        { "Language": "French", "Name": "Révolution du 25 janvier" },
+        { "Language": "Spanish", "Name": "Revolución del 25 de enero" },
+        { "Language": "German", "Name": "Tag der Revolution vom 25. Januar" },
+        { "Language": "Italian", "Name": "Rivoluzione del 25 gennaio" }
+      ],
+      "Tags": [
+        "also Police Day",
+        "day off moved by decree"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Revolution Day January 25",
+      "RuleDate": "1-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day January 25" },
+        { "Language": "French", "Name": "Révolution du 25 janvier" },
+        { "Language": "Spanish", "Name": "Revolución del 25 de enero" },
+        { "Language": "German", "Name": "Tag der Revolution vom 25. Januar" },
+        { "Language": "Italian", "Name": "Rivoluzione del 25 gennaio" }
+      ],
+      "Tags": [
+        "also Police Day"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Revolution Day January 25",
+      "RuleDate": "1-25",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day January 25" },
+        { "Language": "French", "Name": "Révolution du 25 janvier" },
+        { "Language": "Spanish", "Name": "Revolución del 25 de enero" },
+        { "Language": "German", "Name": "Tag der Revolution vom 25. Januar" },
+        { "Language": "Italian", "Name": "Rivoluzione del 25 gennaio" }
+      ],
+      "Tags": [
+        "also Police Day",
+        "day off moved by decree"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Revolution Day January 25",
+      "RuleDate": "1-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day January 25" },
+        { "Language": "French", "Name": "Révolution du 25 janvier" },
+        { "Language": "Spanish", "Name": "Revolución del 25 de enero" },
+        { "Language": "German", "Name": "Tag der Revolution vom 25. Januar" },
+        { "Language": "Italian", "Name": "Rivoluzione del 25 gennaio" }
+      ],
+      "Tags": [
+        "also Police Day"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Sham El Nessim",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Sham El Nessim" },
+        { "Language": "French", "Name": "Cham el-Nessim, fête du printemps" },
+        { "Language": "Spanish", "Name": "Sham el-Nessim, fiesta de la primavera" },
+        { "Language": "German", "Name": "Scham an-Nasim, Frühlingsfest" },
+        { "Language": "Italian", "Name": "Sham el-Nessim, festa di primavera" }
+      ],
       "Tags": [
         "Monday after Coptic Easter"
       ]
@@ -38,44 +128,380 @@
       "Name": "Sinai Liberation Day",
       "RuleDate": "4-25",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Sinai Liberation Day" },
+        { "Language": "French", "Name": "Libération du Sinaï" },
+        { "Language": "Spanish", "Name": "Liberación del Sinaí" },
+        { "Language": "German", "Name": "Tag der Befreiung des Sinai" },
+        { "Language": "Italian", "Name": "Liberazione del Sinai" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Sinai Liberation Day",
+      "RuleDate": "4-25",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Sinai Liberation Day" },
+        { "Language": "French", "Name": "Libération du Sinaï" },
+        { "Language": "Spanish", "Name": "Liberación del Sinaí" },
+        { "Language": "German", "Name": "Tag der Befreiung des Sinai" },
+        { "Language": "Italian", "Name": "Liberazione del Sinai" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Sinai Liberation Day",
+      "RuleDate": "4-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Sinai Liberation Day" },
+        { "Language": "French", "Name": "Libération du Sinaï" },
+        { "Language": "Spanish", "Name": "Liberación del Sinaí" },
+        { "Language": "German", "Name": "Tag der Befreiung des Sinai" },
+        { "Language": "Italian", "Name": "Liberazione del Sinai" }
+      ],
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": ">> SUNDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Labour Day",
+      "RuleDate": "5-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
     },
     {
       "Name": "June 30 Revolution Day",
       "RuleDate": "6-30",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "June 30 Revolution Day" },
+        { "Language": "French", "Name": "Révolution du 30 juin" },
+        { "Language": "Spanish", "Name": "Revolución del 30 de junio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 30. Juni" },
+        { "Language": "Italian", "Name": "Rivoluzione del 30 giugno" }
+      ],
       "Tags": [],
-      "YearStart": 2014
+      "YearStart": 2014,
+      "YearEnd": 2019
+    },
+    {
+      "Name": "June 30 Revolution Day",
+      "RuleDate": "6-30",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "June 30 Revolution Day" },
+        { "Language": "French", "Name": "Révolution du 30 juin" },
+        { "Language": "Spanish", "Name": "Revolución del 30 de junio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 30. Juni" },
+        { "Language": "Italian", "Name": "Rivoluzione del 30 giugno" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "June 30 Revolution Day",
+      "RuleDate": "6-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "June 30 Revolution Day" },
+        { "Language": "French", "Name": "Révolution du 30 juin" },
+        { "Language": "Spanish", "Name": "Revolución del 30 de junio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 30. Juni" },
+        { "Language": "Italian", "Name": "Rivoluzione del 30 giugno" }
+      ],
+      "Tags": [],
+      "YearStart": 2023,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "June 30 Revolution Day",
+      "RuleDate": "6-30",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "June 30 Revolution Day" },
+        { "Language": "French", "Name": "Révolution du 30 juin" },
+        { "Language": "Spanish", "Name": "Revolución del 30 de junio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 30. Juni" },
+        { "Language": "Italian", "Name": "Rivoluzione del 30 giugno" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "June 30 Revolution Day",
+      "RuleDate": "6-30",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "June 30 Revolution Day" },
+        { "Language": "French", "Name": "Révolution du 30 juin" },
+        { "Language": "Spanish", "Name": "Revolución del 30 de junio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 30. Juni" },
+        { "Language": "Italian", "Name": "Rivoluzione del 30 giugno" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
     },
     {
       "Name": "Revolution Day July 23",
       "RuleDate": "7-23",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day July 23" },
+        { "Language": "French", "Name": "Révolution du 23 juillet" },
+        { "Language": "Spanish", "Name": "Revolución del 23 de julio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 23. Juli" },
+        { "Language": "Italian", "Name": "Rivoluzione del 23 luglio" }
+      ],
+      "Tags": [],
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Revolution Day July 23",
+      "RuleDate": "7-23",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day July 23" },
+        { "Language": "French", "Name": "Révolution du 23 juillet" },
+        { "Language": "Spanish", "Name": "Revolución del 23 de julio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 23. Juli" },
+        { "Language": "Italian", "Name": "Rivoluzione del 23 luglio" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Revolution Day July 23",
+      "RuleDate": "7-23",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Revolution Day July 23" },
+        { "Language": "French", "Name": "Révolution du 23 juillet" },
+        { "Language": "Spanish", "Name": "Revolución del 23 de julio" },
+        { "Language": "German", "Name": "Tag der Revolution vom 23. Juli" },
+        { "Language": "Italian", "Name": "Rivoluzione del 23 luglio" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
     },
     {
       "Name": "Armed Forces Day",
       "RuleDate": "10-6",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Armed Forces Day",
+      "RuleDate": "10-6",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Armed Forces Day",
+      "RuleDate": "10-6",
+      "RuleObserved": "<< THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Armed Forces Day",
+      "RuleDate": "10-6",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Armed Forces Day",
+      "RuleDate": "10-6",
+      "RuleObserved": ">> THURSDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [
+        "day off moved by decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Armed Forces Day",
+      "RuleDate": "10-6",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Armed Forces Day" },
+        { "Language": "French", "Name": "Jour des forces armées" },
+        { "Language": "Spanish", "Name": "Día de las Fuerzas Armadas" },
+        { "Language": "German", "Name": "Tag der Streitkräfte" },
+        { "Language": "Italian", "Name": "Giornata delle forze armate" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
     },
     {
       "Name": "Islamic New Year",
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic New Year" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -85,7 +511,13 @@
       "RuleDate": "3-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -95,7 +527,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -105,7 +543,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -115,7 +559,13 @@
       "RuleDate": "10-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (3.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -125,7 +575,13 @@
       "RuleDate": "12-9",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Arafat Day" },
+        { "Language": "French", "Name": "Jour d'Arafat" },
+        { "Language": "Spanish", "Name": "Día de Arafat" },
+        { "Language": "German", "Name": "Arafat-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Arafat" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -135,7 +591,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -145,7 +607,13 @@
       "RuleDate": "12-11",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (2.º día)" },
+        { "Language": "German", "Name": "Opferfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -155,7 +623,13 @@
       "RuleDate": "12-12",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha 3rd Day" },
+        { "Language": "French", "Name": "Aïd al-Adha (3e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Adha (3.º día)" },
+        { "Language": "German", "Name": "Opferfest (3. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Adha (3º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
