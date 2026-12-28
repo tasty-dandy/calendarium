@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Nicaragua",
+  "Url": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?type=rdd&rdd=lVvgbs0yB2k%3D",
   "Regions": [],
   "Periods": [
     {
@@ -29,14 +30,14 @@
     {
       "Name": "Holy Saturday",
       "RuleDate": "([EASTER]) - 1",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -50,9 +51,18 @@
     {
       "Name": "Mother's Day",
       "RuleDate": "5-30",
+      "Free": false,
+      "Translations": [],
+      "Tags": [],
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "5-30",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "Sandinista Revolution Anniversary",
@@ -78,14 +88,14 @@
     {
       "Name": "Indigenous Resistance Day",
       "RuleDate": "10-12",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -106,9 +116,41 @@
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
+    },
+    {
+      "Name": "Birth of Rubén Darío",
+      "RuleDate": "1-18",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2027
+    },
+    {
+      "Name": "National Day of Reconciliation and Peace",
+      "RuleDate": "2-2",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2026
+    },
+    {
+      "Name": "Augusto C. Sandino Day",
+      "RuleDate": "2-21",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2026
+    },
+    {
+      "Name": "Carlos Fonseca Amador Day",
+      "RuleDate": "11-8",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2026
     }
   ],
   "Culture": "es-NI",

@@ -3,7 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Costa_Rica",
-  "Url": "https://www.citipedia.info/fr/holidays/costa-rica",
+  "Url": "https://www.mtss.go.cr/temas-laborales/feriados/feriados_calendario_2026.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -11,7 +11,61 @@
       "RuleDate": "7-25",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Anexión de Guanacaste",
+      "RuleDate": "7-25",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Christmas Day",
@@ -46,21 +100,120 @@
       "RuleDate": "9-15",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "RuleObserved": "? WEDNESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "9-15",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2023
     },
     {
       "Name": "Juan Santamaría",
       "RuleDate": "4-11",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Juan Santamaría",
+      "RuleDate": "4-11",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Juan Santamaría",
+      "RuleDate": "4-11",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Juan Santamaría",
+      "RuleDate": "4-11",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2025
     },
     {
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Labor Day",
+      "RuleDate": "5-1",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Labor Day",
+      "RuleDate": "5-1",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2022
     },
     {
       "Name": "New Year's Day",
@@ -74,33 +227,75 @@
       "RuleDate": "8-15",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "RuleObserved": "? SATURDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Mother's Day",
+      "RuleDate": "8-15",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -109,7 +304,92 @@
       "RuleDate": "10-12",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Day of the Cultures",
+      "RuleDate": "10-12",
+      "Free": false,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "RuleObserved": "? TUESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "RuleObserved": "? WEDNESDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "RuleObserved": "? THURSDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Army Abolition Day",
+      "RuleDate": "12-1",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2023
+    },
+    {
+      "Name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "RuleDate": "8-31",
+      "RuleObserved": "? WEDNESDAY : >> SUNDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "RuleDate": "8-31",
+      "RuleObserved": "? THURSDAY : >> SUNDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "day off moved by law 9875"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Day of the Black Person and Afro-Costa Rican Culture",
+      "RuleDate": "8-31",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2024
     }
   ],
   "Culture": "es-CR",

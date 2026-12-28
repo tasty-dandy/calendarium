@@ -3,11 +3,13 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Monaco",
+  "Url": "https://monservicepublic.gouv.mc/en/themes/employment/employees/leave-and-leave-sharing/public-holidays",
   "Regions": [],
   "Periods": [
     {
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [],
       "Tags": []
@@ -22,6 +24,7 @@
     {
       "Name": "Assumption",
       "RuleDate": "8-15",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [],
       "Tags": []
@@ -51,6 +54,7 @@
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [],
       "Tags": []
@@ -58,6 +62,7 @@
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [],
       "Tags": []
@@ -87,6 +92,7 @@
     {
       "Name": "National Holiday",
       "RuleDate": "11-19",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [],
       "Tags": []
@@ -94,42 +100,42 @@
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Liberation of Monaco",
       "RuleDate": "9-3",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

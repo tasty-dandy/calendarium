@@ -3,6 +3,7 @@
   "Country": "Philippines",
   "Culture": "en-PH",
   "Calendar": "Gregorian",
+  "Url": "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html",
   "Regions": [],
   "Periods": [
     {
@@ -42,7 +43,30 @@
       "Translations": [],
       "Tags": [
         "Araw ng Kagitingan"
-      ]
+      ],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Day of Valor",
+      "RuleDate": "4-9",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "Araw ng Kagitingan"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Day of Valor",
+      "RuleDate": "4-9",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "Araw ng Kagitingan"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Labor Day",
@@ -65,7 +89,30 @@
       "Translations": [],
       "Tags": [
         "special non-working day"
-      ]
+      ],
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Ninoy Aquino Day",
+      "RuleDate": "8-21",
+      "RuleObserved": "? WEDNESDAY : >> FRIDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Ninoy Aquino Day",
+      "RuleDate": "8-21",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day"
+      ],
+      "YearStart": 2025
     },
     {
       "Name": "National Heroes Day",
@@ -91,15 +138,93 @@
       "Free": false,
       "Translations": [],
       "Tags": [
-        "special working/non-working day, varies by proclamation"
-      ]
+        "set by yearly proclamation"
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special working day"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "All Souls' Day",
+      "RuleDate": "11-2",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2026
     },
     {
       "Name": "Bonifacio Day",
       "RuleDate": "11-30",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Bonifacio Day",
+      "RuleDate": "11-30",
+      "RuleObserved": "? THURSDAY : << MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Bonifacio Day",
+      "RuleDate": "11-30",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2024
     },
     {
       "Name": "Immaculate Conception",
@@ -116,8 +241,55 @@
       "Free": false,
       "Translations": [],
       "Tags": [
-        "commonly proclaimed special day"
-      ]
+        "set by yearly proclamation"
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special working day"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "set by yearly proclamation",
+        "special non-working day"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Christmas Day",
@@ -140,7 +312,29 @@
       "Translations": [],
       "Tags": [
         "special non-working day"
-      ]
+      ],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "New Year's Eve",
+      "RuleDate": "12-31",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "special working day"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "New Year's Eve",
+      "RuleDate": "12-31",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day"
+      ],
+      "YearStart": 2023
     },
     {
       "Name": "Eid al-Fitr",
@@ -163,6 +357,127 @@
         "tabular Islamic calendar; may differ by one day",
         "date set by annual proclamation"
       ]
+    },
+    {
+      "Name": "Chinese New Year",
+      "RuleDate": "1-1",
+      "Free": true,
+      "Calendar": "Chinese",
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Chinese New Year",
+      "RuleDate": "1-1",
+      "Free": true,
+      "Calendar": "Chinese",
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2024
+    },
+    {
+      "Name": "EDSA People Power Revolution Anniversary",
+      "RuleDate": "2-25",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "EDSA People Power Revolution Anniversary",
+      "RuleDate": "2-25",
+      "RuleObserved": "? SATURDAY : << FRIDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "EDSA People Power Revolution Anniversary",
+      "RuleDate": "2-25",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "special working day",
+        "set by yearly proclamation"
+      ],
+      "YearStart": 2025
+    },
+    {
+      "Name": "All Saints' Day Eve",
+      "RuleDate": "10-31",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "All Saints' Day Eve",
+      "RuleDate": "10-31",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "New Year holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Christmas holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Christmas holiday",
+      "RuleDate": "12-26",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "special non-working day",
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
     }
   ]
 }

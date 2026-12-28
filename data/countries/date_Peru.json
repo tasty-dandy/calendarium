@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Peru",
+  "Url": "https://elperuano.pe/noticia/294486-feriados-2026-en-peru-habra-fin-de-semana-largo-por-el-dia-del-trabajo-en-mayo",
   "Regions": [],
   "Periods": [
     {
@@ -64,7 +65,7 @@
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -99,16 +100,48 @@
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
+    },
+    {
+      "Name": "Battle of Arica and Flag Day",
+      "RuleDate": "6-7",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2024
+    },
+    {
+      "Name": "Peruvian Air Force Day",
+      "RuleDate": "7-23",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2023
+    },
+    {
+      "Name": "Battle of Junín",
+      "RuleDate": "8-6",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2022
+    },
+    {
+      "Name": "Battle of Ayacucho",
+      "RuleDate": "12-9",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2022
     }
   ],
   "Culture": "es-PE",
