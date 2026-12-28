@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Italy",
+  "Url": "https://www.normattiva.it/eli/stato/LEGGE/2025/10/08/151/CONSOLIDATED",
   "Regions": [],
   "Periods": [
     {
@@ -36,7 +37,7 @@
     {
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -90,16 +91,24 @@
       "Tags": []
     },
     {
+      "Name": "St. Francis of Assisi",
+      "RuleDate": "10-4",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2026
+    },
+    {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

@@ -5,17 +5,22 @@
   "Country": "France",
   "Regions": [
     {
+      "Key": "57",
+      "Periods": [],
+      "From": "67"
+    },
+    {
+      // Alsace-Moselle (57, 67, 68). Good Friday is legally limited to the
+      // communes having a Protestant or mixed church: not modelled.
       "Key": "67",
       "Periods": [
         {
-          "Name": "Christmas Eve",
-          "RuleDate": "12-24",
-          "RuleObserved": null,
-          "RuleDuration": null,
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
           "Free": true,
           "Translations": [
             {
-              "Name": "Reveillon de Noël",
+              "Name": "Vendredi saint",
               "Language": "French"
             }
           ],
@@ -24,8 +29,6 @@
         {
           "Name": "Christmas 2nd Day",
           "RuleDate": "12-26",
-          "RuleObserved": null,
-          "RuleDuration": null,
           "Free": true,
           "Translations": [
             {
@@ -34,31 +37,149 @@
             }
           ],
           "Tags": []
-        },
-        {
-          "Name": "New Year's Eve",
-          "RuleDate": "12-31",
-          "RuleObserved": null,
-          "RuleDuration": null,
-          "Free": true,
-          "Translations": [
-            {
-              "Name": "St sylvestre",
-              "Language": "French"
-            }
-          ],
-          "Tags": []
         }
-      ],
-      "From": null
+      ]
     },
     {
       "Key": "68",
       "Periods": [],
       "From": "67"
+    },
+    {
+      "Key": "971",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "5-27",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "972",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "5-22",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "973",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "6-10",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "974",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "12-20",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "976",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "4-27",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "977",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "10-9",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "978",
+      "Periods": [
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "5-27",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": [],
+          "YearEnd": 2017
+        },
+        {
+          "Name": "Abolition of Slavery",
+          "RuleDate": "5-28",
+          "Free": true,
+          "Translations": [
+            {
+              "Name": "Abolition de l'esclavage",
+              "Language": "French"
+            }
+          ],
+          "Tags": [],
+          "YearStart": 2018
+        }
+      ]
     }
   ],
-  "Url": "https://www.joursferies.fr/",
+  "Url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F2405",
   "Periods": [
     {
       "Name": "All Saints' Day",
@@ -173,23 +294,16 @@
       "Tags": []
     },
     {
-      "Name": "Good Friday",
-      "RuleDate": "([EASTER]) - 2",
-      "Free": true,
-      "Translations": [],
-      "Tags": []
-    },
-    {
       "Name": "Easter Sunday",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Pentecost",
       "RuleDate": "[EASTER] + 49",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

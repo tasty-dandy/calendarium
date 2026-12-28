@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Portugal",
+  "Url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475",
   "Regions": [],
   "Periods": [
     {
@@ -22,7 +23,7 @@
     {
       "Name": "Carnival",
       "RuleDate": "([EASTER]) - 47",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -106,21 +107,21 @@
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

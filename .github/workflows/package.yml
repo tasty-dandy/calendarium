@@ -2,7 +2,7 @@ name: Package
 
 # Creates a delivery package at each delivery on the main branch: a GitHub
 # release holding the command line tool for each platform. Publishing the
-# library on crates.io is a separate step, see release.yml.
+# library on crates.io is done by release.yml.
 
 on:
   push:

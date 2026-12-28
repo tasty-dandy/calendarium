@@ -255,13 +255,15 @@ fn csv_field(text: String) -> String {
 fn show(args: &Show, out: &mut impl Write) -> Result<ExitCode> {
     let cal = args.source.load()?;
     let d = args.date;
-    let events = |key| -> calendarium::Result<Vec<Arc<EventDate>>> {
+    let events = |key| -> calendarium::Result<Vec<RegionalEvent>> {
         let identified = cal.get_date(d, &args.country, args.region.as_deref(), key)?;
-        Ok(identified.map(|i| i.events).unwrap_or_default())
+        Ok(dedupe_events(
+            &identified.map(|i| i.events).unwrap_or_default(),
+        ))
     };
     let actual = events(DateKey::Actual)?;
     let mut shifted_in = events(DateKey::Observed)?;
-    shifted_in.retain(|event| event.is_shifted());
+    shifted_in.retain(|row| row.event.is_shifted());
 
     if actual.is_empty() && shifted_in.is_empty() {
         writeln!(out, "{d}: no festivity for {}", args.country)?;
@@ -275,21 +277,21 @@ fn show(args: &Show, out: &mut impl Write) -> Result<ExitCode> {
             "worked"
         }
     };
-    let region = |event: &EventDate| match event.region.as_str() {
-        "" => String::new(),
-        region => format!(" [{region}]"),
+    let region = |regions: &[String]| match regions {
+        [] => String::new(),
+        regions => format!(" [{}]", regions.join(",")),
     };
-    for event in &actual {
+    for RegionalEvent { event, regions } in &actual {
         let note = if event.is_shifted() {
             format!(", observed {}", event.observed)
         } else {
             String::new()
         };
-        let (name, free, region) = (&event.name, free(event), region(event));
+        let (name, free, region) = (&event.name, free(event), region(regions));
         writeln!(out, "{d}: {name} ({free}{note}){region}")?;
     }
-    for event in &shifted_in {
-        let (name, free, region) = (&event.name, free(event), region(event));
+    for RegionalEvent { event, regions } in &shifted_in {
+        let (name, free, region) = (&event.name, free(event), region(regions));
         let date = event.date;
         writeln!(
             out,
