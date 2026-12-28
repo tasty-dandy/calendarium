@@ -415,10 +415,15 @@ Releases are published by `.github/workflows/release.yml` when a `v*` tag is
 pushed, or manually from the **Actions** tab on `main`. Bump `version` in
 `Cargo.toml` first.
 
-The workflow uses crates.io **trusted publishing** (no stored token). It
-requires a first `cargo publish` by hand, then registering the publisher in the
-settings of the crate with repository `tasty-dandy/calendarium`, workflow
-`release.yml` and environment `crates-io`.
+The workflow uses crates.io **trusted publishing** (no stored token). It only
+works once the crate exists, so the first version is published with a token:
+
+1. store a crates.io token limited to `publish-new` as the secret
+   `CARGO_REGISTRY_TOKEN` of the GitHub environment `crates-io`;
+2. run the workflow on `main`;
+3. register the publisher in the settings of the crate with repository
+   `tasty-dandy/calendarium`, workflow `release.yml` and environment `crates-io`;
+4. delete the secret and revoke the token.
 
 ## License
 
