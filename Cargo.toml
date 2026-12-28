@@ -1,0 +1,39 @@
+[workspace]
+members = ["xtask"]
+
+[package]
+name = "calendarium"
+version = "0.4.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Referential of computed dates (public holidays and observances) driven by per-country JSON rule files."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/tasty-dandy/calendarium"
+keywords = ["holidays", "calendar", "dates", "easter", "hijri"]
+categories = ["date-and-time", "command-line-utilities"]
+include = ["/src", "/data", "/tests", "/build.rs", "/README.md", "/LICENSE"]
+
+[features]
+default = ["cli", "http"]
+# the `calendarium` binary
+cli = ["dep:clap"]
+# loading of TOCs and configurations over http(s)
+http = ["dep:ureq"]
+
+[[bin]]
+name = "calendarium"
+path = "src/main.rs"
+required-features = ["cli"]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+clap = { version = "4", features = ["derive"], optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+ureq = { version = "3", features = ["platform-verifier"], optional = true }
+url = "2"
+
+[dev-dependencies]
+tempfile = "3"

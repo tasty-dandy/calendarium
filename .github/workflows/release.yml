@@ -1,0 +1,47 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:  # manual release from the Actions tab (run it on main)
+
+jobs:
+  publish:
+    # publish only from a version tag or a manual run on main
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # crates.io "trusted publishing": register this repository + workflow +
+    # environment in the settings of the crate -- no API token needed.
+    environment: crates-io
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo test --workspace --locked
+      - name: Look for this version on crates.io
+        id: version
+        run: |
+          # tagging an already-published version (e.g. laying the tag down
+          # after a manual release) must be a green no-op
+          version=$(cargo pkgid | sed 's/.*[#@]//')
+          status=$(curl -sS -o versions.txt -w '%{http_code}' https://index.crates.io/ca/le/calendarium)
+          case "$status" in
+            200) ;;
+            404) : > versions.txt ;;
+            *) echo "unexpected status $status from crates.io"; exit 1 ;;
+          esac
+          if grep -qF "\"vers\":\"$version\"" versions.txt; then
+            echo "published=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          fi
+          rm versions.txt
+      - uses: rust-lang/crates-io-auth-action@v1
+        if: steps.version.outputs.published == 'false'
+        id: auth
+      - run: cargo publish --locked
+        if: steps.version.outputs.published == 'false'
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
