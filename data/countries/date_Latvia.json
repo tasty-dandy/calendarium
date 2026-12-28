@@ -3,6 +3,7 @@
   "Country": "Latvia",
   "Culture": "lv-LV",
   "Calendar": "Gregorian",
+  "Url": "https://likumi.lv/ta/id/72608",
   "Regions": [],
   "Periods": [
     {
@@ -180,6 +181,47 @@
         }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Whit Sunday",
+      "RuleDate": "([EASTER]) + 49",
+      "Free": true,
+      "Translations": [],
+      "Tags": []
+    },
+    {
+      "Name": "Ice Hockey Bronze Medal Day",
+      "RuleDate": "5-29",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Song and Dance Festival closing day",
+      "RuleDate": "7-9",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "every five years, date set by the government"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Visit of Pope Francis",
+      "RuleDate": "9-24",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "once only"
+      ],
+      "YearStart": 2018,
+      "YearEnd": 2018
     }
   ]
 }

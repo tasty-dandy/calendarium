@@ -317,10 +317,13 @@ Concretely:
 
 ## Data tiers
 
-* `data/countries/` — verified configurations (111 countries — the whole
-  referential). Each was reviewed against its official holiday list, with
-  substitute-day and moving rules encoded (see the per-country git
-  history), and is pinned by a golden snapshot in `tests/golden/`.
+* `data/countries/` — the 111 countries of the referential, each pinned by a
+  golden snapshot in `tests/golden/`. 18 of them have been compared with
+  their official holiday list: Andorra, Austria, Belgium, Bulgaria, Croatia,
+  Czechia, Estonia, Finland, France, Germany, Italy, Latvia, Lithuania,
+  Luxembourg, Poland, Portugal, Slovakia and Sweden. Their source is in the
+  `Url` of the file and their legal holidays are written by hand in
+  `tests/legal_holidays.rs`. The review of the others is in progress.
 * `data/countries/not_checked/` — staging area for new, not yet verified
   configurations (currently empty); they load only with
   `Calendarium::bundled_with_not_checked()` or the CLI flag `--all`.
