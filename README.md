@@ -318,12 +318,13 @@ Concretely:
 ## Data tiers
 
 * `data/countries/` — the 111 countries of the referential, each pinned by a
-  golden snapshot in `tests/golden/`. 18 of them have been compared with
-  their official holiday list: Andorra, Austria, Belgium, Bulgaria, Croatia,
-  Czechia, Estonia, Finland, France, Germany, Italy, Latvia, Lithuania,
-  Luxembourg, Poland, Portugal, Slovakia and Sweden. Their source is in the
-  `Url` of the file and their legal holidays are written by hand in
-  `tests/legal_holidays.rs`. The review of the others is in progress.
+  golden snapshot in `tests/golden/`. 28 of them have been compared with their
+  official holiday list: Andorra, Armenia, Austria, Azerbaijan, Belgium,
+  Bulgaria, Costa Rica, Croatia, Czechia, Ecuador, Estonia, Finland, France,
+  Germany, Italy, Latvia, Lithuania, Luxembourg, Macao, Malta, Monaco,
+  Nicaragua, Peru, Philippines, Poland, Portugal, Slovakia and Sweden. Their
+  source is in the `Url` of the file and their legal holidays are written by
+  hand in `tests/legal_holidays.rs`. The review of the others is in progress.
 * `data/countries/not_checked/` — staging area for new, not yet verified
   configurations (currently empty); they load only with
   `Calendarium::bundled_with_not_checked()` or the CLI flag `--all`.
