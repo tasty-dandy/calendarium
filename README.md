@@ -66,6 +66,11 @@ fn main() -> calendarium::Result<()> {
     // a sliding window of 60 days
     cal.get_next_dates(d, "France", 60, &[])?;
 
+    // festivities left out because their date is not published yet
+    for period in cal.get_unpublished(2028, "Singapore", None)? {
+        println!("{} is missing", period.name); // Deepavali
+    }
+
     // index by observed date instead of actual date
     cal.get_dates(2024, "France", "", DateKey::Observed)?;
 
@@ -235,6 +240,12 @@ Available in any rule as `[NAME]`:
 | `[DONGZHI]` | East Asian winter solstice festival (UTC+8) |
 | `[DEEPAVALI]` | Gazetted Deepavali dates (2020–2027) |
 | `[MAKHA_BUCHA]` / `[VISAKHA_BUCHA]` / `[ASARNHA_BUCHA]` | Thai Buddhist holidays, gazetted dates (2020–2027) |
+
+The gazetted dates are published by the authorities year after year. After the
+last known year the festivity is left out of the results, and
+`Calendarium::get_unpublished` (a warning on the command line) tells which ones
+are missing. The `YearEnd` of such a period is the last year of its table; an
+earlier `YearEnd` means that the festivity was abolished.
 
 The registry is extensible:
 

@@ -458,6 +458,19 @@ impl DateRule {
         &self.source
     }
 
+    /// The named computed date the rule starts from, if any.
+    pub(crate) fn function(&self) -> Option<&str> {
+        let mut node = &self.expression;
+        // operations only accept a date on their left
+        while let Node::Operation(left, ..) = node {
+            node = left;
+        }
+        match node {
+            Node::Function(name) => Some(name),
+            _ => None,
+        }
+    }
+
     /// Gregorian dates of the rule for a year expressed in `calendar` (e.g.
     /// the Hijri year when the period uses the Hijri calendar).
     pub fn evaluate(&self, year: i32, calendar: Calendar) -> Result<Vec<NaiveDate>> {
