@@ -97,10 +97,20 @@ function update() {
   const place = countries.get(country).name + (region ? `, région ${region}` : "");
   $("summary").textContent =
     `${place} : ${count} ${count > 1 ? "jours chômés" : "jour chômé"} en ${year}`;
+  $("unpublished").textContent = unpublishedNote(result.unpublished, year);
+  $("unpublished").hidden = result.unpublished.length === 0;
   showMonths(year, result);
   showList(result.events);
   updateDay();
   updateRule();
+}
+
+/** The official date of some festivities is published year after year. */
+function unpublishedNote(names, year) {
+  const list = new Intl.ListFormat("fr").format(names);
+  return names.length > 1
+    ? `Il manque des fêtes : ${list}. Leur date officielle pour ${year} n'est pas encore connue ici.`
+    : `Il manque une fête : ${list}. Sa date officielle pour ${year} n'est pas encore connue ici.`;
 }
 
 function showMonths(year, { events, free }) {
@@ -182,6 +192,10 @@ function updateDay() {
     return el("li", {}, label(event) + note);
   });
   $("day-result").replaceChildren(el("p", { className: "answer" }, answer), el("ul", {}, ...events));
+  if (!result.free && result.unpublished.length) {
+    const note = unpublishedNote(result.unpublished, Number(date.slice(0, 4)));
+    $("day-result").append(el("p", { className: "notice" }, note));
+  }
 }
 
 function updateRule() {
