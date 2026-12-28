@@ -125,15 +125,18 @@ mod tests {
             .find(|c| c["country"] == "France")
             .unwrap();
         assert_eq!(france["culture"], "fr-FR");
-        assert_eq!(france["regions"], json!(["67", "68"]));
+        assert_eq!(
+            france["regions"],
+            json!(["57", "67", "68", "971", "972", "973", "974", "976", "977", "978"])
+        );
     }
 
     #[test]
     fn computes_a_year() {
         let national = parse(year("France", "", 2026));
         let regional = parse(year("France", "67", 2026));
-        assert_eq!(national["events"].as_array().unwrap().len(), 14);
-        assert_eq!(regional["events"].as_array().unwrap().len(), 17);
+        assert_eq!(national["events"].as_array().unwrap().len(), 13);
+        assert_eq!(regional["events"].as_array().unwrap().len(), 15);
         assert!(year("France", "99", 2026).is_err());
     }
 

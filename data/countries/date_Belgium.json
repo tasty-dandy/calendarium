@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Belgium",
+  "Url": "https://emploi.belgique.be/fr/themes/jours-feries-et-conges/jours-feries",
   "Regions": [],
   "Periods": [
     {
@@ -43,7 +44,7 @@
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -57,7 +58,7 @@
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -85,7 +86,7 @@
     {
       "Name": "Pentecost",
       "RuleDate": "([EASTER]) + 49",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -99,35 +100,35 @@
     {
       "Name": "Epiphany",
       "RuleDate": "1-6",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "King's Feast",
       "RuleDate": "11-15",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "St. Nicholas",
       "RuleDate": "12-6",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }
