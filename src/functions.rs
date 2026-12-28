@@ -89,6 +89,12 @@ fn coverage(table: Table) -> (i32, i32) {
     (table[0].0, table[table.len() - 1].0)
 }
 
+/// Last year of a gazetted table, `None` for the other functions.
+pub(crate) fn last_gazetted_year(name: &str) -> Option<i32> {
+    let (_, table) = GAZETTED.iter().find(|(gazetted, _)| *gazetted == name)?;
+    Some(coverage(table).1)
+}
+
 fn gazetted(name: &str, table: Table, year: i32) -> Result<NaiveDate> {
     let &(_, month, day) = table.iter().find(|entry| entry.0 == year).ok_or_else(|| {
         let (first, last) = coverage(table);

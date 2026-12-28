@@ -10,6 +10,7 @@ use chrono::{Datelike, NaiveDate};
 
 use crate::calendars::{add_days, check_year, make_date, Calendar};
 use crate::error::{Error, Result};
+use crate::functions::last_gazetted_year;
 use crate::loader::{load_bundled, load_directory};
 use crate::models::{CountryConfiguration, EventDate, IdentifiedDate, Period};
 use crate::rules::{DateRule, ObservedRule};
@@ -280,6 +281,44 @@ impl Calendarium {
         Ok(result)
     }
 
+    /// Festivities of a year whose date is not known yet, which the other
+    /// queries leave out.
+    ///
+    /// The date of some festivities is not computed but published by the
+    /// authorities, year after year: see
+    /// [`gazetted_coverage`](crate::gazetted_coverage). A festivity abolished
+    /// before the last published year is not listed, nor are years before the
+    /// first published one. With `region` set to `None` every region of the
+    /// country is searched.
+    ///
+    /// ```
+    /// let cal = calendarium::Calendarium::bundled()?;
+    /// let missing = cal.get_unpublished(2028, "Singapore", None)?;
+    /// assert_eq!(missing[0].name, "Deepavali");
+    /// # Ok::<(), calendarium::Error>(())
+    /// ```
+    pub fn get_unpublished(
+        &self,
+        year: i32,
+        country: &str,
+        region: Option<&str>,
+    ) -> Result<Vec<Period>> {
+        check_year(year)?;
+        let regions = match region {
+            Some(region) => vec![region],
+            None => self.rule_sets(country)?,
+        };
+        let mut result: Vec<Period> = Vec::new();
+        for region in regions {
+            for compiled in self.rules_of(country, region)? {
+                if compiled.is_unpublished(year) && !result.contains(&compiled.period) {
+                    result.push(compiled.period.clone());
+                }
+            }
+        }
+        Ok(result)
+    }
+
     // -- internals ---------------------------------------------------------
 
     /// Region keys of the rule sets of a country, the country-level one (`""`)
@@ -298,6 +337,20 @@ impl Calendarium {
             });
         }
         Ok(regions)
+    }
+
+    /// Compiled periods of a country and region.
+    fn rules_of(&self, country: &str, region: &str) -> Result<&[Arc<CompiledPeriod>]> {
+        let key = (country.to_owned(), region.to_owned());
+        if let Some(rules) = self.rules.get(&key) {
+            return Ok(rules);
+        }
+        self.rule_sets(country)?; // fails for an unknown country
+        Err(Error::UnknownRegion {
+            country: key.0,
+            region: key.1,
+            known: join_or_none(self.regions(country)),
+        })
     }
 
     /// Events of a year indexed by observed date.
@@ -327,17 +380,9 @@ impl Calendarium {
     /// Events of a year indexed by actual date, cached.
     fn build(&self, year: i32, country: &str, region: &str) -> Result<Arc<DateMap>> {
         check_year(year)?;
-        let rules_key = (country.to_owned(), region.to_owned());
-        let Some(rules) = self.rules.get(&rules_key) else {
-            self.rule_sets(country)?; // fails for an unknown country
-            return Err(Error::UnknownRegion {
-                country: country.to_owned(),
-                region: region.to_owned(),
-                known: join_or_none(self.regions(country)),
-            });
-        };
+        let rules = self.rules_of(country, region)?;
 
-        let key = (year, rules_key.0, rules_key.1);
+        let key = (year, country.to_owned(), region.to_owned());
         let cached = self
             .cache
             .read()
@@ -362,6 +407,18 @@ impl Calendarium {
 }
 
 impl CompiledPeriod {
+    /// True when the festivity exists in `year` but its date is still to be
+    /// published. Its `YearEnd` is the last year of the gazetted table; an
+    /// earlier one means that it was abolished.
+    fn is_unpublished(&self, year: i32) -> bool {
+        let last = self.date_rule.function().and_then(last_gazetted_year);
+        last.is_some_and(|last| {
+            year > last
+                && self.period.year_start.is_none_or(|start| year >= start)
+                && self.period.year_end.is_none_or(|end| end >= last)
+        })
+    }
+
     /// Add the events of a Gregorian year to `result`.
     fn apply(&self, result: &mut DateMap, year: i32, country: &str, region: &str) -> Result<()> {
         let gregorian = self.calendar == Calendar::Gregorian;

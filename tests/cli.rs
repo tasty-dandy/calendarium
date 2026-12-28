@@ -131,3 +131,13 @@ fn unknown_country() {
     assert_eq!(code, 2);
     assert!(err.starts_with("error: unknown country 'Atlantis'"));
 }
+
+#[test]
+fn warns_about_unpublished_dates() {
+    let warning = "warning: Singapore 2028: date not published yet: Deepavali\n";
+    let (code, out, err) = calendarium(&["compute", "2027", "Singapore", "--years", "2"]);
+    assert_eq!((code, err.as_str()), (0, warning));
+    assert!(!out.contains("warning"));
+    let (_, _, err) = calendarium(&["show", "2028-08-09", "Singapore"]);
+    assert_eq!(err, warning);
+}

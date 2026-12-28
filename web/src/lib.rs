@@ -5,7 +5,7 @@
 
 use std::sync::LazyLock;
 
-use calendarium::chrono::NaiveDate;
+use calendarium::chrono::{Datelike, NaiveDate};
 use calendarium::{Calendarium, CountryConfiguration, DateKey, EventDate, IdentifiedDate, Period};
 use serde_json::{json, Value};
 use wasm_bindgen::prelude::wasm_bindgen;
@@ -32,8 +32,9 @@ pub fn countries() -> String {
     Value::from(countries).to_string()
 }
 
-/// Festivities of a year: `{events: [event], free: [date]}`, where `free` lists
-/// the non-working days.
+/// Festivities of a year: `{events: [event], free: [date], unpublished: [name]}`,
+/// where `free` lists the non-working days and `unpublished` the festivities
+/// whose date is not known yet.
 #[wasm_bindgen]
 pub fn year(country: &str, region: &str, year: i32) -> Result<String> {
     let dates = |key| {
@@ -51,11 +52,13 @@ pub fn year(country: &str, region: &str, year: i32) -> Result<String> {
         .filter(|identified| identified.free())
         .map(|identified| identified.date.to_string())
         .collect();
-    Ok(json!({ "events": events, "free": free }).to_string())
+    let unpublished = unpublished(country, region, year)?;
+    Ok(json!({ "events": events, "free": free, "unpublished": unpublished }).to_string())
 }
 
-/// Festivities of an ISO date: `{free: bool, events: [event]}`, including those
-/// observed that day but falling on another one.
+/// Festivities of an ISO date: `{free: bool, events: [event], unpublished:
+/// [name]}`, including those observed that day but falling on another one;
+/// `unpublished` is the one of the year.
 #[wasm_bindgen]
 pub fn day(country: &str, region: &str, date: &str) -> Result<String> {
     let date: NaiveDate = date.parse().map_err(|_| format!("invalid date '{date}'"))?;
@@ -78,7 +81,15 @@ pub fn day(country: &str, region: &str, date: &str) -> Result<String> {
         .map(|event| event_json(event))
         .collect();
     let free = observed.is_some_and(|identified| identified.free());
-    Ok(json!({ "free": free, "events": events }).to_string())
+    let unpublished = unpublished(country, region, date.year())?;
+    Ok(json!({ "free": free, "events": events, "unpublished": unpublished }).to_string())
+}
+
+fn unpublished(country: &str, region: &str, year: i32) -> Result<Vec<String>> {
+    let periods = ENGINE
+        .get_unpublished(year, country, Some(region))
+        .map_err(|e| e.to_string())?;
+    Ok(periods.into_iter().map(|period| period.name).collect())
 }
 
 /// ISO dates produced in a Gregorian year by a rule written in `calendar`.
@@ -151,6 +162,15 @@ mod tests {
         let free = parse(year("United_Kingdom", "", 2027))["free"].clone();
         assert!(free.as_array().unwrap().contains(&json!("2027-12-27")));
         assert!(day("France", "", "2027-02-30").is_err());
+    }
+
+    #[test]
+    fn tells_the_missing_dates() {
+        let missing = |year_| parse(year("Singapore", "", year_))["unpublished"].clone();
+        assert_eq!(missing(2027), json!([]));
+        assert_eq!(missing(2028), json!(["Deepavali"]));
+        let day = parse(day("Singapore", "", "2028-10-17"));
+        assert_eq!(day["unpublished"], json!(["Deepavali"]));
     }
 
     #[test]

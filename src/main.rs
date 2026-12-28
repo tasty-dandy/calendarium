@@ -14,7 +14,7 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 use std::sync::Arc;
 
-use calendarium::chrono::NaiveDate;
+use calendarium::chrono::{Datelike, NaiveDate};
 use calendarium::snapshot::{dedupe_events, RegionalEvent};
 use calendarium::{registered_functions, Calendarium, DateKey, EventDate};
 use clap::{Args, Parser, Subcommand};
@@ -189,6 +189,7 @@ fn compute(args: &Compute, out: &mut impl Write) -> Result<ExitCode> {
     };
 
     let mut events: Vec<Arc<EventDate>> = Vec::new();
+    let mut unpublished = Vec::new();
     for country in countries {
         for year in args.year..args.year.saturating_add(args.years.into()) {
             let dates = match &args.region {
@@ -196,7 +197,16 @@ fn compute(args: &Compute, out: &mut impl Write) -> Result<ExitCode> {
                 None => cal.get_all_dates(year, country, DateKey::Actual)?,
             };
             events.extend(dates.into_values().flat_map(|identified| identified.events));
+            unpublished.extend(unpublished_note(
+                &cal,
+                year,
+                country,
+                args.region.as_deref(),
+            )?);
         }
+    }
+    for note in unpublished {
+        eprintln!("{note}");
     }
     let rows = dedupe_events(&events);
 
@@ -219,6 +229,22 @@ fn compute(args: &Compute, out: &mut impl Write) -> Result<ExitCode> {
         writeln!(out)?;
     }
     Ok(ExitCode::SUCCESS)
+}
+
+/// Warning about the festivities left out of a year, printed on the standard
+/// error output so that the results stay the same.
+fn unpublished_note(
+    cal: &Calendarium,
+    year: i32,
+    country: &str,
+    region: Option<&str>,
+) -> calendarium::Result<Option<String>> {
+    let missing = cal.get_unpublished(year, country, region)?;
+    let names: Vec<&str> = missing.iter().map(|period| period.name.as_str()).collect();
+    Ok((!names.is_empty()).then(|| {
+        let names = names.join(", ");
+        format!("warning: {country} {year}: date not published yet: {names}")
+    }))
 }
 
 /// Same columns and formats as the `compute` command of the original C#
@@ -264,6 +290,9 @@ fn show(args: &Show, out: &mut impl Write) -> Result<ExitCode> {
     let actual = events(DateKey::Actual)?;
     let mut shifted_in = events(DateKey::Observed)?;
     shifted_in.retain(|row| row.event.is_shifted());
+    if let Some(note) = unpublished_note(&cal, d.year(), &args.country, args.region.as_deref())? {
+        eprintln!("{note}");
+    }
 
     if actual.is_empty() && shifted_in.is_empty() {
         writeln!(out, "{d}: no festivity for {}", args.country)?;
