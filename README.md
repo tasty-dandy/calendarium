@@ -11,7 +11,13 @@ Rust port of [gaelgael5/calendarium](https://github.com/gaelgael5/calendarium)
 are reused as-is and embedded in the library, so the `calendarium` binary is
 self-contained.
 
+Try it in the browser: <https://tasty-dandy.github.io/calendarium/> (static
+page in French, running the engine compiled to WebAssembly).
+
 ## Installation
+
+Download the binary of your platform from the
+[releases](https://github.com/tasty-dandy/calendarium/releases), or build it:
 
 ```bash
 cargo install --git https://github.com/tasty-dandy/calendarium calendarium
@@ -380,6 +386,28 @@ cargo test --workspace
 cargo clippy --workspace --all-targets
 cargo fmt --all
 ```
+
+### Static page
+
+The page lives in `web/`: `web/src/lib.rs` is the engine's WebAssembly
+interface, `web/site/` the HTML, CSS and JavaScript. To build it into
+`target/www/`:
+
+```bash
+rustup target add wasm32-unknown-unknown
+cargo install wasm-bindgen-cli --locked --version 0.2.131  # same as web/Cargo.toml
+cargo xtask build-site
+```
+
+Serve that folder over HTTP to try it (`file://` does not load WebAssembly).
+`.github/workflows/pages.yml` publishes it on GitHub Pages at each push on the
+`dev` branch.
+
+## Delivery
+
+* `dev`: each push publishes the static page (`pages.yml`);
+* `main`: each push creates a GitHub release `v<version>-build.<n>` with the
+  binaries for Linux, macOS and Windows (`package.yml`).
 
 ## Releasing to crates.io
 

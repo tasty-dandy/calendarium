@@ -1,0 +1,54 @@
+name: Pages
+
+# Publishes the static page of web/ at each delivery on the dev branch.
+# Requires, in the repository settings: Pages > Source = GitHub Actions, and
+# the dev branch allowed in Environments > github-pages.
+
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal --target wasm32-unknown-unknown && rustup default stable
+      - name: Version of wasm-bindgen
+        id: wasm-bindgen
+        run: |
+          spec=$(cargo pkgid --package wasm-bindgen)
+          echo "version=${spec##*@}" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/.cargo/bin/wasm-bindgen
+          key: wasm-bindgen-${{ runner.os }}-${{ steps.wasm-bindgen.outputs.version }}
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: cargo install wasm-bindgen-cli --locked --version ${{ steps.wasm-bindgen.outputs.version }}
+      - run: cargo test --package calendarium-web --locked
+      - run: cargo xtask build-site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: target/www
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment

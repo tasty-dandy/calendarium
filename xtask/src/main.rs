@@ -6,7 +6,7 @@
 use std::error::Error;
 use std::fs;
 use std::path::{Path, PathBuf};
-use std::process::ExitCode;
+use std::process::{Command, ExitCode};
 
 use calendarium::snapshot::snapshot_rows;
 use calendarium::{gazetted_coverage, load_directory, Calendarium, CountryConfiguration};
@@ -54,6 +54,11 @@ enum Task {
     /// Writes toc.txt (URIs relative to the TOC location) and toc.full.txt
     /// (absolute URLs pointing at this repository).
     UpdateToc,
+    /// Build the static page of web/ into target/www/
+    ///
+    /// Requires the wasm32-unknown-unknown target and the wasm-bindgen CLI, in
+    /// the version pinned by web/Cargo.toml.
+    BuildSite,
 }
 
 fn main() -> ExitCode {
@@ -65,6 +70,7 @@ fn main() -> ExitCode {
             all_checked,
         } => update_golden(countries, all_checked),
         Task::UpdateToc => update_toc(),
+        Task::BuildSite => build_site(),
     };
     match result {
         Ok(()) => ExitCode::SUCCESS,
@@ -234,6 +240,42 @@ fn update_toc() -> Result<()> {
 
     write_lines(&data_directory().join("toc.txt"), &relative)?;
     write_lines(&data_directory().join("toc.full.txt"), &absolute)
+}
+
+fn build_site() -> Result<()> {
+    let target = root().join("target");
+    let site = target.join("www");
+    let web = "calendarium-web";
+
+    run(Command::new(env!("CARGO"))
+        .current_dir(root())
+        .args(["build", "--locked", "--package", web, "--profile", "site"])
+        .args(["--target", "wasm32-unknown-unknown", "--target-dir"])
+        .arg(&target))?;
+
+    if site.exists() {
+        fs::remove_dir_all(&site)?;
+    }
+    fs::create_dir_all(&site)?;
+    for entry in fs::read_dir(root().join("web/site"))? {
+        let entry = entry?;
+        fs::copy(entry.path(), site.join(entry.file_name()))?;
+    }
+    run(Command::new("wasm-bindgen")
+        .args(["--target", "web", "--no-typescript", "--out-dir"])
+        .arg(site.join("pkg"))
+        .arg(target.join("wasm32-unknown-unknown/site/calendarium_web.wasm")))?;
+    println!("wrote {}", site.display());
+    Ok(())
+}
+
+fn run(command: &mut Command) -> Result<()> {
+    let program = command.get_program().to_string_lossy().into_owned();
+    let status = command.status().map_err(|e| format!("{program}: {e}"))?;
+    if !status.success() {
+        return Err(format!("{program} failed: {status}").into());
+    }
+    Ok(())
 }
 
 fn write_lines(path: &Path, lines: &[String]) -> Result<()> {
