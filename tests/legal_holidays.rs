@@ -775,6 +775,32 @@ fn third_batch() {
     }
 }
 
+/// Ten of the public holidays of Macao bind private employers (labour law
+/// 7/2008, article 44); the others are optional for them.
+#[test]
+fn macao_mandatory_holidays() {
+    let cal = cal();
+    let mandatory: Vec<_> = date(2026, 1, 1)
+        .iter_days()
+        .take(365)
+        .filter(|day| cal.is_mandatory(*day, "Macao_S_A_R", "").unwrap())
+        .map(|day| (day.month(), day.day()))
+        .collect();
+    let expected = [
+        (1, 1),
+        (2, 17),
+        (2, 18),
+        (2, 19),
+        (4, 5),
+        (5, 1),
+        (9, 26),
+        (10, 1),
+        (10, 18),
+        (12, 20),
+    ];
+    assert_eq!(mandatory, expected);
+}
+
 #[test]
 fn third_batch_changes() {
     let expected: [(&str, Changes); 8] = [

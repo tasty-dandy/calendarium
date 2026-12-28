@@ -163,6 +163,9 @@ fn review_country(country: &str, years: &[i32]) -> Result<()> {
     for p in &configuration.periods {
         let free = if p.free { "free" } else { "WORKED" };
         print!("  {:42} {:28} {free}", p.name, p.rule_date);
+        if p.optional {
+            print!("  optional");
+        }
         if let Some(calendar) = &p.calendar {
             print!("  cal={calendar}");
         }

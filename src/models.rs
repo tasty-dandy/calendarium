@@ -34,6 +34,9 @@ pub struct Period {
     /// Rule computing the end date of a multi-day festivity.
     pub rule_duration: Option<String>,
     pub free: bool,
+    /// Public holiday that employers may choose not to give. Only meaningful
+    /// for a `free` period; a free period is mandatory by default.
+    pub optional: bool,
     /// Calendar name; `None` inherits the calendar of the country.
     pub calendar: Option<String>,
     pub translations: Vec<Translation>,
@@ -63,6 +66,8 @@ struct RawPeriod {
     rule_duration: Option<String>,
     #[serde(default, deserialize_with = "or_default")]
     free: bool,
+    #[serde(default, deserialize_with = "or_default")]
+    optional: bool,
     #[serde(default, deserialize_with = "calendar_name")]
     calendar: Option<String>,
     #[serde(default, deserialize_with = "or_default")]
@@ -84,6 +89,7 @@ impl From<RawPeriod> for Period {
             rule_observed: raw.rule_observed,
             rule_duration: raw.rule_duration,
             free: raw.free,
+            optional: raw.optional,
             calendar: raw.calendar,
             translations: raw.translations,
             tags: raw.tags,
@@ -186,6 +192,8 @@ pub struct EventDate {
     pub date: NaiveDate,
     pub observed: NaiveDate,
     pub free: bool,
+    /// True for a public holiday that employers may choose not to give.
+    pub optional: bool,
     pub country: String,
     /// Empty for the country-level rule set.
     pub region: String,
@@ -207,6 +215,13 @@ impl EventDate {
     /// non-worked on its observed date only.
     pub fn is_free_on(&self, d: NaiveDate) -> bool {
         self.free && self.observed == d
+    }
+
+    /// True when this event makes `d` a non-working day that every employer
+    /// must give: like [`is_free_on`](Self::is_free_on), without the optional
+    /// holidays.
+    pub fn is_mandatory_on(&self, d: NaiveDate) -> bool {
+        self.is_free_on(d) && !self.optional
     }
 
     /// Name of the festivity in a language (case-insensitive).
@@ -250,6 +265,12 @@ impl IdentifiedDate {
     /// shifted away from this date does not make this date free.
     pub fn free(&self) -> bool {
         self.events.iter().any(|e| e.is_free_on(self.date))
+    }
+
+    /// True when at least one event makes this day a non-working day that
+    /// every employer must give.
+    pub fn mandatory(&self) -> bool {
+        self.events.iter().any(|e| e.is_mandatory_on(self.date))
     }
 
     /// Add the events of `other` that are not already present.

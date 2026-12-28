@@ -11,9 +11,7 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Lunar New Year",
@@ -21,9 +19,7 @@
       "Free": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Lunar New Year 2nd Day",
@@ -31,9 +27,7 @@
       "Free": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Lunar New Year 3rd Day",
@@ -41,65 +35,55 @@
       "Free": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Ching Ming Festival",
       "RuleDate": "[QINGMING]",
       "Free": true,
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Holy Saturday",
       "RuleDate": "([EASTER]) - 1",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Buddha's Birthday",
       "RuleDate": "4-8",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Tuen Ng Festival",
       "RuleDate": "5-5",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Day following Mid-Autumn Festival",
@@ -107,27 +91,22 @@
       "Free": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "National Day",
       "RuleDate": "10-1",
       "Free": true,
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "National Day 2nd Day",
       "RuleDate": "10-2",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Chung Yeung Festival",
@@ -135,63 +114,54 @@
       "Free": true,
       "Calendar": "Chinese",
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "All Souls' Day",
       "RuleDate": "11-2",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Immaculate Conception",
       "RuleDate": "12-8",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Macao SAR Establishment Day",
       "RuleDate": "12-20",
       "Free": true,
       "Translations": [],
-      "Tags": [
-        "obligatory for every employer"
-      ]
+      "Tags": []
     },
     {
       "Name": "Winter Solstice",
       "RuleDate": "[DONGZHI]",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
+      "Optional": true,
       "Translations": [],
-      "Tags": [
-        "public holiday, not obligatory for private employers"
-      ]
+      "Tags": []
     }
   ]
 }

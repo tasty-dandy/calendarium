@@ -259,6 +259,22 @@ impl Calendarium {
         Ok(dates.get(&d).is_some_and(IdentifiedDate::free))
     }
 
+    /// True when the date is a non-working day that every employer of the
+    /// country must give: [`is_free`](Self::is_free) without the optional
+    /// holidays.
+    ///
+    /// ```
+    /// let cal = calendarium::Calendarium::bundled()?;
+    /// let christmas = "2026-12-25".parse().unwrap();
+    /// assert!(cal.is_free(christmas, "Macao_S_A_R", "")?);
+    /// assert!(!cal.is_mandatory(christmas, "Macao_S_A_R", "")?);
+    /// # Ok::<(), calendarium::Error>(())
+    /// ```
+    pub fn is_mandatory(&self, d: NaiveDate, country: &str, region: &str) -> Result<bool> {
+        let dates = self.observed(d.year(), country, region)?;
+        Ok(dates.get(&d).is_some_and(IdentifiedDate::mandatory))
+    }
+
     /// Identified dates in the window `[start, start + count_days]`, for the
     /// given regions (none: the country-level rule set).
     pub fn get_next_dates(
@@ -452,6 +468,7 @@ impl CompiledPeriod {
                         date,
                         observed,
                         free: self.period.free,
+                        optional: self.period.optional,
                         country: country.to_owned(),
                         region: region.to_owned(),
                         culture: self.culture.clone(),
