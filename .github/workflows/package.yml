@@ -1,0 +1,77 @@
+name: Package
+
+# Creates a delivery package at each delivery on the main branch: a GitHub
+# release holding the command line tool for each platform. Publishing the
+# library on crates.io is a separate step, see release.yml.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          # the oldest runner, for the widest glibc compatibility
+          - os: ubuntu-22.04
+            platform: linux-x86_64
+          - os: macos-latest
+            platform: macos-arm64
+          - os: windows-latest
+            platform: windows-x86_64
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo test --workspace --locked
+      - run: cargo build --release --locked
+      - name: Archive
+        run: |
+          name=calendarium-${{ matrix.platform }}
+          mkdir "$name"
+          cp README.md LICENSE "$name"
+          if [ "$RUNNER_OS" = Windows ]; then
+            cp target/release/calendarium.exe "$name"
+            7z a "$name.zip" "$name"
+          else
+            cp target/release/calendarium "$name"
+            tar -czf "$name.tar.gz" "$name"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.platform }}
+          path: |
+            calendarium-*.zip
+            calendarium-*.tar.gz
+          if-no-files-found: error
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          # one package per delivery, even when the version does not change
+          tag="v$version-build.$GITHUB_RUN_NUMBER"
+          (cd dist && sha256sum -- * > SHA256SUMS)
+          # a re-run of this workflow completes its own release
+          gh release view "$tag" > /dev/null 2>&1 ||
+            gh release create "$tag" --target "$GITHUB_SHA" --title "Calendarium $tag" --generate-notes
+          gh release upload "$tag" dist/* --clobber

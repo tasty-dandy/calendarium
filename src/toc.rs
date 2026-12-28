@@ -54,7 +54,7 @@ impl Location {
             }
             Some("file") => Url::parse(source)
                 .ok()
-                .and_then(|url| url.to_file_path().ok())
+                .and_then(|url| file_path(&url))
                 .map(Location::Path)
                 .ok_or_else(invalid),
             _ => Ok(Location::Path(source.into())),
@@ -87,6 +87,17 @@ impl Location {
             }
         }
     }
+}
+
+#[cfg(any(unix, windows))]
+fn file_path(url: &Url) -> Option<PathBuf> {
+    url.to_file_path().ok()
+}
+
+/// There is no file system to refer to (WebAssembly in a browser).
+#[cfg(not(any(unix, windows)))]
+fn file_path(_url: &Url) -> Option<PathBuf> {
+    None
 }
 
 /// Supported URI scheme of `uri`; `None` for a path (including `C:\...`).

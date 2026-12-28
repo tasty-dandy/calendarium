@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendarium : jours fériés par pays</title>
+  <meta name="description" content="Jours fériés de 111 pays, calculés dans le navigateur.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Calendarium</h1>
+    <p>Les jours fériés de chaque pays, calculés dans ton navigateur.</p>
+  </header>
+
+  <main>
+    <form id="choice" class="fields">
+      <label>Pays <select id="country" disabled><option>Chargement…</option></select></label>
+      <label id="region-field" hidden>Région <select id="region"></select></label>
+      <label>Année <input id="year" type="number" min="1900" max="2100" required inputmode="numeric" disabled></label>
+    </form>
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <div id="results" hidden>
+      <section aria-labelledby="summary">
+        <h2 id="summary" aria-live="polite"></h2>
+        <p class="legend"><span class="free">1</span> jour chômé <span class="worked">1</span> fête non chômée</p>
+        <div id="months"></div>
+      </section>
+
+      <section aria-labelledby="list-title">
+        <h2 id="list-title">Liste des fêtes</h2>
+        <p id="empty" hidden>Aucune fête cette année-là. Essaie une autre année.</p>
+        <table id="list">
+          <thead><tr><th scope="col">Date</th><th scope="col">Fête</th><th scope="col">Jour chômé</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <section aria-labelledby="day-title">
+        <h2 id="day-title">Tester une date</h2>
+        <div class="fields">
+          <label>Date <input id="date" type="date" min="1900-01-01" max="2100-12-31"></label>
+        </div>
+        <div id="day-result" class="result" aria-live="polite"></div>
+      </section>
+
+      <section aria-labelledby="rule-title">
+        <h2 id="rule-title">Tester une règle</h2>
+        <p>Écris une règle du format Calendarium pour voir les dates qu'elle donne dans l'année choisie en haut de page.</p>
+        <div class="fields">
+          <label class="wide">Règle <input id="rule" value="[EASTER] + 39" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+          <label>Calendrier
+            <select id="calendar">
+              <option value="Gregorian">Grégorien</option>
+              <option value="Julian">Julien</option>
+              <option value="Hebrew">Hébraïque</option>
+              <option value="Hijri">Hégirien</option>
+              <option value="Persian">Persan</option>
+              <option value="Chinese">Chinois</option>
+              <option value="KoreanLunisolar">Coréen lunisolaire</option>
+              <option value="VietnameseLunisolar">Vietnamien lunisolaire</option>
+            </select>
+          </label>
+        </div>
+        <p class="examples">Exemples :
+          <button type="button" data-rule="12-25">25 décembre</button>
+          <button type="button" data-rule="(9-1) >> MONDAY">premier lundi de septembre</button>
+          <button type="button" data-rule="1-1" data-calendar="Chinese">Nouvel An chinois</button>
+        </p>
+        <div id="rule-result" class="result" aria-live="polite"></div>
+      </section>
+    </div>
+    <noscript><p class="error">Cette page a besoin de JavaScript pour calculer les dates.</p></noscript>
+  </main>
+
+  <footer>
+    <a href="https://github.com/tasty-dandy/calendarium">Code source et format des règles</a>
+  </footer>
+</body>
+</html>
