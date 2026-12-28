@@ -1,0 +1,3 @@
+# source: https://www.gov.mt/en/About%20Malta/Pages/Public%20Holidays.aspx
+# read: by the maintainer in a browser on 28 December 2026 (the site refuses automated reading)
+2026: 01-01 02-10 03-19 03-31 04-03 05-01 06-07 06-29 08-15 09-08 09-21 12-08 12-13 12-25
