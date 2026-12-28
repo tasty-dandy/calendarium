@@ -417,9 +417,11 @@ then deliver to `main`: `.github/workflows/release.yml` publishes the crate when
 its version is not on crates.io yet, and does nothing otherwise. It can also be
 run from the **Actions** tab on `main`.
 
-The workflow uses crates.io **trusted publishing** (no stored token), registered
-in the settings of the crate with repository `tasty-dandy/calendarium`, workflow
-`release.yml` and environment `crates-io`.
+The workflow uses the `CARGO_REGISTRY_TOKEN` secret of the GitHub environment
+`crates-io` when there is one. Without it, it uses crates.io **trusted
+publishing** (no stored token), registered in the settings of the crate with
+repository `tasty-dandy/calendarium`, workflow `release.yml` and environment
+`crates-io`.
 
 ## License
 
