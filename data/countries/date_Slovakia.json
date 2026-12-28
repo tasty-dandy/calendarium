@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Slovakia",
+  "Url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.print.html",
   "Regions": [],
   "Periods": [
     {
@@ -38,7 +39,8 @@
       "RuleDate": "9-1",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2023
     },
     {
       "Name": "Easter Monday",
@@ -73,7 +75,8 @@
       "RuleDate": "9-15",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2025
     },
     {
       "Name": "Labor Day",
@@ -94,14 +97,16 @@
       "RuleDate": "11-17",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2024
     },
     {
       "Name": "Liberation Day",
       "RuleDate": "5-8",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2025
     },
     {
       "Name": "St. Cyril and St. Methodius",
@@ -120,9 +125,67 @@
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
+    },
+    {
+      "Name": "Constitution Day",
+      "RuleDate": "9-1",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "public holiday, but a working day"
+      ],
+      "YearStart": 2024
+    },
+    {
+      "Name": "Freedom and Democracy Day",
+      "RuleDate": "11-17",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "public holiday, but a working day"
+      ],
+      "YearStart": 2025
+    },
+    {
+      "Name": "Liberation Day",
+      "RuleDate": "5-8",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "public holiday, but a working day"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Liberation Day",
+      "RuleDate": "5-8",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2027
+    },
+    {
+      "Name": "Virgin Mary of the Seven Sorrows",
+      "RuleDate": "9-15",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "public holiday, but a working day"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Virgin Mary of the Seven Sorrows",
+      "RuleDate": "9-15",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2027
     }
   ],
   "Culture": "sk",

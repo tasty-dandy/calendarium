@@ -274,3 +274,305 @@ fn polish_carnival() {
         );
     }
 }
+
+#[test]
+fn second_batch() {
+    let expected: [(&str, &[(u32, u32)]); 10] = [
+        // 14 days set by the yearly decree
+        (
+            "Andorra",
+            &[
+                (1, 1),
+                (1, 6),
+                (2, 16),
+                (3, 14),
+                (4, 3),
+                (4, 6),
+                (5, 1),
+                (5, 25),
+                (8, 15),
+                (9, 8),
+                (11, 1),
+                (12, 8),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        // 24 May, 6 September and 26 December fall on a weekend: their day
+        // off is the next working day
+        (
+            "Bulgaria",
+            &[
+                (1, 1),
+                (3, 3),
+                (4, 10),
+                (4, 11),
+                (4, 12),
+                (4, 13),
+                (5, 1),
+                (5, 6),
+                (9, 22),
+                (12, 24),
+                (12, 25),
+            ],
+        ),
+        (
+            "Croatia",
+            &[
+                (1, 1),
+                (1, 6),
+                (4, 5),
+                (4, 6),
+                (5, 1),
+                (5, 30),
+                (6, 4),
+                (6, 22),
+                (8, 5),
+                (8, 15),
+                (11, 1),
+                (11, 18),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        (
+            "Czechia",
+            &[
+                (1, 1),
+                (4, 3),
+                (4, 6),
+                (5, 1),
+                (5, 8),
+                (7, 5),
+                (7, 6),
+                (9, 28),
+                (10, 28),
+                (11, 17),
+                (12, 24),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        (
+            "Estonia",
+            &[
+                (1, 1),
+                (2, 24),
+                (4, 3),
+                (4, 5),
+                (5, 1),
+                (5, 24),
+                (6, 23),
+                (6, 24),
+                (8, 20),
+                (12, 24),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        (
+            "Finland",
+            &[
+                (1, 1),
+                (1, 6),
+                (4, 3),
+                (4, 5),
+                (4, 6),
+                (5, 1),
+                (5, 14),
+                (5, 24),
+                (6, 20),
+                (10, 31),
+                (12, 6),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        (
+            "Latvia",
+            &[
+                (1, 1),
+                (4, 3),
+                (4, 5),
+                (4, 6),
+                (5, 1),
+                (5, 4),
+                (5, 10),
+                (5, 24),
+                (6, 23),
+                (6, 24),
+                (11, 18),
+                (12, 24),
+                (12, 25),
+                (12, 26),
+                (12, 31),
+            ],
+        ),
+        (
+            "Lithuania",
+            &[
+                (1, 1),
+                (2, 16),
+                (3, 11),
+                (4, 5),
+                (4, 6),
+                (5, 1),
+                (5, 3),
+                (6, 7),
+                (6, 24),
+                (7, 6),
+                (8, 15),
+                (11, 1),
+                (11, 2),
+                (12, 24),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        (
+            "Slovakia",
+            &[
+                (1, 1),
+                (1, 6),
+                (4, 3),
+                (4, 6),
+                (5, 1),
+                (7, 5),
+                (8, 29),
+                (11, 1),
+                (12, 24),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+        (
+            "Sweden",
+            &[
+                (1, 1),
+                (1, 6),
+                (4, 3),
+                (4, 5),
+                (4, 6),
+                (5, 1),
+                (5, 14),
+                (5, 24),
+                (6, 6),
+                (6, 20),
+                (10, 31),
+                (12, 25),
+                (12, 26),
+            ],
+        ),
+    ];
+    for (country, days) in expected {
+        assert_eq!(free(country, "", 2026), days, "{country}");
+    }
+}
+
+/// `(year, month, day, free)`
+type Changes = &'static [(i32, u32, u32, bool)];
+
+#[test]
+fn second_batch_changes() {
+    let expected: [(&str, Changes); 4] = [
+        (
+            "Croatia",
+            &[
+                (2019, 5, 30, false),
+                (2019, 6, 25, true),
+                (2019, 10, 8, true),
+                (2019, 11, 18, false),
+                (2020, 5, 30, true),
+                (2020, 6, 25, false),
+                (2020, 10, 8, false),
+                (2020, 11, 18, true),
+            ],
+        ),
+        (
+            "Slovakia",
+            &[
+                (2023, 9, 1, true),
+                (2024, 9, 1, false),
+                (2024, 11, 17, true),
+                (2025, 11, 17, false),
+                (2027, 11, 17, false),
+                (2025, 5, 8, true),
+                (2026, 5, 8, false),
+                (2027, 5, 8, true),
+                (2025, 9, 15, true),
+                (2026, 9, 15, false),
+                (2027, 9, 15, true),
+            ],
+        ),
+        (
+            "Latvia",
+            &[
+                (2023, 5, 29, true),
+                (2024, 5, 29, false),
+                (2023, 7, 10, true),
+                (2024, 7, 9, false),
+            ],
+        ),
+        // days in lieu of a weekend, never on another holiday
+        (
+            "Bulgaria",
+            &[
+                (2021, 5, 4, true),
+                (2022, 5, 4, false),
+                (2027, 5, 4, true),
+                (2021, 12, 27, true),
+                (2021, 12, 28, true),
+                (2021, 12, 29, false),
+                (2022, 12, 27, true),
+                (2022, 12, 28, true),
+                (2022, 12, 29, false),
+                (2023, 12, 27, true),
+                (2023, 12, 28, false),
+                (2026, 12, 28, true),
+                (2026, 12, 29, false),
+            ],
+        ),
+    ];
+    let cal = cal();
+    for (country, days) in expected {
+        for &(y, m, d, free) in days {
+            assert_eq!(
+                cal.is_free(date(y, m, d), country, "").unwrap(),
+                free,
+                "{country} {y}-{m}-{d}"
+            );
+        }
+    }
+}
+
+/// Countries whose legal holidays were compared with their official list.
+const REVIEWED: [&str; 18] = [
+    "Andorra",
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Czechia",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Poland",
+    "Portugal",
+    "Slovakia",
+    "Sweden",
+];
+
+#[test]
+fn reviewed_countries_name_their_source() {
+    let configurations = calendarium::load_bundled(false).unwrap();
+    for country in REVIEWED {
+        let found = configurations.iter().find(|c| c.country == country);
+        let url = found.unwrap().url.as_deref().unwrap_or_default();
+        assert!(url.starts_with("https://"), "{country}: {url:?}");
+    }
+}

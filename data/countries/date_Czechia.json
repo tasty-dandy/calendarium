@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Czechia",
+  "Url": "https://ppropo.mpsv.cz/zakon_245_2000",
   "Regions": [],
   "Periods": [
     {
@@ -29,7 +30,7 @@
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -99,7 +100,7 @@
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -108,7 +109,8 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearStart": 2016
     }
   ],
   "Culture": "cs-CZ",

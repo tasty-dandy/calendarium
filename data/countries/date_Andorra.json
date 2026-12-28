@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Andorra",
+  "Url": "https://documents.bopa.ad/bopa-documents/038122/pdf/GD_2026_10_22_10_29_53.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -15,7 +16,7 @@
     {
       "Name": "Ascension",
       "RuleDate": "([EASTER]) + 39",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -99,7 +100,7 @@
     {
       "Name": "St. John",
       "RuleDate": "6-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -113,7 +114,7 @@
     {
       "Name": "Holy Saturday",
       "RuleDate": "([EASTER]) - 1",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -127,42 +128,42 @@
     {
       "Name": "St. Carlos Borromeo",
       "RuleDate": "11-4",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

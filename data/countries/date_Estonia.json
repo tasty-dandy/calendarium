@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Estonia",
+  "Url": "https://www.riigiteataja.ee/en/eli/ee/527122022003/consolide",
   "Regions": [],
   "Periods": [
     {
@@ -92,7 +93,7 @@
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

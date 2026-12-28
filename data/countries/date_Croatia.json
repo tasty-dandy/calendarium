@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Croatia",
+  "Url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
   "Regions": [],
   "Periods": [
     {
@@ -80,7 +81,8 @@
       "RuleDate": "6-25",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
     },
     {
       "Name": "Labor Day",
@@ -94,10 +96,11 @@
       "RuleDate": "10-8",
       "Free": true,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2019
     },
     {
-      "Name": "Croatian Uprising Day",
+      "Name": "Anti-Fascist Struggle Day",
       "RuleDate": "6-22",
       "Free": true,
       "Translations": [],
@@ -106,23 +109,61 @@
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Carnival",
       "RuleDate": "([EASTER]) - 47",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
+    },
+    {
+      "Name": "Statehood Day",
+      "RuleDate": "5-30",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Remembrance Day",
+      "RuleDate": "11-18",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "victims of the Homeland War, Vukovar and Škabrnja"
+      ],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Independence Day",
+      "RuleDate": "6-25",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "memorial day"
+      ],
+      "YearStart": 2020
+    },
+    {
+      "Name": "Day of the Croatian Parliament",
+      "RuleDate": "10-8",
+      "Free": false,
+      "Translations": [],
+      "Tags": [
+        "memorial day"
+      ],
+      "YearStart": 2020
     }
   ],
   "Culture": "hr",

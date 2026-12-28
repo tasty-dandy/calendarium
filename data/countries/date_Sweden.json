@@ -3,6 +3,7 @@
   "Country": "Sweden",
   "Culture": "sv-SE",
   "Calendar": "Gregorian",
+  "Url": "https://data.riksdagen.se/dokument/sfs-1989-253.html",
   "Regions": [],
   "Periods": [
     {
@@ -146,7 +147,7 @@
     {
       "Name": "Midsummer Eve",
       "RuleDate": "(6-19) >> FRIDAY",
-      "Free": true,
+      "Free": false,
       "Translations": [
         {
           "Language": "Swedish",
@@ -196,7 +197,7 @@
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [
         {
           "Language": "Swedish",
@@ -234,7 +235,7 @@
     {
       "Name": "New Year's Eve",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [
         {
           "Language": "Swedish",

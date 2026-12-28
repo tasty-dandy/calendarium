@@ -3,6 +3,7 @@
   "Country": "Finland",
   "Culture": "fi-FI",
   "Calendar": "Gregorian",
+  "Url": "https://evl.fi/documents/1327140/120033715/Kirkkolaki_652-2023.pdf/e02f4114-7ceb-7db1-7067-b942a08caa54",
   "Regions": [],
   "Periods": [
     {
@@ -116,7 +117,7 @@
     {
       "Name": "Midsummer Eve",
       "RuleDate": "(6-19) >> FRIDAY",
-      "Free": true,
+      "Free": false,
       "Translations": [
         {
           "Language": "Finnish",
@@ -166,7 +167,7 @@
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [
         {
           "Language": "Finnish",

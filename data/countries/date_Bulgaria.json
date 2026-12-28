@@ -3,6 +3,7 @@
   "Country": "Bulgaria",
   "Culture": "bg-BG",
   "Calendar": "Gregorian",
+  "Url": "https://www.parliament.bg/bg/24",
   "Regions": [],
   "Periods": [
     {
@@ -92,7 +93,7 @@
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : + 3",
       "Free": true,
       "Translations": [],
       "Tags": []
@@ -114,6 +115,39 @@
       "Tags": [
         "cascading compensation after 24-25 December"
       ]
+    },
+    {
+      "Name": "Labour Day (day in lieu)",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "1 May on the Saturday of Easter: the next working day is the Tuesday"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Labour Day (day in lieu)",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "1 May on the Saturday of Easter: the next working day is the Tuesday"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Labour Day (day in lieu)",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [],
+      "Tags": [
+        "1 May on the Saturday of Easter: the next working day is the Tuesday"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
     }
   ]
 }
