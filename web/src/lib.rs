@@ -32,9 +32,10 @@ pub fn countries() -> String {
     Value::from(countries).to_string()
 }
 
-/// Festivities of a year: `{events: [event], free: [date], unpublished: [name]}`,
-/// where `free` lists the non-working days and `unpublished` the festivities
-/// whose date is not known yet.
+/// Festivities of a year: `{events: [event], free: [date], optional: [date],
+/// unpublished: [name]}`, where `free` lists the non-working days, `optional`
+/// those of them that employers may choose not to give and `unpublished` the
+/// festivities whose date is not known yet.
 #[wasm_bindgen]
 pub fn year(country: &str, region: &str, year: i32) -> Result<String> {
     let dates = |key| {
@@ -47,17 +48,24 @@ pub fn year(country: &str, region: &str, year: i32) -> Result<String> {
         .flat_map(|identified| &identified.events)
         .map(|event| event_json(event))
         .collect();
-    let free: Vec<String> = dates(DateKey::Observed)?
-        .values()
-        .filter(|identified| identified.free())
-        .map(|identified| identified.date.to_string())
+    let observed = dates(DateKey::Observed)?;
+    let free: Vec<&IdentifiedDate> = observed.values().filter(|i| i.free()).collect();
+    let optional: Vec<String> = (free.iter().filter(|i| !i.mandatory()))
+        .map(|i| i.date.to_string())
         .collect();
+    let free: Vec<String> = free.iter().map(|i| i.date.to_string()).collect();
     let unpublished = unpublished(country, region, year)?;
-    Ok(json!({ "events": events, "free": free, "unpublished": unpublished }).to_string())
+    Ok(json!({
+        "events": events,
+        "free": free,
+        "optional": optional,
+        "unpublished": unpublished,
+    })
+    .to_string())
 }
 
-/// Festivities of an ISO date: `{free: bool, events: [event], unpublished:
-/// [name]}`, including those observed that day but falling on another one;
+/// Festivities of an ISO date: `{free: bool, optional: bool, events: [event],
+/// unpublished: [name]}`, including those observed that day but falling on another one;
 /// `unpublished` is the one of the year.
 #[wasm_bindgen]
 pub fn day(country: &str, region: &str, date: &str) -> Result<String> {
@@ -80,9 +88,16 @@ pub fn day(country: &str, region: &str, date: &str) -> Result<String> {
         .chain(events_of(&observed).iter().filter(|e| e.is_shifted()))
         .map(|event| event_json(event))
         .collect();
-    let free = observed.is_some_and(|identified| identified.free());
+    let free = observed.as_ref().is_some_and(IdentifiedDate::free);
+    let optional = free && !observed.is_some_and(|identified| identified.mandatory());
     let unpublished = unpublished(country, region, date.year())?;
-    Ok(json!({ "free": free, "events": events, "unpublished": unpublished }).to_string())
+    Ok(json!({
+        "free": free,
+        "optional": optional,
+        "events": events,
+        "unpublished": unpublished,
+    })
+    .to_string())
 }
 
 fn unpublished(country: &str, region: &str, year: i32) -> Result<Vec<String>> {
@@ -118,6 +133,7 @@ fn event_json(event: &EventDate) -> Value {
         "date": event.date.to_string(),
         "observed": event.observed.to_string(),
         "free": event.free,
+        "optional": event.optional,
     })
 }
 
@@ -162,6 +178,19 @@ mod tests {
         let free = parse(year("United_Kingdom", "", 2027))["free"].clone();
         assert!(free.as_array().unwrap().contains(&json!("2027-12-27")));
         assert!(day("France", "", "2027-02-30").is_err());
+    }
+
+    #[test]
+    fn tells_the_optional_days() {
+        let macao = parse(year("Macao_S_A_R", "", 2026));
+        assert_eq!(macao["free"].as_array().unwrap().len(), 20);
+        assert_eq!(macao["optional"].as_array().unwrap().len(), 10);
+        let christmas = parse(day("Macao_S_A_R", "", "2026-12-25"));
+        assert_eq!(christmas["free"], true);
+        assert_eq!(christmas["optional"], true);
+        let new_year = parse(day("Macao_S_A_R", "", "2026-01-01"));
+        assert_eq!(new_year["optional"], false);
+        assert_eq!(parse(year("France", "", 2026))["optional"], json!([]));
     }
 
     #[test]

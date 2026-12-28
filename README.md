@@ -188,6 +188,8 @@ trailing commas are tolerated, as with the original Json.NET loader):
     from the actual date (e.g. a holiday falling on a weekend);
   * **RuleDuration** – rule computing the end date of a multi-day festivity;
   * **Free** – whether the day is non-worked;
+  * **Optional** – `true` for a free day that employers may choose not to
+    give; when absent, a free day is mandatory;
   * **YearStart** / **YearEnd** – inclusive year bounds of the festivity
     (`YearFrom` is accepted as an alias of `YearStart`);
   * **Translations**, **Tags**, **Culture** – metadata carried to the events.
@@ -291,6 +293,7 @@ Each computed event carries both dates:
 * `event.observed` — the date it is observed (`RuleObserved`), equal to
   `event.date` when no rule applies;
 * `event.free` — whether the festivity grants a non-working day;
+* `event.optional` — whether employers may choose not to give that day;
 * `event.is_shifted()` — `true` when the two differ.
 
 **Rule: the non-working day of a free festivity is its observed date.**
@@ -312,6 +315,10 @@ Concretely:
   events by observed day, including observances shifted in from an adjacent
   year (a 31 December holiday observed the following Monday appears in
   January of the next year);
+* `event.is_mandatory_on(d)`, `identified.mandatory()` and
+  `Calendarium::is_mandatory(d, country, region)` do the same without the
+  optional holidays: in Macao, 20 public holidays are free, and 10 of them
+  bind every employer;
 * weekends themselves are not modelled: `is_free` only reflects
   festivity-driven days off.
 

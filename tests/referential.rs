@@ -111,6 +111,10 @@ fn checked_metadata_is_strict() {
                 period.translations.iter().all(|t| !t.name.is_empty()),
                 "{country}/{name}: translation without a name"
             );
+            assert!(
+                period.free || !period.optional,
+                "{country}/{name}: optional but not free"
+            );
             if let (Some(start), Some(end)) = (period.year_start, period.year_end) {
                 assert!(start <= end, "{country}/{name}: {start} > {end}");
             }
