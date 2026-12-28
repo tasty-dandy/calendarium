@@ -2,18 +2,19 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Poland",
+  "Url": "https://api.sejm.gov.pl/eli/acts/DU/2025/296/text.pdf",
   "Regions": [],
   "Periods": [
     {
       "Name": "Fat Thursday",
-      "RuleDate": "([EASTER]) - 51",
+      "RuleDate": "([EASTER]) - 52",
       "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Shrove Tuesday",
-      "RuleDate": "([EASTER]) - 46",
+      "RuleDate": "([EASTER]) - 47",
       "Free": false,
       "Translations": [],
       "Tags": []
@@ -99,7 +100,7 @@
     {
       "Name": "Flag Day",
       "RuleDate": "5-2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -108,18 +109,27 @@
       "RuleDate": "1-6",
       "Free": false,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2010
+    },
+    {
+      "Name": "Epiphany",
+      "RuleDate": "1-6",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2011
     },
     {
       "Name": "Pentecost",
       "RuleDate": "([EASTER]) + 49",
-      "Free": false,
+      "Free": true,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Ash Wednesday",
-      "RuleDate": "([EASTER]) - 39",
+      "RuleDate": "([EASTER]) - 46",
       "Free": false,
       "Translations": [],
       "Tags": []
@@ -135,7 +145,16 @@
       "RuleDate": "12-24",
       "Free": false,
       "Translations": [],
-      "Tags": []
+      "Tags": [],
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Christmas Eve",
+      "RuleDate": "12-24",
+      "Free": true,
+      "Translations": [],
+      "Tags": [],
+      "YearStart": 2025
     },
     {
       "Name": "New Year's Eve",
@@ -147,7 +166,7 @@
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },

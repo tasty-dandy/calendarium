@@ -3,6 +3,7 @@
 {
   "$schema": "/_schema.CountryConfiguration.json",
   "Country": "Austria",
+  "Url": "https://www.wien.gv.at/amtshelfer/feiertage/",
   "Regions": [],
   "Periods": [
     {
@@ -36,7 +37,7 @@
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -85,7 +86,7 @@
     {
       "Name": "Whit Sunday",
       "RuleDate": "([EASTER]) + 49",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
@@ -113,28 +114,28 @@
     {
       "Name": "Holy Thursday",
       "RuleDate": "([EASTER]) - 3",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Sylvester",
       "RuleDate": "12-31",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": true,
+      "Free": false,
       "Translations": [],
       "Tags": []
     }

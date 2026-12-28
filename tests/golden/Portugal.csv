@@ -4,8 +4,8 @@
 # regenerate: cargo xtask update-golden Portugal
 date;name;observed;free;regions
 2024-01-01;New Year's Day;2024-01-01;true;
-2024-02-13;Carnival;2024-02-13;true;
-2024-03-28;Holy Thursday;2024-03-28;true;
+2024-02-13;Carnival;2024-02-13;false;
+2024-03-28;Holy Thursday;2024-03-28;false;
 2024-03-29;Good Friday;2024-03-29;true;
 2024-03-31;Easter Day;2024-03-31;true;
 2024-04-25;Liberation Day;2024-04-25;true;
@@ -17,12 +17,12 @@ date;name;observed;free;regions
 2024-11-01;All Saints' Day;2024-11-01;true;
 2024-12-01;Independence Restoration Day;2024-12-01;true;
 2024-12-08;Immaculate Conception;2024-12-08;true;
-2024-12-24;Christmas Eve;2024-12-24;true;
+2024-12-24;Christmas Eve;2024-12-24;false;
 2024-12-25;Christmas Day;2024-12-25;true;
-2024-12-31;New Year's Eve;2024-12-31;true;
+2024-12-31;New Year's Eve;2024-12-31;false;
 2025-01-01;New Year's Day;2025-01-01;true;
-2025-03-04;Carnival;2025-03-04;true;
-2025-04-17;Holy Thursday;2025-04-17;true;
+2025-03-04;Carnival;2025-03-04;false;
+2025-04-17;Holy Thursday;2025-04-17;false;
 2025-04-18;Good Friday;2025-04-18;true;
 2025-04-20;Easter Day;2025-04-20;true;
 2025-04-25;Liberation Day;2025-04-25;true;
@@ -34,12 +34,12 @@ date;name;observed;free;regions
 2025-11-01;All Saints' Day;2025-11-01;true;
 2025-12-01;Independence Restoration Day;2025-12-01;true;
 2025-12-08;Immaculate Conception;2025-12-08;true;
-2025-12-24;Christmas Eve;2025-12-24;true;
+2025-12-24;Christmas Eve;2025-12-24;false;
 2025-12-25;Christmas Day;2025-12-25;true;
-2025-12-31;New Year's Eve;2025-12-31;true;
+2025-12-31;New Year's Eve;2025-12-31;false;
 2026-01-01;New Year's Day;2026-01-01;true;
-2026-02-17;Carnival;2026-02-17;true;
-2026-04-02;Holy Thursday;2026-04-02;true;
+2026-02-17;Carnival;2026-02-17;false;
+2026-04-02;Holy Thursday;2026-04-02;false;
 2026-04-03;Good Friday;2026-04-03;true;
 2026-04-05;Easter Day;2026-04-05;true;
 2026-04-25;Liberation Day;2026-04-25;true;
@@ -51,6 +51,6 @@ date;name;observed;free;regions
 2026-11-01;All Saints' Day;2026-11-01;true;
 2026-12-01;Independence Restoration Day;2026-12-01;true;
 2026-12-08;Immaculate Conception;2026-12-08;true;
-2026-12-24;Christmas Eve;2026-12-24;true;
+2026-12-24;Christmas Eve;2026-12-24;false;
 2026-12-25;Christmas Day;2026-12-25;true;
-2026-12-31;New Year's Eve;2026-12-31;true;
+2026-12-31;New Year's Eve;2026-12-31;false;

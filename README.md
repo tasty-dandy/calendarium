@@ -159,11 +159,11 @@ trailing commas are tolerated, as with the original Json.NET loader):
   "Periods": [
     {
       "Name": "Fat Thursday",
-      "RuleDate": "([EASTER]) - 51",
+      "RuleDate": "([EASTER]) - 52",
       "RuleObserved": null,
       "RuleDuration": null,
       "Free": false,
-      "Translations": [ { "Language": "French", "Name": "Mardi gras" } ],
+      "Translations": [ { "Language": "French", "Name": "Jeudi gras" } ],
       "Tags": [],
       "YearStart": 2014
     }
@@ -175,7 +175,7 @@ trailing commas are tolerated, as with the original Json.NET loader):
 * **Calendar** – default calendar of the file; can be overridden per period.
 * **Regions** – sub-country rule sets. A region inherits every country-level
   period, plus its own; `From` additionally copies the periods of another
-  region of the same country (France: region `68` copies region `67`).
+  region of the same country (France: regions `57` and `68` copy region `67`).
 * **Periods** – the date rules:
   * **Name** – English name (by convention);
   * **RuleDate** – rule computing the date (see below);

@@ -78,10 +78,13 @@ fn france_file() {
     let france = checked().into_iter().find(|c| c.country == "France");
     let france = france.unwrap();
     assert_eq!(france.culture.as_deref(), Some("fr-FR"));
-    assert_eq!(france.periods.len(), 14);
+    assert_eq!(france.periods.len(), 13);
     let keys: Vec<&str> = france.regions.iter().map(|r| r.key.as_str()).collect();
-    assert_eq!(keys, ["67", "68"]);
-    assert_eq!(france.regions[1].from_region.as_deref(), Some("67"));
+    assert_eq!(
+        keys,
+        ["57", "67", "68", "971", "972", "973", "974", "976", "977", "978"]
+    );
+    assert_eq!(france.regions[2].from_region.as_deref(), Some("67"));
 }
 
 #[test]

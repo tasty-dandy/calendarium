@@ -26,12 +26,12 @@ fn has(dates: &DateMap, d: NaiveDate, name: &str) -> bool {
 
 #[test]
 fn france_matches_original_readme() {
-    // values published in the original project's README
+    // values published in the original project's README, but Good Friday: it
+    // is a holiday in Alsace-Moselle only
     let cal = cal();
     let dates = cal.get_dates(2020, "France", "", Actual).unwrap();
     let expected = [
         (1, 1, "New Year's Day"),
-        (4, 10, "Good Friday"),
         (4, 12, "Easter Sunday"),
         (4, 13, "Easter Monday"),
         (5, 1, "Labor Day"),
@@ -53,7 +53,6 @@ fn france_matches_original_readme() {
     let dates = cal.get_dates(2021, "France", "", Actual).unwrap();
     for (month, day, name) in [
         (1, 1, "New Year's Day"),
-        (4, 2, "Good Friday"),
         (4, 4, "Easter Sunday"),
         (4, 5, "Easter Monday"),
         (5, 8, "Victory Day"),
@@ -100,29 +99,27 @@ fn regions() {
     // region rules include the country-level ones
     assert!(national.is_subset(&days(&r67)));
     let extra: Vec<_> = days(&r67).difference(&national).copied().collect();
-    assert_eq!(
-        extra,
-        [date(2021, 12, 24), date(2021, 12, 26), date(2021, 12, 31)]
-    );
+    assert_eq!(extra, [date(2021, 4, 2), date(2021, 12, 26)]);
     // region 68 has no own periods but copies region 67 through `From`
     let r68 = cal.get_dates(2021, "France", "68", Actual).unwrap();
     assert_eq!(days(&r67), days(&r68));
 
     let merged = cal.get_all_dates(2021, "France", Actual).unwrap();
-    assert_eq!(days(&merged), days(&r67));
+    assert!(days(&r67).is_subset(&days(&merged)));
+    assert!(merged.contains_key(&date(2021, 5, 22))); // region 972
     let regions: Vec<_> = merged[&date(2021, 12, 26)]
         .events
         .iter()
         .map(|e| e.region.as_str())
         .collect();
-    assert_eq!(regions, ["67", "68"]);
+    assert_eq!(regions, ["57", "67", "68"]);
 }
 
 #[test]
 fn get_date() {
     let cal = cal();
     let get = |d, region| cal.get_date(d, "France", region, Actual).unwrap();
-    assert_eq!(get(date(2021, 12, 26), None).unwrap().events.len(), 2);
+    assert_eq!(get(date(2021, 12, 26), None).unwrap().events.len(), 3);
     assert!(get(date(2021, 12, 26), Some("")).is_none());
     assert!(get(date(2021, 3, 2), None).is_none());
 }
