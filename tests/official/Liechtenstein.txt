@@ -1,0 +1,11 @@
+# source: https://www.gesetze.li/konso/1967006000 (Labour Act, article 18 paragraph 2: public holidays treated as Sundays)
+# read: direct
+# source: https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-personal-und-organisation/feiertage-und-dienstfreie-tage-llv.pdf (holidays and days off of the national administration, 2026; read through search results)
+# optional: https://www.gesetze.li/konso/1967006000 "Als gesetzliche Feiertage, die den Sonntagen gleichzustellen sind, gelten: Neujahr, Hl. Drei Könige, Ostermontag, 1. Mai, Christi Himmelfahrt (Auffahrt), Pfingstmontag, Fronleichnam, Maria Himmelfahrt, Maria Geburt, Allerheiligen, Maria Empfängnis, Weihnacht, St. Stephanstag."
+# note: Candlemas and St Joseph's Day are missing from that list, but are holidays of the national administration: optional.
+# note: Good Friday is only a day off duty ("dienstfrei") of the administration, like 2 January, Shrove Tuesday, 24 and 31 December: not counted as a holiday.
+# note: Easter Sunday and Whit Sunday are ordinary Sundays for the law and are not listed.
+# note: all dates are derived from the law, not from a published calendar.
+2025: 01-01 01-06 02-02? 03-19? 04-21 05-01 05-29 06-09 06-19 08-15 09-08 11-01 12-08 12-25 12-26
+2026: 01-01 01-06 02-02? 03-19? 04-06 05-01 05-14 05-25 06-04 08-15 09-08 11-01 12-08 12-25 12-26
+2027: 01-01 01-06 02-02? 03-19? 03-29 05-01 05-06 05-17 05-27 08-15 09-08 11-01 12-08 12-25 12-26

@@ -3,6 +3,7 @@
   "Country": "Dominican_Republic",
   "Culture": "es-DO",
   "Calendar": "Gregorian",
+  "Url": "https://mt.gob.do/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2027/",
   "Regions": [],
   "Periods": [
     {
@@ -10,10 +11,11 @@
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -23,10 +25,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Santos Reyes"
-        }
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Día de los Santos Reyes" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
       ],
       "Tags": [
         "movable, ley 139-97"
@@ -37,10 +40,11 @@
       "RuleDate": "1-21",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Altagracia"
-        }
+        { "Language": "English", "Name": "Our Lady of Altagracia" },
+        { "Language": "French", "Name": "Notre-Dame de l'Altagracia" },
+        { "Language": "Spanish", "Name": "Día de la Altagracia" },
+        { "Language": "German", "Name": "Unsere Liebe Frau von Altagracia" },
+        { "Language": "Italian", "Name": "Nostra Signora di Altagracia" }
       ],
       "Tags": []
     },
@@ -50,10 +54,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de Duarte"
-        }
+        { "Language": "English", "Name": "Duarte Day" },
+        { "Language": "French", "Name": "Jour de Duarte" },
+        { "Language": "Spanish", "Name": "Día de Duarte" },
+        { "Language": "German", "Name": "Duarte-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Duarte" }
       ],
       "Tags": [
         "movable, ley 139-97"
@@ -64,10 +69,11 @@
       "RuleDate": "2-27",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Independencia"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -76,10 +82,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -89,10 +96,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": [
         "movable, ley 139-97"
@@ -103,10 +111,11 @@
       "RuleDate": "([EASTER]) + 60",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Corpus Christi"
-        }
+        { "Language": "English", "Name": "Corpus Christi" },
+        { "Language": "French", "Name": "Fête-Dieu" },
+        { "Language": "Spanish", "Name": "Corpus Christi" },
+        { "Language": "German", "Name": "Fronleichnam" },
+        { "Language": "Italian", "Name": "Corpus Domini" }
       ],
       "Tags": []
     },
@@ -116,24 +125,166 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Restauración"
-        }
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
       ],
       "Tags": [
         "movable, ley 139-97"
-      ]
+      ],
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "not moved: start of a presidential term, ley 139-97 art. 2"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "movable, ley 139-97"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "not moved: start of a presidential term, ley 139-97 art. 2"
+      ],
+      "YearStart": 2028,
+      "YearEnd": 2028
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "movable, ley 139-97"
+      ],
+      "YearStart": 2029,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "not moved: start of a presidential term, ley 139-97 art. 2"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "movable, ley 139-97"
+      ],
+      "YearStart": 2041,
+      "YearEnd": 2043
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "not moved: start of a presidential term, ley 139-97 art. 2"
+      ],
+      "YearStart": 2044,
+      "YearEnd": 2044
+    },
+    {
+      "Name": "Restoration Day",
+      "RuleDate": "8-16",
+      "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Restoration Day" },
+        { "Language": "French", "Name": "Jour de la Restauration" },
+        { "Language": "Spanish", "Name": "Día de la Restauración" },
+        { "Language": "German", "Name": "Tag der Restauration" },
+        { "Language": "Italian", "Name": "Giorno della Restaurazione" }
+      ],
+      "Tags": [
+        "movable, ley 139-97"
+      ],
+      "YearStart": 2045
     },
     {
       "Name": "Our Lady of Mercedes",
       "RuleDate": "9-24",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de las Mercedes"
-        }
+        { "Language": "English", "Name": "Our Lady of Mercedes" },
+        { "Language": "French", "Name": "Notre-Dame de la Merci" },
+        { "Language": "Spanish", "Name": "Día de las Mercedes" },
+        { "Language": "German", "Name": "Unsere Liebe Frau der Barmherzigkeit" },
+        { "Language": "Italian", "Name": "Nostra Signora della Mercede" }
       ],
       "Tags": []
     },
@@ -143,10 +294,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY) : << MONDAY ; ? (THURSDAY | FRIDAY) : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Constitución"
-        }
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
       ],
       "Tags": [
         "movable, ley 139-97"
@@ -157,10 +309,11 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
     }

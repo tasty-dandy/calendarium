@@ -3,29 +3,251 @@
   "Country": "Chile",
   "Culture": "es-CL",
   "Calendar": "Gregorian",
-  "Regions": [],
+  "Url": "https://www.bcn.cl/leychile/navegar?idNorma=1098384",
+  "Regions": [
+    {
+      "Key": "AN",
+      "Periods": [
+        {
+          "Name": "Our Lady of Guadalupe of Ayquina",
+          "RuleDate": "9-8",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Our Lady of Guadalupe of Ayquina" },
+            { "Language": "French", "Name": "Notre-Dame de Guadalupe d'Ayquina" },
+            { "Language": "Spanish", "Name": "Virgen Guadalupe de Ayquina" },
+            { "Language": "German", "Name": "Unsere Liebe Frau von Guadalupe in Ayquina" },
+            { "Language": "Italian", "Name": "Nostra Signora di Guadalupe di Ayquina" }
+          ],
+          "Tags": [
+            "law 21.609"
+          ],
+          "YearStart": 2023,
+          "YearEnd": 2023
+        }
+      ]
+    },
+    {
+      "Key": "AP",
+      "Periods": [
+        {
+          "Name": "Assault and Capture of Cape Arica",
+          "RuleDate": "6-7",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Assault and Capture of Cape Arica" },
+            { "Language": "French", "Name": "Prise du morro d'Arica" },
+            { "Language": "Spanish", "Name": "Asalto y Toma del Morro de Arica" },
+            { "Language": "German", "Name": "Einnahme des Morro de Arica" },
+            { "Language": "Italian", "Name": "Presa del Morro di Arica" }
+          ],
+          "Tags": [
+            "law 20.663"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "AT",
+      "Periods": [
+        {
+          "Name": "Miners' Day",
+          "RuleDate": "8-10",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Miners' Day" },
+            { "Language": "French", "Name": "Jour du mineur" },
+            { "Language": "Spanish", "Name": "Día del Minero" },
+            { "Language": "German", "Name": "Tag der Bergleute" },
+            { "Language": "Italian", "Name": "Giornata del minatore" }
+          ],
+          "Tags": [
+            "law 21.598"
+          ],
+          "YearStart": 2023,
+          "YearEnd": 2023
+        }
+      ]
+    },
+    {
+      "Key": "CO",
+      "Periods": [
+        {
+          "Name": "Feast of La Pampilla",
+          "RuleDate": "9-20",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Feast of La Pampilla" },
+            { "Language": "French", "Name": "Fête de La Pampilla" },
+            { "Language": "Spanish", "Name": "Fiesta de La Pampilla" },
+            { "Language": "German", "Name": "Fest von La Pampilla" },
+            { "Language": "Italian", "Name": "Festa di La Pampilla" }
+          ],
+          "Tags": [
+            "law 21.609"
+          ],
+          "YearStart": 2023,
+          "YearEnd": 2023
+        }
+      ]
+    },
+    {
+      "Key": "MA",
+      "Periods": [
+        {
+          "Name": "Taking Possession of the Strait of Magellan",
+          "RuleDate": "9-21",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Taking Possession of the Strait of Magellan" },
+            { "Language": "French", "Name": "Prise de possession du détroit de Magellan" },
+            { "Language": "Spanish", "Name": "Toma de Posesión del Estrecho de Magallanes" },
+            { "Language": "German", "Name": "Inbesitznahme der Magellanstraße" },
+            { "Language": "Italian", "Name": "Presa di possesso dello stretto di Magellano" }
+          ],
+          "Tags": [
+            "law 21.704"
+          ],
+          "YearStart": 2024,
+          "YearEnd": 2024
+        }
+      ]
+    },
+    {
+      "Key": "NB",
+      "Periods": [
+        {
+          "Name": "Birth of Bernardo O'Higgins",
+          "RuleDate": "8-20",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Birth of Bernardo O'Higgins" },
+            { "Language": "French", "Name": "Naissance de Bernardo O'Higgins" },
+            { "Language": "Spanish", "Name": "Natalicio de Bernardo O'Higgins" },
+            { "Language": "German", "Name": "Geburtstag von Bernardo O'Higgins" },
+            { "Language": "Italian", "Name": "Nascita di Bernardo O'Higgins" }
+          ],
+          "Tags": [
+            "communes of Chillán and Chillán Viejo only, law 20.768"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "TA",
+      "Periods": [
+        {
+          "Name": "Feast of Saint Lawrence",
+          "RuleDate": "8-10",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Feast of Saint Lawrence" },
+            { "Language": "French", "Name": "Saint-Laurent" },
+            { "Language": "Spanish", "Name": "San Lorenzo" },
+            { "Language": "German", "Name": "Laurentiustag" },
+            { "Language": "Italian", "Name": "San Lorenzo" }
+          ],
+          "Tags": [
+            "law 21.598"
+          ],
+          "YearStart": 2023,
+          "YearEnd": 2023
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "New Year Bridge Holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year Bridge Holiday" },
+        { "Language": "French", "Name": "Pont du Nouvel An" },
+        { "Language": "Spanish", "Name": "Feriado puente de Año Nuevo" },
+        { "Language": "German", "Name": "Brückentag zum Neujahr" },
+        { "Language": "Italian", "Name": "Ponte di Capodanno" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "New Year Bridge Holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year Bridge Holiday" },
+        { "Language": "French", "Name": "Pont du Nouvel An" },
+        { "Language": "Spanish", "Name": "Feriado puente de Año Nuevo" },
+        { "Language": "German", "Name": "Brückentag zum Neujahr" },
+        { "Language": "Italian", "Name": "Ponte di Capodanno" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2034,
+      "YearEnd": 2034
+    },
+    {
+      "Name": "New Year Bridge Holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year Bridge Holiday" },
+        { "Language": "French", "Name": "Pont du Nouvel An" },
+        { "Language": "Spanish", "Name": "Feriado puente de Año Nuevo" },
+        { "Language": "German", "Name": "Brückentag zum Neujahr" },
+        { "Language": "Italian", "Name": "Ponte di Capodanno" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "New Year Bridge Holiday",
+      "RuleDate": "1-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year Bridge Holiday" },
+        { "Language": "French", "Name": "Pont du Nouvel An" },
+        { "Language": "Spanish", "Name": "Feriado puente de Año Nuevo" },
+        { "Language": "German", "Name": "Brückentag zum Neujahr" },
+        { "Language": "Italian", "Name": "Ponte di Capodanno" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2045,
+      "YearEnd": 2045
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -34,10 +256,11 @@
       "RuleDate": "([EASTER]) - 1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Sábado Santo"
-        }
+        { "Language": "English", "Name": "Holy Saturday" },
+        { "Language": "French", "Name": "Samedi saint" },
+        { "Language": "Spanish", "Name": "Sábado Santo" },
+        { "Language": "German", "Name": "Karsamstag" },
+        { "Language": "Italian", "Name": "Sabato santo" }
       ],
       "Tags": []
     },
@@ -46,10 +269,11 @@
       "RuleDate": "5-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -58,10 +282,11 @@
       "RuleDate": "5-21",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de las Glorias Navales"
-        }
+        { "Language": "English", "Name": "Navy Day" },
+        { "Language": "French", "Name": "Jour de la marine" },
+        { "Language": "Spanish", "Name": "Día de las Glorias Navales" },
+        { "Language": "German", "Name": "Tag der Marine" },
+        { "Language": "Italian", "Name": "Giornata della marina" }
       ],
       "Tags": []
     },
@@ -70,10 +295,11 @@
       "RuleDate": "[JUNE_SOLSTICE_CHILE]",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día Nacional de los Pueblos Indígenas"
-        }
+        { "Language": "English", "Name": "National Day of Indigenous Peoples" },
+        { "Language": "French", "Name": "Jour national des peuples autochtones" },
+        { "Language": "Spanish", "Name": "Día Nacional de los Pueblos Indígenas" },
+        { "Language": "German", "Name": "Nationaler Tag der indigenen Völker" },
+        { "Language": "Italian", "Name": "Giornata nazionale dei popoli indigeni" }
       ],
       "Tags": [
         "June solstice, law 21.357"
@@ -86,10 +312,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY) : << MONDAY ; ? FRIDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "San Pedro y San Pablo"
-        }
+        { "Language": "English", "Name": "St. Peter and St. Paul" },
+        { "Language": "French", "Name": "Saints Pierre et Paul" },
+        { "Language": "Spanish", "Name": "San Pedro y San Pablo" },
+        { "Language": "German", "Name": "Peter und Paul" },
+        { "Language": "Italian", "Name": "Santi Pietro e Paolo" }
       ],
       "Tags": [
         "trasladable, law 19.668"
@@ -100,10 +327,11 @@
       "RuleDate": "7-16",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Virgen del Carmen"
-        }
+        { "Language": "English", "Name": "Our Lady of Mount Carmel" },
+        { "Language": "French", "Name": "Notre-Dame du Mont-Carmel" },
+        { "Language": "Spanish", "Name": "Virgen del Carmen" },
+        { "Language": "German", "Name": "Unsere Liebe Frau vom Berge Karmel" },
+        { "Language": "Italian", "Name": "Nostra Signora del Monte Carmelo" }
       ],
       "Tags": []
     },
@@ -112,10 +340,11 @@
       "RuleDate": "8-15",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Asunción de la Virgen"
-        }
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
       ],
       "Tags": []
     },
@@ -124,10 +353,11 @@
       "RuleDate": "9-18",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Fiestas Patrias"
-        }
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Fiestas Patrias" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
       ],
       "Tags": []
     },
@@ -136,12 +366,234 @@
       "RuleDate": "9-19",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de las Glorias del Ejército"
-        }
+        { "Language": "English", "Name": "Army Day" },
+        { "Language": "French", "Name": "Jour de l'armée" },
+        { "Language": "Spanish", "Name": "Día de las Glorias del Ejército" },
+        { "Language": "German", "Name": "Tag der Armee" },
+        { "Language": "Italian", "Name": "Giornata dell'esercito" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2029,
+      "YearEnd": 2029
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2030,
+      "YearEnd": 2030
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2035,
+      "YearEnd": 2035
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2038,
+      "YearEnd": 2038
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2040,
+      "YearEnd": 2040
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2041,
+      "YearEnd": 2041
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2046,
+      "YearEnd": 2046
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-20",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.215"
+      ],
+      "YearStart": 2047,
+      "YearEnd": 2047
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 20.983"
+      ],
+      "YearStart": 2049,
+      "YearEnd": 2049
     },
     {
       "Name": "Race Day",
@@ -149,10 +601,11 @@
       "RuleObserved": "? (TUESDAY | WEDNESDAY | THURSDAY) : << MONDAY ; ? FRIDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Encuentro de Dos Mundos"
-        }
+        { "Language": "English", "Name": "Race Day" },
+        { "Language": "French", "Name": "Jour de Christophe Colomb" },
+        { "Language": "Spanish", "Name": "Encuentro de Dos Mundos" },
+        { "Language": "German", "Name": "Kolumbustag" },
+        { "Language": "Italian", "Name": "Giorno di Colombo" }
       ],
       "Tags": [
         "trasladable, law 19.668"
@@ -164,10 +617,11 @@
       "RuleObserved": "? TUESDAY : << FRIDAY ; ? WEDNESDAY : >> FRIDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de las Iglesias Evangélicas y Protestantes"
-        }
+        { "Language": "English", "Name": "Evangelical Churches Day" },
+        { "Language": "French", "Name": "Jour des Églises évangéliques et protestantes" },
+        { "Language": "Spanish", "Name": "Día de las Iglesias Evangélicas y Protestantes" },
+        { "Language": "German", "Name": "Tag der evangelischen und protestantischen Kirchen" },
+        { "Language": "Italian", "Name": "Giorno delle Chiese evangeliche e protestanti" }
       ],
       "Tags": [
         "law 20.299"
@@ -178,10 +632,11 @@
       "RuleDate": "11-1",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Todos los Santos"
-        }
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
       ],
       "Tags": []
     },
@@ -190,10 +645,11 @@
       "RuleDate": "12-8",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Inmaculada Concepción"
-        }
+        { "Language": "English", "Name": "Immaculate Conception" },
+        { "Language": "French", "Name": "Immaculée Conception" },
+        { "Language": "Spanish", "Name": "Inmaculada Concepción" },
+        { "Language": "German", "Name": "Mariä Empfängnis" },
+        { "Language": "Italian", "Name": "Immacolata Concezione" }
       ],
       "Tags": []
     },
@@ -202,12 +658,251 @@
       "RuleDate": "12-25",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Independence Bridge Holiday",
+      "RuleDate": "9-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Bridge Holiday" },
+        { "Language": "French", "Name": "Pont de l'indépendance" },
+        { "Language": "Spanish", "Name": "Feriado puente de la Independencia" },
+        { "Language": "German", "Name": "Brückentag zum Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Ponte dell'indipendenza" }
+      ],
+      "Tags": [
+        "law 21.482"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "10-25",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "5-15",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "5-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "7-18",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "11-21",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "12-19",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "9-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "5-7",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "12-17",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "10-27",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "6-29",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "11-16",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Election Day",
+      "RuleDate": "12-14",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Election Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "law 18.700"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
     }
   ]
 }

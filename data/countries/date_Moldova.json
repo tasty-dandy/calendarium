@@ -3,55 +3,98 @@
   "Country": "Moldova",
   "Culture": "ro-MD",
   "Calendar": "Gregorian",
+  "Url": "https://www.legis.md/cautare/getResults?doc_id=151096&lang=ro",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Christmas",
       "RuleDate": "1-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas" },
+        { "Language": "French", "Name": "Noël orthodoxe" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest" },
+        { "Language": "Italian", "Name": "Natale ortodosso" }
+      ],
       "Tags": []
     },
     {
       "Name": "Orthodox Christmas 2nd Day",
       "RuleDate": "1-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Christmas 2nd Day" },
+        { "Language": "French", "Name": "Noël orthodoxe (2e jour)" },
+        { "Language": "Spanish", "Name": "Navidad ortodoxa (2.º día)" },
+        { "Language": "German", "Name": "Orthodoxes Weihnachtsfest (2. Tag)" },
+        { "Language": "Italian", "Name": "Natale ortodosso (2º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "International Women's Day",
       "RuleDate": "3-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[ORTHODOX_EASTER]",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Memorial Day",
       "RuleDate": "([ORTHODOX_EASTER]) + 8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Memorial Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día de los Caídos" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno della memoria" }
+      ],
       "Tags": [
         "Paştele Blajinilor"
       ]
@@ -60,49 +103,94 @@
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Victory Day",
       "RuleDate": "5-9",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Europe Day",
       "RuleDate": "5-9",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Europe Day" },
+        { "Language": "French", "Name": "Journée de l'Europe" },
+        { "Language": "Spanish", "Name": "Día de Europa" },
+        { "Language": "German", "Name": "Europatag" },
+        { "Language": "Italian", "Name": "Giornata dell'Europa" }
+      ],
       "Tags": []
     },
     {
       "Name": "Children's Day",
       "RuleDate": "6-1",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Children's Day" },
+        { "Language": "French", "Name": "Jour des enfants" },
+        { "Language": "Spanish", "Name": "Día del Niño" },
+        { "Language": "German", "Name": "Kindertag" },
+        { "Language": "Italian", "Name": "Giornata dei bambini" }
+      ],
+      "Tags": [
+        "public holiday since 2024 (law 170/2023)"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Independence Day",
       "RuleDate": "8-27",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Language Day",
       "RuleDate": "8-31",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Language Day" },
+        { "Language": "French", "Name": "Jour de la langue nationale" },
+        { "Language": "Spanish", "Name": "Día de la Lengua Nacional" },
+        { "Language": "German", "Name": "Tag der Nationalsprache" },
+        { "Language": "Italian", "Name": "Giorno della lingua nazionale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     }
   ]

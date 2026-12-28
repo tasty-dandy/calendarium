@@ -3,6 +3,7 @@
   "Country": "Iran",
   "Culture": "fa-IR",
   "Calendar": "Gregorian",
+  "Url": "https://qavanin.ir/Law/TreeText/83645",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nowruz" },
+        { "Language": "French", "Name": "Norouz" },
+        { "Language": "Spanish", "Name": "Noruz" },
+        { "Language": "German", "Name": "Nouruz" },
+        { "Language": "Italian", "Name": "Nowruz" }
+      ],
       "Tags": []
     },
     {
@@ -18,7 +25,13 @@
       "RuleDate": "1-2",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nowruz 2nd Day" },
+        { "Language": "French", "Name": "Norouz (2e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (2.º día)" },
+        { "Language": "German", "Name": "Nouruz (2. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -26,7 +39,13 @@
       "RuleDate": "1-3",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nowruz 3rd Day" },
+        { "Language": "French", "Name": "Norouz (3e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (3.º día)" },
+        { "Language": "German", "Name": "Nouruz (3. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (3º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -34,7 +53,13 @@
       "RuleDate": "1-4",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nowruz 4th Day" },
+        { "Language": "French", "Name": "Norouz (4e jour)" },
+        { "Language": "Spanish", "Name": "Noruz (4.º día)" },
+        { "Language": "German", "Name": "Nouruz (4. Tag)" },
+        { "Language": "Italian", "Name": "Nowruz (4º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -42,7 +67,13 @@
       "RuleDate": "1-12",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic Republic Day" },
+        { "Language": "French", "Name": "Jour de la République islamique" },
+        { "Language": "Spanish", "Name": "Día de la República Islámica" },
+        { "Language": "German", "Name": "Tag der Islamischen Republik" },
+        { "Language": "Italian", "Name": "Giorno della Repubblica islamica" }
+      ],
       "Tags": []
     },
     {
@@ -50,7 +81,13 @@
       "RuleDate": "1-13",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nature Day" },
+        { "Language": "French", "Name": "Jour de la nature" },
+        { "Language": "Spanish", "Name": "Día de la Naturaleza" },
+        { "Language": "German", "Name": "Tag der Natur" },
+        { "Language": "Italian", "Name": "Giorno della natura" }
+      ],
       "Tags": [
         "Sizdah Bedar"
       ]
@@ -60,7 +97,13 @@
       "RuleDate": "3-14",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Death of Imam Khomeini" },
+        { "Language": "French", "Name": "Mort de l'imam Khomeini" },
+        { "Language": "Spanish", "Name": "Muerte del imán Jomeini" },
+        { "Language": "German", "Name": "Todestag von Imam Khomeini" },
+        { "Language": "Italian", "Name": "Morte dell'imam Khomeini" }
+      ],
       "Tags": []
     },
     {
@@ -68,7 +111,13 @@
       "RuleDate": "3-15",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Khordad Uprising Day" },
+        { "Language": "French", "Name": "Soulèvement du 15 khordad" },
+        { "Language": "Spanish", "Name": "Levantamiento del 15 de Jordad" },
+        { "Language": "German", "Name": "Aufstand vom 15. Chordad" },
+        { "Language": "Italian", "Name": "Rivolta del 15 khordad" }
+      ],
       "Tags": []
     },
     {
@@ -76,7 +125,13 @@
       "RuleDate": "11-22",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Islamic Revolution Day" },
+        { "Language": "French", "Name": "Jour de la Révolution islamique" },
+        { "Language": "Spanish", "Name": "Día de la Revolución Islámica" },
+        { "Language": "German", "Name": "Tag der Islamischen Revolution" },
+        { "Language": "Italian", "Name": "Giorno della rivoluzione islamica" }
+      ],
       "Tags": []
     },
     {
@@ -84,15 +139,43 @@
       "RuleDate": "12-29",
       "Free": true,
       "Calendar": "Persian",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Oil Nationalization Day" },
+        { "Language": "French", "Name": "Nationalisation du pétrole" },
+        { "Language": "Spanish", "Name": "Nacionalización del petróleo" },
+        { "Language": "German", "Name": "Verstaatlichung der Erdölindustrie" },
+        { "Language": "Italian", "Name": "Nazionalizzazione del petrolio" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Last Day of the Year",
+      "RuleDate": "(1-1) - 1",
+      "Free": true,
+      "Calendar": "Persian",
+      "Translations": [
+        { "Language": "English", "Name": "Last Day of the Year" },
+        { "Language": "French", "Name": "Dernier jour de l'année" },
+        { "Language": "Spanish", "Name": "Último día del año" },
+        { "Language": "German", "Name": "Letzter Tag des Jahres" },
+        { "Language": "Italian", "Name": "Ultimo giorno dell'anno" }
+      ],
+      "Tags": [
+        "30 Esfand in leap years, 29 Esfand otherwise"
+      ]
     },
     {
       "Name": "Tasua",
       "RuleDate": "1-9",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Tasua" },
+        { "Language": "French", "Name": "Tassoua" },
+        { "Language": "Spanish", "Name": "Tasua" },
+        { "Language": "German", "Name": "Tasua" },
+        { "Language": "Italian", "Name": "Tasua" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -102,7 +185,13 @@
       "RuleDate": "1-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Ashura" },
+        { "Language": "French", "Name": "Achoura" },
+        { "Language": "Spanish", "Name": "Ashura" },
+        { "Language": "German", "Name": "Aschura" },
+        { "Language": "Italian", "Name": "Ashura" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -112,7 +201,13 @@
       "RuleDate": "2-20",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Arbaeen" },
+        { "Language": "French", "Name": "Arbaïn" },
+        { "Language": "Spanish", "Name": "Arbaín" },
+        { "Language": "German", "Name": "Arbain" },
+        { "Language": "Italian", "Name": "Arbain" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -122,20 +217,48 @@
       "RuleDate": "2-28",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Death of the Prophet and Imam Hassan" },
+        { "Language": "French", "Name": "Mort du Prophète et de l'imam Hassan" },
+        { "Language": "Spanish", "Name": "Muerte del Profeta y del imán Hasan" },
+        { "Language": "German", "Name": "Todestag des Propheten und von Imam Hassan" },
+        { "Language": "Italian", "Name": "Morte del Profeta e dell'imam Hassan" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
     },
     {
       "Name": "Martyrdom of Imam Reza",
-      "RuleDate": "2-30",
+      "RuleDate": "2-29",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Martyrdom of Imam Reza" },
+        { "Language": "French", "Name": "Martyre de l'imam Reza" },
+        { "Language": "Spanish", "Name": "Martirio del imán Reza" },
+        { "Language": "German", "Name": "Märtyrertod von Imam Reza" },
+        { "Language": "Italian", "Name": "Martirio dell'imam Reza" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day",
         "end of Safar"
+      ]
+    },
+    {
+      "Name": "Martyrdom of Imam Hasan al-Askari",
+      "RuleDate": "3-8",
+      "Free": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Martyrdom of Imam Hasan al-Askari" },
+        { "Language": "French", "Name": "Martyre de l'imam Hassan al-Askari" },
+        { "Language": "Spanish", "Name": "Martirio del imán Hasan al-Askari" },
+        { "Language": "German", "Name": "Märtyrertod von Imam Hasan al-Askari" },
+        { "Language": "Italian", "Name": "Martirio dell'imam Hasan al-Askari" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
       ]
     },
     {
@@ -143,7 +266,13 @@
       "RuleDate": "3-17",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Birthday of the Prophet and Imam Sadiq" },
+        { "Language": "French", "Name": "Naissance du Prophète et de l'imam Sadiq" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta y del imán Sadiq" },
+        { "Language": "German", "Name": "Geburtstag des Propheten und von Imam Sadiq" },
+        { "Language": "Italian", "Name": "Nascita del Profeta e dell'imam Sadiq" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -153,7 +282,13 @@
       "RuleDate": "6-3",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Martyrdom of Fatima" },
+        { "Language": "French", "Name": "Martyre de Fatima" },
+        { "Language": "Spanish", "Name": "Martirio de Fátima" },
+        { "Language": "German", "Name": "Märtyrertod von Fatima" },
+        { "Language": "Italian", "Name": "Martirio di Fatima" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -163,7 +298,13 @@
       "RuleDate": "7-13",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Birthday of Imam Ali" },
+        { "Language": "French", "Name": "Naissance de l'imam Ali" },
+        { "Language": "Spanish", "Name": "Nacimiento del imán Alí" },
+        { "Language": "German", "Name": "Geburtstag von Imam Ali" },
+        { "Language": "Italian", "Name": "Nascita dell'imam Ali" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -173,7 +314,13 @@
       "RuleDate": "7-27",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Mab'ath" },
+        { "Language": "French", "Name": "Mission du Prophète" },
+        { "Language": "Spanish", "Name": "Misión del Profeta" },
+        { "Language": "German", "Name": "Berufung des Propheten" },
+        { "Language": "Italian", "Name": "Missione del Profeta" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -183,7 +330,13 @@
       "RuleDate": "8-15",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Birthday of Imam Mahdi" },
+        { "Language": "French", "Name": "Naissance de l'imam Mahdi" },
+        { "Language": "Spanish", "Name": "Nacimiento del imán Mahdi" },
+        { "Language": "German", "Name": "Geburtstag von Imam Mahdi" },
+        { "Language": "Italian", "Name": "Nascita dell'imam Mahdi" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -193,7 +346,13 @@
       "RuleDate": "9-21",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Martyrdom of Imam Ali" },
+        { "Language": "French", "Name": "Martyre de l'imam Ali" },
+        { "Language": "Spanish", "Name": "Martirio del imán Alí" },
+        { "Language": "German", "Name": "Märtyrertod von Imam Ali" },
+        { "Language": "Italian", "Name": "Martirio dell'imam Ali" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -203,7 +362,13 @@
       "RuleDate": "10-1",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -213,7 +378,13 @@
       "RuleDate": "10-2",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -223,7 +394,13 @@
       "RuleDate": "10-25",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Martyrdom of Imam Sadiq" },
+        { "Language": "French", "Name": "Martyre de l'imam Sadiq" },
+        { "Language": "Spanish", "Name": "Martirio del imán Sadiq" },
+        { "Language": "German", "Name": "Märtyrertod von Imam Sadiq" },
+        { "Language": "Italian", "Name": "Martirio dell'imam Sadiq" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -233,7 +410,13 @@
       "RuleDate": "12-10",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Qorban" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -243,10 +426,169 @@
       "RuleDate": "12-18",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Ghadir" },
+        { "Language": "French", "Name": "Aïd al-Ghadir" },
+        { "Language": "Spanish", "Name": "Eid al-Ghadir" },
+        { "Language": "German", "Name": "Ghadir-Fest" },
+        { "Language": "Italian", "Name": "Eid al-Ghadir" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
+    },
+    {
+      "Name": "National mourning for the Supreme Leader",
+      "RuleDate": "3-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National mourning for the Supreme Leader 2nd Day",
+      "RuleDate": "3-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader 2nd Day" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême (2e jour)" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo (2.º día)" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer (2. Tag)" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema (2º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National mourning for the Supreme Leader 3rd Day",
+      "RuleDate": "3-3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader 3rd Day" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême (3e jour)" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo (3.º día)" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer (3. Tag)" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema (3º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National mourning for the Supreme Leader 4th Day",
+      "RuleDate": "3-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader 4th Day" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême (4e jour)" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo (4.º día)" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer (4. Tag)" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema (4º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National mourning for the Supreme Leader 5th Day",
+      "RuleDate": "3-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader 5th Day" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême (5e jour)" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo (5.º día)" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer (5. Tag)" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema (5º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National mourning for the Supreme Leader 6th Day",
+      "RuleDate": "3-6",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader 6th Day" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême (6e jour)" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo (6.º día)" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer (6. Tag)" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema (6º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "National mourning for the Supreme Leader 7th Day",
+      "RuleDate": "3-7",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National mourning for the Supreme Leader 7th Day" },
+        { "Language": "French", "Name": "Deuil national pour le Guide suprême (7e jour)" },
+        { "Language": "Spanish", "Name": "Duelo nacional por el Líder Supremo (7.º día)" },
+        { "Language": "German", "Name": "Staatstrauer für den Obersten Führer (7. Tag)" },
+        { "Language": "Italian", "Name": "Lutto nazionale per la Guida suprema (7º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Funeral of the Supreme Leader",
+      "RuleDate": "7-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Funeral of the Supreme Leader" },
+        { "Language": "French", "Name": "Funérailles du Guide suprême" },
+        { "Language": "Spanish", "Name": "Funeral del Líder Supremo" },
+        { "Language": "German", "Name": "Beisetzung des Obersten Führers" },
+        { "Language": "Italian", "Name": "Funerali della Guida suprema" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Funeral of the Supreme Leader 2nd Day",
+      "RuleDate": "7-6",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Funeral of the Supreme Leader 2nd Day" },
+        { "Language": "French", "Name": "Funérailles du Guide suprême (2e jour)" },
+        { "Language": "Spanish", "Name": "Funeral del Líder Supremo (2.º día)" },
+        { "Language": "German", "Name": "Beisetzung des Obersten Führers (2. Tag)" },
+        { "Language": "Italian", "Name": "Funerali della Guida suprema (2º giorno)" }
+      ],
+      "Tags": [
+        "declared by the government"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
     }
   ]
 }

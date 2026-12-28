@@ -3,6 +3,7 @@
   "Country": "Albania",
   "Culture": "sq-AL",
   "Calendar": "Gregorian",
+  "Url": "https://www.bankofalbania.org/Shtypi/Kalendari_i_festave_zyrtare_2026/",
   "Regions": [],
   "Periods": [
     {
@@ -10,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -18,7 +25,13 @@
       "RuleDate": "1-2",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year 2nd Day" },
+        { "Language": "French", "Name": "Lendemain du jour de l'An" },
+        { "Language": "Spanish", "Name": "2 de enero" },
+        { "Language": "German", "Name": "2. Januar" },
+        { "Language": "Italian", "Name": "2 gennaio" }
+      ],
       "Tags": []
     },
     {
@@ -26,7 +39,13 @@
       "RuleDate": "3-14",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Summer Day" },
+        { "Language": "French", "Name": "Jour de l'été" },
+        { "Language": "Spanish", "Name": "Día del Verano" },
+        { "Language": "German", "Name": "Sommertag" },
+        { "Language": "Italian", "Name": "Giorno dell'estate" }
+      ],
       "Tags": []
     },
     {
@@ -34,7 +53,13 @@
       "RuleDate": "3-22",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Nevruz" },
+        { "Language": "French", "Name": "Norouz" },
+        { "Language": "Spanish", "Name": "Noruz" },
+        { "Language": "German", "Name": "Nouruz" },
+        { "Language": "Italian", "Name": "Nowruz" }
+      ],
       "Tags": []
     },
     {
@@ -42,7 +67,13 @@
       "RuleDate": "[EASTER]",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Catholic Easter" },
+        { "Language": "French", "Name": "Pâques catholiques" },
+        { "Language": "Spanish", "Name": "Pascua católica" },
+        { "Language": "German", "Name": "Katholisches Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua cattolica" }
+      ],
       "Tags": []
     },
     {
@@ -50,15 +81,129 @@
       "RuleDate": "[ORTHODOX_EASTER]",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [],
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Orthodox Easter",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> TUESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [
+        "1 May is a Saturday: its day off takes the Monday"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Orthodox Easter",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Orthodox Easter",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> TUESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [
+        "1 May is a Saturday: its day off takes the Monday"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Orthodox Easter",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [],
+      "YearStart": 2028,
+      "YearEnd": 2031
+    },
+    {
+      "Name": "Orthodox Easter",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> TUESDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [
+        "1 May is a Saturday: its day off takes the Monday"
+      ],
+      "YearStart": 2032,
+      "YearEnd": 2032
+    },
+    {
+      "Name": "Orthodox Easter",
+      "RuleDate": "[ORTHODOX_EASTER]",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Orthodox Easter" },
+        { "Language": "French", "Name": "Pâques orthodoxes" },
+        { "Language": "Spanish", "Name": "Pascua ortodoxa" },
+        { "Language": "German", "Name": "Orthodoxes Osterfest" },
+        { "Language": "Italian", "Name": "Pasqua ortodossa" }
+      ],
+      "Tags": [],
+      "YearStart": 2033
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -67,7 +212,13 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Fitr" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -78,7 +229,13 @@
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Eid al-Adha" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -88,15 +245,44 @@
       "RuleDate": "9-5",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Mother Teresa Day" },
+        { "Language": "French", "Name": "Jour de Mère Teresa" },
+        { "Language": "Spanish", "Name": "Día de la Madre Teresa" },
+        { "Language": "German", "Name": "Mutter-Teresa-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Madre Teresa" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Alphabet Day",
+      "RuleDate": "11-22",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Alphabet Day" },
+        { "Language": "French", "Name": "Jour de l'alphabet" },
+        { "Language": "Spanish", "Name": "Día del Alfabeto" },
+        { "Language": "German", "Name": "Tag des Alphabets" },
+        { "Language": "Italian", "Name": "Giornata dell'alfabeto" }
+      ],
+      "Tags": [
+        "public holiday since 2024"
+      ],
+      "YearStart": 2024
     },
     {
       "Name": "Independence Day",
       "RuleDate": "11-28",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -104,7 +290,13 @@
       "RuleDate": "11-29",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
       "Tags": []
     },
     {
@@ -112,7 +304,13 @@
       "RuleDate": "12-8",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Youth Day" },
+        { "Language": "French", "Name": "Jour national de la jeunesse" },
+        { "Language": "Spanish", "Name": "Día Nacional de la Juventud" },
+        { "Language": "German", "Name": "Nationaler Tag der Jugend" },
+        { "Language": "Italian", "Name": "Giornata nazionale della gioventù" }
+      ],
       "Tags": []
     },
     {
@@ -120,7 +318,13 @@
       "RuleDate": "12-25",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     }
   ]

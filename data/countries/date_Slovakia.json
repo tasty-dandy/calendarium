@@ -10,35 +10,65 @@
       "Name": "All Saints' Day",
       "RuleDate": "11-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "All Saints' Day" },
+        { "Language": "French", "Name": "Toussaint" },
+        { "Language": "Spanish", "Name": "Todos los Santos" },
+        { "Language": "German", "Name": "Allerheiligen" },
+        { "Language": "Italian", "Name": "Ognissanti" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas 2nd Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas 2nd Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Segundo día de Navidad" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Constitution Day",
       "RuleDate": "9-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
       "Tags": [],
       "YearEnd": 2023
     },
@@ -46,35 +76,65 @@
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Epiphany",
       "RuleDate": "1-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Virgin Mary of the Seven Sorrows",
       "RuleDate": "9-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Virgin Mary of the Seven Sorrows" },
+        { "Language": "French", "Name": "Notre-Dame des Sept Douleurs" },
+        { "Language": "Spanish", "Name": "Virgen de los Siete Dolores" },
+        { "Language": "German", "Name": "Schmerzhafte Jungfrau Maria" },
+        { "Language": "Italian", "Name": "Beata Vergine Addolorata" }
+      ],
       "Tags": [],
       "YearEnd": 2025
     },
@@ -82,21 +142,39 @@
       "Name": "Labor Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labor Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Day of the Establishment of the Slovak Republic",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of the Establishment of the Slovak Republic" },
+        { "Language": "French", "Name": "Création de la République slovaque" },
+        { "Language": "Spanish", "Name": "Día de la Fundación de la República Eslovaca" },
+        { "Language": "German", "Name": "Tag der Entstehung der Slowakischen Republik" },
+        { "Language": "Italian", "Name": "Giorno della fondazione della Repubblica slovacca" }
+      ],
       "Tags": []
     },
     {
       "Name": "Freedom and Democracy Day",
       "RuleDate": "11-17",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Freedom and Democracy Day" },
+        { "Language": "French", "Name": "Jour de la lutte pour la liberté et la démocratie" },
+        { "Language": "Spanish", "Name": "Día de la Lucha por la Libertad y la Democracia" },
+        { "Language": "German", "Name": "Tag des Kampfes für Freiheit und Demokratie" },
+        { "Language": "Italian", "Name": "Giornata della lotta per la libertà e la democrazia" }
+      ],
       "Tags": [],
       "YearEnd": 2024
     },
@@ -104,7 +182,13 @@
       "Name": "Liberation Day",
       "RuleDate": "5-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
       "Tags": [],
       "YearEnd": 2025
     },
@@ -112,28 +196,52 @@
       "Name": "St. Cyril and St. Methodius",
       "RuleDate": "7-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "St. Cyril and St. Methodius" },
+        { "Language": "French", "Name": "Saints Cyrille et Méthode" },
+        { "Language": "Spanish", "Name": "Santos Cirilo y Metodio" },
+        { "Language": "German", "Name": "Heilige Kyrill und Method" },
+        { "Language": "Italian", "Name": "Santi Cirillo e Metodio" }
+      ],
       "Tags": []
     },
     {
       "Name": "Slovak National Uprising",
       "RuleDate": "8-29",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Slovak National Uprising" },
+        { "Language": "French", "Name": "Soulèvement national slovaque" },
+        { "Language": "Spanish", "Name": "Levantamiento Nacional Eslovaco" },
+        { "Language": "German", "Name": "Slowakischer Nationalaufstand" },
+        { "Language": "Italian", "Name": "Insurrezione nazionale slovacca" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[EASTER]",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
       "Name": "Constitution Day",
       "RuleDate": "9-1",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Constitution Day" },
+        { "Language": "French", "Name": "Jour de la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la Constitución" },
+        { "Language": "German", "Name": "Tag der Verfassung" },
+        { "Language": "Italian", "Name": "Giorno della Costituzione" }
+      ],
       "Tags": [
         "public holiday, but a working day"
       ],
@@ -143,7 +251,13 @@
       "Name": "Freedom and Democracy Day",
       "RuleDate": "11-17",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Freedom and Democracy Day" },
+        { "Language": "French", "Name": "Jour de la lutte pour la liberté et la démocratie" },
+        { "Language": "Spanish", "Name": "Día de la Lucha por la Libertad y la Democracia" },
+        { "Language": "German", "Name": "Tag des Kampfes für Freiheit und Demokratie" },
+        { "Language": "Italian", "Name": "Giornata della lotta per la libertà e la democrazia" }
+      ],
       "Tags": [
         "public holiday, but a working day"
       ],
@@ -153,7 +267,13 @@
       "Name": "Liberation Day",
       "RuleDate": "5-8",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
       "Tags": [
         "public holiday, but a working day"
       ],
@@ -164,7 +284,13 @@
       "Name": "Liberation Day",
       "RuleDate": "5-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Liberation Day" },
+        { "Language": "French", "Name": "Jour de la Libération" },
+        { "Language": "Spanish", "Name": "Día de la Liberación" },
+        { "Language": "German", "Name": "Tag der Befreiung" },
+        { "Language": "Italian", "Name": "Festa della liberazione" }
+      ],
       "Tags": [],
       "YearStart": 2027
     },
@@ -172,7 +298,13 @@
       "Name": "Virgin Mary of the Seven Sorrows",
       "RuleDate": "9-15",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Virgin Mary of the Seven Sorrows" },
+        { "Language": "French", "Name": "Notre-Dame des Sept Douleurs" },
+        { "Language": "Spanish", "Name": "Virgen de los Siete Dolores" },
+        { "Language": "German", "Name": "Schmerzhafte Jungfrau Maria" },
+        { "Language": "Italian", "Name": "Beata Vergine Addolorata" }
+      ],
       "Tags": [
         "public holiday, but a working day"
       ],
@@ -183,7 +315,13 @@
       "Name": "Virgin Mary of the Seven Sorrows",
       "RuleDate": "9-15",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Virgin Mary of the Seven Sorrows" },
+        { "Language": "French", "Name": "Notre-Dame des Sept Douleurs" },
+        { "Language": "Spanish", "Name": "Virgen de los Siete Dolores" },
+        { "Language": "German", "Name": "Schmerzhafte Jungfrau Maria" },
+        { "Language": "Italian", "Name": "Beata Vergine Addolorata" }
+      ],
       "Tags": [],
       "YearStart": 2027
     }

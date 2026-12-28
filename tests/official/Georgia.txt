@@ -1,0 +1,9 @@
+# source: https://matsne.gov.ge/en/document/view/1155567 (Organic Law of Georgia, Labour Code, article 30, consolidated text)
+# read: search
+# note: all years are derived from the list in the law; holidays falling on a weekend are not moved.
+# note: 17 May was added to the Labour Code after May 2024. 17 May 2024 was a day off for administrative bodies only (government decree 167 of 15.05.2024, https://matsne.gov.ge/ka/document/view/6173967/0), so it is not counted.
+# note: other days given by government decree to administrative bodies only (5-6 January 2026, 29 August 2025) are not counted.
+2024: 01-01 01-02 01-07 01-19 03-03 03-08 04-09 05-03 05-04 05-05 05-06 05-09 05-12 05-26 08-28 10-14 11-23
+2025: 01-01 01-02 01-07 01-19 03-03 03-08 04-09 04-18 04-19 04-20 04-21 05-09 05-12 05-17 05-26 08-28 10-14 11-23
+2026: 01-01 01-02 01-07 01-19 03-03 03-08 04-09 04-10 04-11 04-12 04-13 05-09 05-12 05-17 05-26 08-28 10-14 11-23
+2027: 01-01 01-02 01-07 01-19 03-03 03-08 04-09 04-30 05-01 05-02 05-03 05-09 05-12 05-17 05-26 08-28 10-14 11-23

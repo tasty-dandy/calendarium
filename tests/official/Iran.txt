@@ -1,0 +1,9 @@
+# source: https://qavanin.ir/Law/TreeText/83645 (legal bill on the official holidays of the country, 8 Tir 1359, as amended)
+# read: search
+# note: 8 Rabi al-awwal was added by the law on the permanent provisions of the development plans (https://dotic.ir/news/4974/).
+# note: the text gives 29 Esfand to 4 Farvardin as holidays, so 30 Esfand of leap years (20 March 2025) is one too, as confirmed by the Labour Ministry. An amendment in the same text cancels 29 Esfand, but press reports of the official calendar 1405 still show it as a holiday: kept.
+# note: religious dates are the Hijri dates of the law converted by the writer; the official yearly calendar could not be opened.
+# note: 1-7 March 2026 (cabinet decision of 1 March 2026, https://www.mehrnews.com/tag/عزای+عمومی) and 5-6 July 2026 (https://www.mehrnews.com/news/6879206/) are one-off public holidays; the last day of the March week is deduced from "7 days" and from the return to work on 8 March.
+# note: 2024 is left out: no official text was found on a nationwide day off for the funeral of President Raisi (22 May 2024).
+2025: ~01-14 ~01-28 02-10 ~02-14 03-19 03-20 03-21 03-22 03-23 03-24 ~03-31 04-01 04-02 ~04-24 06-04 06-05 ~06-07 ~06-14 ~07-05 ~07-06 ~08-14 ~08-22 ~08-24 ~09-01 ~09-10 ~11-24
+2026: ~01-03 ~01-17 ~02-04 02-11 03-01 03-02 03-03 03-04 03-05 03-06 03-07 ~03-11 03-20 03-21 03-22 03-23 03-24 04-01 04-02 ~04-14 ~05-27 06-04 06-05 ~06-24 ~06-25 07-05 07-06 ~08-04 ~08-12 ~08-13 ~08-21 ~08-30 ~11-13 ~12-23

@@ -1,0 +1,7 @@
+# source: https://sana.sy/presidency/2299819/ (SANA, text of decree 188 of 2025 on official holidays; Newroz: decree 13 of 2026, https://sana.sy/presidency/2376054/)
+# read: search
+# note: both years are derived from the decrees; Hijri dates converted by the writer.
+# note: 2025 and earlier years are left out. Decree 188 of 5 October 2025 repealed decree 474 of 2004, so by the letter 8 March and 6 May 2025 were still holidays; no official text was found on whether they were given, and the data ends them in 2024.
+# note: decree 188 is written for state employees; bridge days given to public bodies only (7 December 2025) are not counted.
+2026: 01-01 03-18 ~03-20 03-21 ~03-22 04-05 04-12 04-17 05-01 ~05-27 ~05-28 ~05-29 ~05-30 ~06-16 ~08-25 12-08 12-25
+2027: 01-01 ~03-09 ~03-10 ~03-11 03-18 03-21 03-28 04-17 05-01 05-02 ~05-16 ~05-17 ~05-18 ~05-19 ~06-06 ~08-14 12-08 12-25

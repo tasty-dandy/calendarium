@@ -1,0 +1,14 @@
+# source: https://sis.gov.eg/en/media-center/news/cabinet-jan-29-paid-holiday-marking-january-25-revolution-anniversary-police-day/ (Cabinet decision, State Information Service)
+# source: https://sis.gov.eg/en/media-center/news/pm-shifts-labor-day-holiday-to-may-7/ (Labour Day 2026, State Information Service)
+# source: https://www.cairo.gov.eg/en/news/news-eng/2025/f96accd0de7347a5bf44f8558987e29c (4 September 2025, Cairo Governorate)
+# read: search
+# note: each move to a Thursday comes from a yearly decree; 2027 has no published decree yet and keeps the legal dates.
+# note: the decrees also add days around the two Eids (19 to 23 March and 26 to 31 May in 2026); only the days of the base list are modelled.
+# note: moves of the Islamic days are not modelled. 2023 is left out: 30 June meets Eid al-Adha and the one-day tolerance cannot tell the days apart. Islamic dates come from the legal Hijri days and may differ by one day.
+2020: 01-07 01-25 04-20 04-25 05-01 ~05-24 ~05-25 ~05-26 07-02 07-23 ~07-30 ~07-31 ~08-01 ~08-02 ~08-20 10-08 ~10-29
+2021: 01-07 01-28 04-29 05-01 05-03 ~05-13 ~05-14 ~05-15 07-01 07-23 ~07-19 ~07-20 ~07-21 ~07-22 ~08-10 10-07 ~10-18
+2022: 01-07 01-27 04-25 05-01 ~05-02 ~05-03 ~05-04 06-30 ~07-08 ~07-09 ~07-10 ~07-11 07-23 ~07-30 10-06 ~10-08
+2024: 01-07 01-25 ~04-10 ~04-11 ~04-12 04-25 05-05 05-06 ~06-15 ~06-16 ~06-17 ~06-18 06-30 ~07-07 07-25 ~09-15 10-06
+2025: 01-07 01-25 ~03-30 ~03-31 ~04-01 04-21 04-25 05-01 ~06-05 ~06-06 ~06-07 ~06-08 ~06-26 07-03 07-24 ~09-04 10-09
+2026: 01-07 01-29 ~03-20 ~03-21 ~03-22 04-13 04-25 05-07 ~05-26 ~05-27 ~05-28 ~05-29 ~06-18 07-02 07-23 ~08-27 10-08
+2027: 01-07 01-25 ~03-10 ~03-11 ~03-12 04-25 05-01 05-03 ~05-15 ~05-16 ~05-17 ~05-18 ~06-06 06-30 07-23 ~08-15 10-06

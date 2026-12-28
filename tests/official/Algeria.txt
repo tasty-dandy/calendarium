@@ -1,0 +1,10 @@
+# source: https://www.joradp.dz/FTP/jo-francais/2023/F2023043.pdf (Law 23-10 of 26 June 2023 on legal holidays, Official Journal 43)
+# read: direct
+# note: all years are derived from the law. Law 23-10 raised both Eids from two to three days, first for Eid al-Adha 2023.
+# note: 19 July is not a legal holiday. The law gives no substitute day. Islamic dates come from the legal Hijri days and may differ by one day.
+2022: 01-01 01-12 05-01 ~05-02 ~05-03 07-05 ~07-09 ~07-10 ~07-30 ~08-08 ~10-08 11-01
+2023: 01-01 01-12 ~04-21 ~04-22 05-01 07-05 ~06-28 ~06-29 ~06-30 ~07-19 ~07-28 ~09-27 11-01
+2024: 01-01 01-12 ~04-10 ~04-11 ~04-12 05-01 ~06-16 ~06-17 ~06-18 07-05 ~07-07 ~07-16 ~09-15 11-01
+2025: 01-01 01-12 ~03-31 ~04-01 ~04-02 05-01 ~06-06 ~06-07 ~06-08 ~06-26 07-05 ~07-05 ~09-05 11-01
+2026: 01-01 01-12 ~03-20 ~03-21 ~03-22 05-01 ~05-27 ~05-28 ~05-29 ~06-16 ~06-25 07-05 ~08-25 11-01
+2027: 01-01 01-12 ~03-10 ~03-11 ~03-12 05-01 ~05-16 ~05-17 ~05-18 ~06-06 ~06-15 07-05 ~08-15 11-01

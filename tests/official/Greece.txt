@@ -1,0 +1,17 @@
+# source: https://ypergasias.gov.gr/wp-content/uploads/2021/09/%CE%BD.-4808-2021-%CE%A6%CE%95%CE%9A-%CE%91-101.pdf (Law 4808/2021, article 60: the nine mandatory holidays; now article 203 of the Labour Code, decree 62/2025)
+# read: search
+# optional: https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/ "κατά την ημέρα της προαιρετικής αργίας, η απασχόληση αυτών επαφίεται στη διακριτική ευχέρεια του εργοδότη"
+# note: 28 October was an optional holiday until Law 4808/2021 (June 2021). That it was optional in 2020 was read in the press only (royal decree 748/1966, article 4).
+# note: 1 May was moved by ministerial decision to 4 May 2021 (18743/2021), 2 May 2022 (33566/2022) and 7 May 2024 (15102/2024).
+# note: 2027 is left out: 1 May is Holy Saturday and the ministerial decision that may move it is not published yet. The data keep 1 May.
+# source: https://www.culture.gov.gr/el/ministry/SitePages/viewyphresia.aspx?iid=1713 (Ministry of Culture, quoting Law 1157/1981: holidays of the public services)
+# note: Clean Monday, Good Friday, Holy Saturday and Whit Monday are holidays of the whole public service (Law 1157/1981) but are not among the nine days that bind private employers: optional. Whit Monday was read on the page of the Ministry of Foreign Affairs, https://www.mfa.gr/uk/public-holidays/
+# note: 24 and 31 December are half days of the public service. Easter Sunday is an ordinary Sunday for the law.
+# note: all other dates are derived from the law.
+2020: 01-01 01-06 03-02? 03-25 04-17? 04-18? 04-20 05-01 06-08? 08-15 10-28? 12-25 12-26
+2021: 01-01 01-06 03-15? 03-25 04-30? 05-01? 05-03 05-04 06-21? 08-15 10-28 12-25 12-26
+2022: 01-01 01-06 03-07? 03-25 04-22? 04-23? 04-25 05-02 06-13? 08-15 10-28 12-25 12-26
+2023: 01-01 01-06 02-27? 03-25 04-14? 04-15? 04-17 05-01 06-05? 08-15 10-28 12-25 12-26
+2024: 01-01 01-06 03-18? 03-25 05-03? 05-04? 05-06 05-07 06-24? 08-15 10-28 12-25 12-26
+2025: 01-01 01-06 03-03? 03-25 04-18? 04-19? 04-21 05-01 06-09? 08-15 10-28 12-25 12-26
+2026: 01-01 01-06 02-23? 03-25 04-10? 04-11? 04-13 05-01 06-01? 08-15 10-28 12-25 12-26

@@ -3,6 +3,7 @@
   "Country": "Panama",
   "Culture": "es-PA",
   "Calendar": "Gregorian",
+  "Url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2010/2015/LEY/Administrador%20Legispan_27772-A_2015_5_4_ASAMBLEA%20NACIONAL_28.pdf",
   "Regions": [],
   "Periods": [
     {
@@ -11,10 +12,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Año Nuevo"
-        }
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
       ],
       "Tags": []
     },
@@ -24,10 +26,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de los Mártires"
-        }
+        { "Language": "English", "Name": "Martyrs' Day" },
+        { "Language": "French", "Name": "Jour des martyrs" },
+        { "Language": "Spanish", "Name": "Día de los Mártires" },
+        { "Language": "German", "Name": "Tag der Märtyrer" },
+        { "Language": "Italian", "Name": "Giorno dei martiri" }
       ],
       "Tags": []
     },
@@ -36,10 +39,11 @@
       "RuleDate": "([EASTER]) - 48",
       "Free": false,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Monday" },
+        { "Language": "French", "Name": "Lundi de Carnaval" },
+        { "Language": "Spanish", "Name": "Carnaval" },
+        { "Language": "German", "Name": "Rosenmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Carnevale" }
       ],
       "Tags": [
         "commonly decreed, not statutory"
@@ -50,10 +54,11 @@
       "RuleDate": "([EASTER]) - 47",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Martes de Carnaval"
-        }
+        { "Language": "English", "Name": "Carnival Tuesday" },
+        { "Language": "French", "Name": "Mardi gras" },
+        { "Language": "Spanish", "Name": "Martes de Carnaval" },
+        { "Language": "German", "Name": "Faschingsdienstag" },
+        { "Language": "Italian", "Name": "Martedì grasso" }
       ],
       "Tags": []
     },
@@ -62,10 +67,11 @@
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Viernes Santo"
-        }
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
       ],
       "Tags": []
     },
@@ -75,10 +81,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día del Trabajo"
-        }
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
       ],
       "Tags": []
     },
@@ -88,24 +95,133 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Separación de Panamá de Colombia"
-        }
+        { "Language": "English", "Name": "Separation from Colombia" },
+        { "Language": "French", "Name": "Séparation d'avec la Colombie" },
+        { "Language": "Spanish", "Name": "Separación de Panamá de Colombia" },
+        { "Language": "German", "Name": "Trennung von Kolumbien" },
+        { "Language": "Italian", "Name": "Separazione dalla Colombia" }
       ],
       "Tags": []
     },
     {
       "Name": "Flag Day",
       "RuleDate": "11-4",
-      "Free": true,
+      "Free": false,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Bandera"
-        }
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
       ],
-      "Tags": []
+      "Tags": [
+        "public offices only, by decree"
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Flag Day",
+      "RuleDate": "11-4",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
+      "Tags": [
+        "public offices closed by decree of the year"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Flag Day",
+      "RuleDate": "11-4",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
+      "Tags": [
+        "public offices only, by decree"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Flag Day",
+      "RuleDate": "11-4",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
+      "Tags": [
+        "public offices closed by decree of the year"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Flag Day",
+      "RuleDate": "11-4",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
+      "Tags": [
+        "public offices only, by decree"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Flag Day",
+      "RuleDate": "11-4",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
+      "Tags": [
+        "public offices closed by decree of the year"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Flag Day",
+      "RuleDate": "11-4",
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Flag Day" },
+        { "Language": "French", "Name": "Jour du drapeau" },
+        { "Language": "Spanish", "Name": "Día de la Bandera" },
+        { "Language": "German", "Name": "Tag der Flagge" },
+        { "Language": "Italian", "Name": "Giornata della bandiera" }
+      ],
+      "Tags": [
+        "public offices only, by decree"
+      ],
+      "YearStart": 2027
     },
     {
       "Name": "Colon Day",
@@ -113,10 +229,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de Colón"
-        }
+        { "Language": "English", "Name": "Colon Day" },
+        { "Language": "French", "Name": "Jour de Colón" },
+        { "Language": "Spanish", "Name": "Día de Colón" },
+        { "Language": "German", "Name": "Tag von Colón" },
+        { "Language": "Italian", "Name": "Giorno di Colón" }
       ],
       "Tags": []
     },
@@ -126,10 +243,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Primer Grito de Independencia"
-        }
+        { "Language": "English", "Name": "Shout in Villa de los Santos" },
+        { "Language": "French", "Name": "Cri de La Villa de Los Santos" },
+        { "Language": "Spanish", "Name": "Primer Grito de Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitsruf von La Villa de Los Santos" },
+        { "Language": "Italian", "Name": "Grido di La Villa de Los Santos" }
       ],
       "Tags": []
     },
@@ -139,10 +257,11 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Independencia de Panamá de España"
-        }
+        { "Language": "English", "Name": "Independence from Spain" },
+        { "Language": "French", "Name": "Indépendance vis-à-vis de l'Espagne" },
+        { "Language": "Spanish", "Name": "Independencia de Panamá de España" },
+        { "Language": "German", "Name": "Unabhängigkeit von Spanien" },
+        { "Language": "Italian", "Name": "Indipendenza dalla Spagna" }
       ],
       "Tags": []
     },
@@ -152,12 +271,30 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Día de la Madre"
-        }
+        { "Language": "English", "Name": "Mother's Day" },
+        { "Language": "French", "Name": "Fête des mères" },
+        { "Language": "Spanish", "Name": "Día de la Madre" },
+        { "Language": "German", "Name": "Muttertag" },
+        { "Language": "Italian", "Name": "Festa della mamma" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "National Day of Mourning",
+      "RuleDate": "12-20",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day of Mourning" },
+        { "Language": "French", "Name": "Jour de deuil national" },
+        { "Language": "Spanish", "Name": "Día de Duelo Nacional" },
+        { "Language": "German", "Name": "Nationaler Trauertag" },
+        { "Language": "Italian", "Name": "Giorno di lutto nazionale" }
+      ],
+      "Tags": [
+        "law 291 of 2022"
+      ],
+      "YearStart": 2022
     },
     {
       "Name": "Christmas Day",
@@ -165,12 +302,121 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Translations": [
-        {
-          "Language": "Spanish",
-          "Name": "Navidad"
-        }
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
       ],
       "Tags": []
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "7-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "every five years"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "7-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "every five years"
+      ],
+      "YearStart": 2029,
+      "YearEnd": 2029
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "7-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "every five years"
+      ],
+      "YearStart": 2034,
+      "YearEnd": 2034
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "7-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "every five years"
+      ],
+      "YearStart": 2039,
+      "YearEnd": 2039
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "7-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "every five years"
+      ],
+      "YearStart": 2044,
+      "YearEnd": 2044
+    },
+    {
+      "Name": "Presidential Inauguration Day",
+      "RuleDate": "7-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Presidential Inauguration Day" },
+        { "Language": "French", "Name": "Investiture du président" },
+        { "Language": "Spanish", "Name": "Transmisión del mando presidencial" },
+        { "Language": "German", "Name": "Amtseinführung des Präsidenten" },
+        { "Language": "Italian", "Name": "Insediamento del presidente" }
+      ],
+      "Tags": [
+        "every five years"
+      ],
+      "YearStart": 2049,
+      "YearEnd": 2049
     }
   ]
 }

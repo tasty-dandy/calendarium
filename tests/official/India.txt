@@ -1,0 +1,7 @@
+# source: https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf (Department of Personnel and Training, holidays 2027)
+# read: direct
+# note: the memorandum names "three national holidays viz. Republic Day, Independence Day and Mahatma Gandhi's birthday, as compulsory holidays". 2025 and 2026 are derived: the dates are fixed and nothing moves them.
+# note: the other gazetted holidays are for central government offices, or are set by each state: not in the data.
+2025: 01-26 08-15 10-02
+2026: 01-26 08-15 10-02
+2027: 01-26 08-15 10-02

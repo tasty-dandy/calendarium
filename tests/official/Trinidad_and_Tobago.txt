@@ -1,0 +1,10 @@
+# source: https://laws.gov.tt/ttdll-web2/revision/download/78757?type=act (Public Holidays and Festivals Act, chapter 19:05: schedule and section 3(2))
+# source: https://printery.gov.tt/e-gazette/2025/Legal%20Notices/Legal_Notice_No._108_of_2025.pdf (Eid-ul-Fitr 2025), https://www.printery.gov.tt/e-gazette/2026/Legal%20Notices/Legal_Notice_No._25_of_2026.pdf (Eid-ul-Fitr 2026), legal notices 61 and 174 of 2024 (Eid-ul-Fitr and Divali 2024)
+# source: https://foreign.gov.tt/documents/533/HC_Lon_2025_Holidays_Final_Website.pdf (High Commission in London: Spiritual Baptist Liberation Day on 1 April 2025)
+# read: search
+# note: section 3(2): when a holiday is on a Sunday, or two holidays are on the same day, the next day that is not a holiday is one. Hence 31 May 2024 (Corpus Christi on Indian Arrival Day), 1 April 2025 and 20 June 2025 (Corpus Christi on Labour Day).
+# note: 31 May 2024 is derived from section 3(2); 20 June 2025 was confirmed by the press only.
+# note: Eid-ul-Fitr and Divali are appointed each year by legal notice. The notices for Divali 2025 and 2026 were not found, so these years are left out. Their other days are computed as in the sources above: 31 March, 1 April and 20 June 2025, 20 March 2026.
+# note: the program has Divali on 20 October 2025 and on Sunday 8 November 2026 (day off on Monday 9): not confirmed by an official source.
+# note: Carnival Monday and Tuesday are not in the schedule.
+2024: 01-01 03-29 03-30 04-01 ~04-10 05-30 05-31 06-19 08-01 08-31 09-24 10-31 12-25 12-26

@@ -1,0 +1,8 @@
+# source: https://www.pm.gov.jo/Ar/Pages/PublicNoticeDetails/2746 (Prime Minister's circulars on official holidays; also published by https://petra.gov.jo)
+# read: search
+# note: there is no single list: each holiday is announced by a circular. Seen: Eid al-Fitr 2025 (30 March-2 April) and 2026 (20-23 March), Eid al-Adha 2025 (5-10 June) and 2026 (26-30 May), Independence Day 2026, Hijri new year 2026, Labour Day 2026 (30 April), Christmas and New Year 2024/2025. The other days are derived.
+# note: Labour Day alone is joined to the weekend: Thursday 2 May 2024, Thursday 30 April 2026, Sunday 30 April 2023. No circular was seen for a 1 May on Saturday, so 2027 is left out.
+# note: one-off days extended to the private sector: 1 June 2023, 9 June 2024, 10 September 2024. The election day of 2020 was not checked.
+2024: 01-01 ~04-10 ~04-11 ~04-12 ~04-13 05-02 05-25 06-09 ~06-15 ~06-16 ~06-17 ~06-18 ~06-19 ~07-07 09-10 ~09-15 12-25
+2025: 01-01 ~03-30 ~03-31 ~04-01 ~04-02 05-01 05-25 ~06-05 ~06-06 ~06-07 ~06-08 ~06-09 ~06-10 ~06-27 ~09-04 12-25
+2026: 01-01 ~03-20 ~03-21 ~03-22 ~03-23 04-30 05-25 ~05-26 ~05-27 ~05-28 ~05-29 ~05-30 ~06-16 ~08-25 12-25

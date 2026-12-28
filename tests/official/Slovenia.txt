@@ -1,0 +1,10 @@
+# source: https://www.gov.si/teme/drzavni-prazniki-in-dela-prosti-dnevi/ (government: state holidays and days off)
+# source: https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2023-01-2599 (law ZOPNN-F, article 15: 14 August 2023 is a day off; seen in search results)
+# read: direct
+# note: derived from the law. A holiday on a weekend is not moved. Easter Sunday and Whit Sunday are days off in the law.
+2022: 01-01 01-02 02-08 04-17 04-18 04-27 05-01 05-02 06-05 06-25 08-15 10-31 11-01 12-25 12-26
+2023: 01-01 01-02 02-08 04-09 04-10 04-27 05-01 05-02 05-28 06-25 08-14 08-15 10-31 11-01 12-25 12-26
+2024: 01-01 01-02 02-08 03-31 04-01 04-27 05-01 05-02 05-19 06-25 08-15 10-31 11-01 12-25 12-26
+2025: 01-01 01-02 02-08 04-20 04-21 04-27 05-01 05-02 06-08 06-25 08-15 10-31 11-01 12-25 12-26
+2026: 01-01 01-02 02-08 04-05 04-06 04-27 05-01 05-02 05-24 06-25 08-15 10-31 11-01 12-25 12-26
+2027: 01-01 01-02 02-08 03-28 03-29 04-27 05-01 05-02 05-16 06-25 08-15 10-31 11-01 12-25 12-26

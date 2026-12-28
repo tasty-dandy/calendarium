@@ -3,41 +3,77 @@
   "Country": "Cyprus",
   "Culture": "el-CY",
   "Calendar": "Gregorian",
+  "Url": "https://www.cysec.gov.cy/en-GB/cysec/about-us/public-holidays/",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Epiphany",
       "RuleDate": "1-6",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Epiphany" },
+        { "Language": "French", "Name": "Épiphanie" },
+        { "Language": "Spanish", "Name": "Epifanía del Señor" },
+        { "Language": "German", "Name": "Heilige Drei Könige" },
+        { "Language": "Italian", "Name": "Epifania" }
+      ],
       "Tags": []
     },
     {
       "Name": "Clean Monday",
       "RuleDate": "([ORTHODOX_EASTER]) - 48",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Clean Monday" },
+        { "Language": "French", "Name": "Lundi pur" },
+        { "Language": "Spanish", "Name": "Lunes Limpio" },
+        { "Language": "German", "Name": "Reiner Montag" },
+        { "Language": "Italian", "Name": "Lunedì puro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Greek Independence Day",
       "RuleDate": "3-25",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Greek Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance grecque" },
+        { "Language": "Spanish", "Name": "Día de la Independencia de Grecia" },
+        { "Language": "German", "Name": "Griechischer Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza greca" }
+      ],
       "Tags": []
     },
     {
       "Name": "National Day",
       "RuleDate": "4-1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": [
         "EOKA anniversary"
       ]
@@ -46,44 +82,86 @@
       "Name": "Good Friday",
       "RuleDate": "([ORTHODOX_EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Sunday",
       "RuleDate": "[ORTHODOX_EASTER]",
-      "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Sunday" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
+      "Tags": [
+        "always a Sunday; not in the official list"
+      ]
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Tuesday",
       "RuleDate": "([ORTHODOX_EASTER]) + 2",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Tuesday" },
+        { "Language": "French", "Name": "Mardi de Pâques" },
+        { "Language": "Spanish", "Name": "Martes de Pascua" },
+        { "Language": "German", "Name": "Osterdienstag" },
+        { "Language": "Italian", "Name": "Martedì di Pasqua" }
+      ],
       "Tags": [
-        "public sector and banks"
+        "banks"
       ]
     },
     {
       "Name": "Labour Day",
       "RuleDate": "5-1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
       "Name": "Whit Monday",
       "RuleDate": "([ORTHODOX_EASTER]) + 50",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Whit Monday" },
+        { "Language": "French", "Name": "Lundi de Pentecôte" },
+        { "Language": "Spanish", "Name": "Lunes de Pentecostés" },
+        { "Language": "German", "Name": "Pfingstmontag" },
+        { "Language": "Italian", "Name": "Lunedì di Pentecoste" }
+      ],
       "Tags": [
         "Kataklysmos"
       ]
@@ -92,42 +170,84 @@
       "Name": "Assumption",
       "RuleDate": "8-15",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Assumption" },
+        { "Language": "French", "Name": "Assomption" },
+        { "Language": "Spanish", "Name": "Asunción de la Virgen" },
+        { "Language": "German", "Name": "Mariä Himmelfahrt" },
+        { "Language": "Italian", "Name": "Assunzione di Maria" }
+      ],
       "Tags": []
     },
     {
       "Name": "Independence Day",
       "RuleDate": "10-1",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Independence Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
       "Name": "Ochi Day",
       "RuleDate": "10-28",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Ochi Day" },
+        { "Language": "French", "Name": "Jour du Non (Ochi)" },
+        { "Language": "Spanish", "Name": "Día del No (Ochi)" },
+        { "Language": "German", "Name": "Ochi-Tag (Tag des Neins)" },
+        { "Language": "Italian", "Name": "Giorno del No (Ochi)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Eve",
       "RuleDate": "12-24",
-      "Free": false,
-      "Translations": [],
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Eve" },
+        { "Language": "French", "Name": "Veille de Noël" },
+        { "Language": "Spanish", "Name": "Nochebuena" },
+        { "Language": "German", "Name": "Heiligabend" },
+        { "Language": "Italian", "Name": "Vigilia di Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Boxing Day",
       "RuleDate": "12-26",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     }
   ]

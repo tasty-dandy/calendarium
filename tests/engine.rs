@@ -87,8 +87,12 @@ fn translations() {
         .iter()
         .find(|e| e.name == "Christmas 2nd Day")
         .unwrap();
-    assert_eq!(event.translation("french"), Some("St étienne"));
-    assert_eq!(event.translation("german"), None);
+    assert_eq!(event.translation("french"), Some("Saint-Étienne"));
+    assert_eq!(
+        event.translation("german"),
+        Some("Zweiter Weihnachtsfeiertag")
+    );
+    assert_eq!(event.translation("latin"), None);
 }
 
 #[test]

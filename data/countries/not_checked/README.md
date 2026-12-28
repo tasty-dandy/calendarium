@@ -1,12 +1,12 @@
 # Unverified configurations
 
-**This folder is empty: every country of the referential has been
-verified** and lives in `data/countries/`, pinned by the golden snapshots
-in `tests/golden/` (see the per-country git history for what each
-verification changed).
+The countries of this folder have no official source yet: they are loaded
+only with `Calendarium::bundled_with_not_checked()` or the CLI flag `--all`.
 
-The folder is kept for the promotion workflow: a newly imported or
-contributed configuration starts here (loaded only with
-`Calendarium::bundled_with_not_checked()` or the CLI flag `--all`)
-until it has been reviewed against official sources, moved to
-`data/countries/`, and given a golden file.
+| Country           | What is missing                                                    |
+|-------------------|--------------------------------------------------------------------|
+| Equatorial Guinea | no official page or text listing the public holidays could be found |
+
+A newly imported or contributed configuration starts here until it has been
+reviewed against official sources, moved to `data/countries/`, and given a
+golden file.

@@ -5,28 +5,97 @@
 date;name;observed;free;regions
 2024-01-01;New Year's Day;2024-01-01;true;
 2024-01-26;Australia Day;2024-01-26;true;
+2024-02-12;Royal Hobart Regatta;2024-02-12;false;TAS
+2024-03-04;Labour Day;2024-03-04;true;WA
+2024-03-11;Adelaide Cup Day;2024-03-11;true;SA
+2024-03-11;Canberra Day;2024-03-11;true;ACT
+2024-03-11;Eight Hours Day;2024-03-11;true;TAS
+2024-03-11;Labour Day;2024-03-11;true;VIC
 2024-03-29;Good Friday;2024-03-29;true;
 2024-03-30;Easter Saturday;2024-03-30;false;
+2024-03-30;Easter Saturday;2024-03-30;true;ACT|NSW|NT|QLD|SA|VIC
+2024-03-31;Easter Sunday;2024-03-31;true;ACT|NSW|NT|QLD|SA|VIC|WA
 2024-04-01;Easter Monday;2024-04-01;true;
 2024-04-25;Anzac Day;2024-04-25;true;
+2024-05-06;Labour Day;2024-05-06;true;QLD
+2024-05-06;May Day;2024-05-06;true;NT
+2024-05-27;Reconciliation Day;2024-05-27;true;ACT
+2024-06-03;Western Australia Day;2024-06-03;true;WA
 2024-06-10;King's Birthday;2024-06-10;false;
+2024-06-10;King's Birthday;2024-06-10;true;ACT|NSW|NT|SA|TAS|VIC
+2024-08-05;Picnic Day;2024-08-05;true;NT
+2024-09-23;King's Birthday;2024-09-23;true;WA
+2024-09-27;Friday before the AFL Grand Final;2024-09-27;true;VIC
+2024-10-07;King's Birthday;2024-10-07;true;QLD
+2024-10-07;Labour Day;2024-10-07;true;ACT|NSW|SA
+2024-11-04;Recreation Day;2024-11-04;false;TAS
+2024-11-05;Melbourne Cup Day;2024-11-05;true;VIC
+2024-12-24;Christmas Eve;2024-12-24;false;NT|QLD|SA
 2024-12-25;Christmas Day;2024-12-25;true;
 2024-12-26;Boxing Day;2024-12-26;true;
+2024-12-31;New Year's Eve;2024-12-31;false;NT|SA
 2025-01-01;New Year's Day;2025-01-01;true;
 2025-01-26;Australia Day;2025-01-27;true;
+2025-02-10;Royal Hobart Regatta;2025-02-10;false;TAS
+2025-03-03;Labour Day;2025-03-03;true;WA
+2025-03-10;Adelaide Cup Day;2025-03-10;true;SA
+2025-03-10;Canberra Day;2025-03-10;true;ACT
+2025-03-10;Eight Hours Day;2025-03-10;true;TAS
+2025-03-10;Labour Day;2025-03-10;true;VIC
 2025-04-18;Good Friday;2025-04-18;true;
 2025-04-19;Easter Saturday;2025-04-19;false;
+2025-04-19;Easter Saturday;2025-04-19;true;ACT|NSW|NT|QLD|SA|VIC
+2025-04-20;Easter Sunday;2025-04-20;true;ACT|NSW|NT|QLD|SA|VIC|WA
 2025-04-21;Easter Monday;2025-04-21;true;
 2025-04-25;Anzac Day;2025-04-25;true;
+2025-05-05;Labour Day;2025-05-05;true;QLD
+2025-05-05;May Day;2025-05-05;true;NT
+2025-06-02;Reconciliation Day;2025-06-02;true;ACT
+2025-06-02;Western Australia Day;2025-06-02;true;WA
 2025-06-09;King's Birthday;2025-06-09;false;
+2025-06-09;King's Birthday;2025-06-09;true;ACT|NSW|NT|SA|TAS|VIC
+2025-08-04;Picnic Day;2025-08-04;true;NT
+2025-09-26;Friday before the AFL Grand Final;2025-09-26;true;VIC
+2025-09-29;King's Birthday;2025-09-29;true;WA
+2025-10-06;King's Birthday;2025-10-06;true;QLD
+2025-10-06;Labour Day;2025-10-06;true;ACT|NSW|SA
+2025-11-03;Recreation Day;2025-11-03;false;TAS
+2025-11-04;Melbourne Cup Day;2025-11-04;true;VIC
+2025-12-24;Christmas Eve;2025-12-24;false;NT|QLD|SA
 2025-12-25;Christmas Day;2025-12-25;true;
 2025-12-26;Boxing Day;2025-12-26;true;
+2025-12-31;New Year's Eve;2025-12-31;false;NT|SA
 2026-01-01;New Year's Day;2026-01-01;true;
 2026-01-26;Australia Day;2026-01-26;true;
+2026-02-09;Royal Hobart Regatta;2026-02-09;false;TAS
+2026-03-02;Labour Day;2026-03-02;true;WA
+2026-03-09;Adelaide Cup Day;2026-03-09;true;SA
+2026-03-09;Canberra Day;2026-03-09;true;ACT
+2026-03-09;Eight Hours Day;2026-03-09;true;TAS
+2026-03-09;Labour Day;2026-03-09;true;VIC
 2026-04-03;Good Friday;2026-04-03;true;
 2026-04-04;Easter Saturday;2026-04-04;false;
+2026-04-04;Easter Saturday;2026-04-04;true;ACT|NSW|NT|QLD|SA|VIC
+2026-04-05;Easter Sunday;2026-04-05;true;ACT|NSW|NT|QLD|SA|VIC|WA
 2026-04-06;Easter Monday;2026-04-06;true;
 2026-04-25;Anzac Day;2026-04-25;true;
+2026-04-27;Additional public holiday for Anzac Day;2026-04-27;true;ACT|NSW|WA
+2026-05-04;Labour Day;2026-05-04;true;QLD
+2026-05-04;May Day;2026-05-04;true;NT
+2026-06-01;Reconciliation Day;2026-06-01;true;ACT
+2026-06-01;Western Australia Day;2026-06-01;true;WA
 2026-06-08;King's Birthday;2026-06-08;false;
+2026-06-08;King's Birthday;2026-06-08;true;ACT|NSW|NT|SA|TAS|VIC
+2026-08-03;Picnic Day;2026-08-03;true;NT
+2026-09-25;Friday before the AFL Grand Final;2026-09-25;true;VIC
+2026-09-28;King's Birthday;2026-09-28;true;WA
+2026-10-05;King's Birthday;2026-10-05;true;QLD
+2026-10-05;Labour Day;2026-10-05;true;ACT|NSW|SA
+2026-11-02;Recreation Day;2026-11-02;false;TAS
+2026-11-03;Melbourne Cup Day;2026-11-03;true;VIC
+2026-12-24;Christmas Eve;2026-12-24;false;NT|QLD|SA
 2026-12-25;Christmas Day;2026-12-25;true;
-2026-12-26;Boxing Day;2026-12-28;true;
+2026-12-26;Boxing Day;2026-12-26;true;
+2026-12-26;Boxing Day;2026-12-28;true;TAS
+2026-12-28;Additional public holiday for Boxing Day;2026-12-28;true;
+2026-12-31;New Year's Eve;2026-12-31;false;NT|SA

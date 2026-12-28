@@ -1384,6 +1384,7 @@ dependencies = [
  "calendarium",
  "chrono",
  "clap",
+ "serde_json",
 ]
 
 [[package]]

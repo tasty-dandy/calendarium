@@ -1,0 +1,12 @@
+# source: https://www.legis.md/cautare/getResults?doc_id=151096&lang=ro (Labour Code, article 111)
+# source: https://social.gov.md/comunicare/comunicate/1-iunie-2026-ziua-internationala-a-copilului-este-zi-de-sarbatoare-nelucratoare/ (labour ministry: 1 June added by law 170/2023)
+# read: search
+# note: derived from the law. Its text was seen in parts only; 9 May comes from the working time order of 2019 (ism.gov.md). The total of 2026 matches the 13 days, 3 of them on a weekend, given by the ministry (particip.gov.md).
+# note: 1 June: law voted on 22 June 2023, so the first one is 2024. Before, days off by government decision for the public sector only.
+# note: the feast day of each town (hram) is also a holiday by law, not in the data.
+# note: a bill of December 2026 would give the next working day for a holiday on a weekend from 1 January 2028: not adopted as far as found, not in the data.
+2023: 01-01 01-07 01-08 03-08 04-16 04-17 04-24 05-01 05-09 08-27 08-31 12-25
+2024: 01-01 01-07 01-08 03-08 05-01 05-05 05-06 05-09 05-13 06-01 08-27 08-31 12-25
+2025: 01-01 01-07 01-08 03-08 04-20 04-21 04-28 05-01 05-09 06-01 08-27 08-31 12-25
+2026: 01-01 01-07 01-08 03-08 04-12 04-13 04-20 05-01 05-09 06-01 08-27 08-31 12-25
+2027: 01-01 01-07 01-08 03-08 05-01 05-02 05-03 05-09 05-10 06-01 08-27 08-31 12-25

@@ -3,13 +3,20 @@
   "Country": "Malaysia",
   "Culture": "ms-MY",
   "Calendar": "Gregorian",
+  "Url": "https://www.kabinet.gov.my/hari-kelepasan-am/",
   "Regions": [],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": [
         "holiday in most but not all states"
       ]
@@ -19,8 +26,15 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
       "Tags": []
     },
     {
@@ -28,8 +42,15 @@
       "RuleDate": "1-2",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year 2nd Day" },
+        { "Language": "French", "Name": "Nouvel An lunaire (2e jour)" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar (2.º día)" },
+        { "Language": "German", "Name": "Mondneujahr (2. Tag)" },
+        { "Language": "Italian", "Name": "Capodanno lunare (2º giorno)" }
+      ],
       "Tags": []
     },
     {
@@ -37,8 +58,15 @@
       "RuleDate": "10-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Aidilfitri" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -46,10 +74,17 @@
     {
       "Name": "Hari Raya Aidilfitri 2nd Day",
       "RuleDate": "10-2",
-      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "RuleObserved": "? (SUNDAY | MONDAY) : + 1",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Aidilfitri 2nd Day" },
+        { "Language": "French", "Name": "Aïd al-Fitr (2e jour)" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr (2.º día)" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens (2. Tag)" },
+        { "Language": "Italian", "Name": "Eid al-Fitr (2º giorno)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -59,7 +94,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -67,26 +108,118 @@
       "RuleDate": "4-15",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Chinese",
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Wesak Day" },
+        { "Language": "French", "Name": "Vesak, naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Vesak, nacimiento de Buda" },
+        { "Language": "German", "Name": "Vesakh, Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Vesak, nascita di Buddha" }
+      ],
+      "Tags": [],
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Wesak Day",
+      "RuleDate": "4-15",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Optional": true,
+      "Calendar": "Chinese",
+      "Translations": [
+        { "Language": "English", "Name": "Wesak Day" },
+        { "Language": "French", "Name": "Vesak, naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Vesak, nacimiento de Buda" },
+        { "Language": "German", "Name": "Vesakh, Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Vesak, nascita di Buddha" }
+      ],
+      "Tags": [
+        "substitute day moved past another public holiday"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Wesak Day",
+      "RuleDate": "4-15",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Calendar": "Chinese",
+      "Translations": [
+        { "Language": "English", "Name": "Wesak Day" },
+        { "Language": "French", "Name": "Vesak, naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Vesak, nacimiento de Buda" },
+        { "Language": "German", "Name": "Vesakh, Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Vesak, nascita di Buddha" }
+      ],
+      "Tags": [],
+      "YearStart": 2027
     },
     {
       "Name": "Agong's Birthday",
       "RuleDate": "(6-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Agong's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du roi de Malaisie" },
+        { "Language": "Spanish", "Name": "Cumpleaños del rey de Malasia" },
+        { "Language": "German", "Name": "Geburtstag des Königs von Malaysia" },
+        { "Language": "Italian", "Name": "Compleanno del re della Malaysia" }
+      ],
       "Tags": [
         "first Monday of June"
-      ]
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Agong's Birthday",
+      "RuleDate": "6-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Agong's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du roi de Malaisie" },
+        { "Language": "Spanish", "Name": "Cumpleaños del rey de Malasia" },
+        { "Language": "German", "Name": "Geburtstag des Königs von Malaysia" },
+        { "Language": "Italian", "Name": "Compleanno del re della Malaysia" }
+      ],
+      "Tags": [
+        "celebrated on 8 June in 2020"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Agong's Birthday",
+      "RuleDate": "(6-1) >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Agong's Birthday" },
+        { "Language": "French", "Name": "Anniversaire du roi de Malaisie" },
+        { "Language": "Spanish", "Name": "Cumpleaños del rey de Malasia" },
+        { "Language": "German", "Name": "Geburtstag des Königs von Malaysia" },
+        { "Language": "Italian", "Name": "Compleanno del re della Malaysia" }
+      ],
+      "Tags": [
+        "first Monday of June"
+      ],
+      "YearStart": 2021
     },
     {
       "Name": "Hari Raya Haji",
       "RuleDate": "12-10",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Haji" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -96,18 +229,72 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Awal Muharram" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
-      ]
+      ],
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Awal Muharram",
+      "RuleDate": "1-1",
+      "RuleObserved": "? SUNDAY : + 2",
+      "Free": true,
+      "Optional": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Awal Muharram" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day",
+        "substitute day moved past another public holiday"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Awal Muharram",
+      "RuleDate": "1-1",
+      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Calendar": "Hijri",
+      "Translations": [
+        { "Language": "English", "Name": "Awal Muharram" },
+        { "Language": "French", "Name": "Nouvel An musulman" },
+        { "Language": "Spanish", "Name": "Año Nuevo islámico" },
+        { "Language": "German", "Name": "Islamisches Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno islamico" }
+      ],
+      "Tags": [
+        "tabular Islamic calendar; may differ by one day"
+      ],
+      "YearStart": 2028
     },
     {
       "Name": "Merdeka Day",
       "RuleDate": "8-31",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Merdeka Day" },
+        { "Language": "French", "Name": "Fête de l'indépendance" },
+        { "Language": "Spanish", "Name": "Día de la Independencia" },
+        { "Language": "German", "Name": "Unabhängigkeitstag" },
+        { "Language": "Italian", "Name": "Festa dell'indipendenza" }
+      ],
       "Tags": []
     },
     {
@@ -115,7 +302,13 @@
       "RuleDate": "9-16",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Malaysia Day" },
+        { "Language": "French", "Name": "Jour de la Malaisie" },
+        { "Language": "Spanish", "Name": "Día de Malasia" },
+        { "Language": "German", "Name": "Malaysia-Tag" },
+        { "Language": "Italian", "Name": "Giorno della Malaysia" }
+      ],
       "Tags": []
     },
     {
@@ -123,8 +316,15 @@
       "RuleDate": "3-12",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
+      "Optional": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Prophet Muhammad's Birthday" },
+        { "Language": "French", "Name": "Naissance du Prophète (Mawlid)" },
+        { "Language": "Spanish", "Name": "Nacimiento del Profeta (Mawlid)" },
+        { "Language": "German", "Name": "Geburtstag des Propheten (Mawlid)" },
+        { "Language": "Italian", "Name": "Nascita del Profeta (Mawlid)" }
+      ],
       "Tags": [
         "tabular Islamic calendar; may differ by one day"
       ]
@@ -134,7 +334,14 @@
       "RuleDate": "[DEEPAVALI]",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Deepavali" },
+        { "Language": "French", "Name": "Divali" },
+        { "Language": "Spanish", "Name": "Diwali" },
+        { "Language": "German", "Name": "Diwali" },
+        { "Language": "Italian", "Name": "Diwali" }
+      ],
       "Tags": [
         "gazetted dates; not a holiday in Sarawak; table through 2027"
       ],
@@ -146,7 +353,14 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     }
   ]

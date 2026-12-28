@@ -1,0 +1,19 @@
+# source: https://www.argentina.gob.ar/feriados (government calendar, its data files for 2025 and 2026)
+# source: https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto (law 27.399 on public holidays; tourist days by decrees 717/2019, 947/2020, 789/2021, 764/2022, 106/2023, 1027/2024 and resolution 164/2025)
+# read: direct, except search for the World Cup holiday of 20 December 2022 (DNU 842/2022)
+# optional: https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion "En los días no laborables, el trabajo será optativo para el empleador, salvo en bancos, seguros y actividades afines"
+# note: 2025 and 2026 come from the published calendar; 2020 to 2024 are derived from the law and the yearly decrees.
+# note: tourist bridges were full holidays up to 2024 and are optional non-working days since 2025.
+# note: decree 614/2025 lets the authority move a movable holiday that falls on a weekend, case by case (done for 12 October 2025, not for 17 August 2025). Later cases are not known.
+# note: 2027 is left out, its tourist days were not found published. Provincial holidays and the Jewish, Muslim and Armenian days are not listed.
+# note: 9 November 2026 (visit of Pope Leo XIV) and the regional days of 10 and 11 November: decree 1103/2026.
+2020: 01-01 02-24 02-25 03-23 03-24 03-31 04-09? 04-10 05-01 05-25 06-15 06-20 07-09 07-10 08-17 10-12 11-23 12-07 12-08 12-25
+2021: 01-01 02-15 02-16 03-24 04-01? 04-02 05-01 05-24 05-25 06-20 06-21 07-09 08-16 10-08 10-11 11-20 11-22 12-08 12-25
+2022: 01-01 02-28 03-01 03-24 04-02 04-14? 04-15 05-01 05-18 05-25 06-17 06-20 07-09 08-15 09-02 10-07 10-10 11-20 11-21 12-08 12-09 12-20 12-25
+2023: 01-01 02-20 02-21 03-24 04-02 04-06? 04-07 05-01 05-25 05-26 06-17 06-19 06-20 07-09 08-21 10-13 10-16 11-20 12-08 12-25
+2024: 01-01 02-12 02-13 03-24 03-28? 03-29 04-01 04-02 05-01 05-25 06-17 06-20 06-21 07-09 08-17 10-11 10-12 11-18 12-08 12-25
+2025: 01-01 03-03 03-04 03-24 04-02 04-17? 04-18 05-01 05-02? 05-25 06-16 06-20 07-09 08-15? 08-17 10-10 11-21? 11-24 12-08 12-25
+2026: 01-01 02-16 02-17 03-23? 03-24 04-02 04-03 05-01 05-25 06-15 06-20 07-09 07-10? 08-17 10-12 11-09 11-23 12-07? 12-08 12-25
+2026 [B]: 01-01 02-16 02-17 03-23? 03-24 04-02 04-03 05-01 05-25 06-15 06-20 07-09 07-10? 08-17 10-12 11-09 11-11 11-23 12-07? 12-08 12-25
+2026 [C]: 01-01 02-16 02-17 03-23? 03-24 04-02 04-03 05-01 05-25 06-15 06-20 07-09 07-10? 08-17 10-12 11-09 11-10 11-23 12-07? 12-08 12-25
+2026 [X]: 01-01 02-16 02-17 03-23? 03-24 04-02 04-03 05-01 05-25 06-15 06-20 07-09 07-10? 08-17 10-12 11-09 11-10 11-23 12-07? 12-08 12-25

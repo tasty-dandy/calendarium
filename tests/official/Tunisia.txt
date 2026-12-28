@@ -1,0 +1,15 @@
+# source: https://guide.tia.gov.tn/fr/tunisian_labor_law (table of paid public holidays, Tunisia Investment Authority)
+# source: https://www.carthage.tn/sites/default/files/public/%D8%A3%D9%85%D8%B1%20%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%20%D8%B9%D8%AF%D8%AF%20221%20%D9%84%D8%B3%D9%86%D8%A9%202021.pdf (Official Journal 113 of 7 December 2021, page with the start of Presidential Decree 2021-223)
+# source: http://fr.tunisie.gov.tn/7-foire-aux-questions.htm (previous list, decree 2011-317, government portal)
+# read: search
+# optional: https://www.carthage.tn/sites/default/files/public/%D8%A3%D9%85%D8%B1%20%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%20%D8%B9%D8%AF%D8%AF%20221%20%D9%84%D8%B3%D9%86%D8%A9%202021.pdf "تضبط أيام الأعياد التي تخول عطلة لأعوان الدولة والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية" (three days of Eid al-Fitr for State staff only)
+# note: all years are derived from the lists. 17 December replaced 14 January by the decree of 7 December 2021, so 2021 has both.
+# note: the table presents every day as a paid public holiday, so they are not marked optional. Non-official sites say that article 445 of the Labour Code imposes only 20 March, 1 May, 25 July, 17 December and one day for each Eid on private employers; no official text of that article was found.
+# note: the English page of the same guide still shows 14 January; the French page and the newer legal framework page show 17 December.
+# note: the second Eid days of 2020 and 2021 are assumed; the third day of Eid al-Fitr is counted from 2022. Islamic dates come from the legal Hijri days and may differ by one day.
+2020: 01-01 01-14 03-20 04-09 05-01 ~05-24 ~05-25 07-25 ~07-31 ~08-01 08-13 ~08-20 10-15 ~10-29
+2021: 01-01 01-14 03-20 04-09 05-01 ~05-13 ~05-14 ~07-20 ~07-21 07-25 ~08-10 08-13 10-15 ~10-18 12-17
+2022: 01-01 03-20 04-09 05-01 ~05-02 ~05-03 ~05-04? ~07-09 ~07-10 07-25 ~07-30 08-13 ~10-08 10-15 12-17
+2025: 01-01 03-20 ~03-30 ~03-31 ~04-01? 04-09 05-01 ~06-06 ~06-07 ~06-26 07-25 08-13 ~09-04 10-15 12-17
+2026: 01-01 03-20 ~03-21 ~03-22? 04-09 05-01 ~05-27 ~05-28 ~06-17 07-25 08-13 ~08-25 10-15 12-17
+2027: 01-01 ~03-10 ~03-11 ~03-12? 03-20 04-09 05-01 ~05-16 ~05-17 ~06-06 07-25 08-13 ~08-15 10-15 12-17

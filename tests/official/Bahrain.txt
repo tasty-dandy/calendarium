@@ -1,0 +1,10 @@
+# source: https://www.lloc.gov.bh/Legislation/HTM/A0573 (Decree 5 of 1973 on official holidays, Legislation and Legal Opinion Commission)
+# source: https://www.lloc.gov.bh/Legislation/HTM/D4002 (Decree 40 of 2002)
+# source: https://www.lloc.gov.bh/Legislation/HTM/D5426 (Decree 54 of 2026, adds 1 June)
+# read: direct
+# note: all years are derived from the decrees. 1 June was added by a decree of October 2026, hence first in 2027.
+# note: Arafat Day is not in the decree but is in the yearly circulars; kept as a day off.
+# note: the decree extends a holiday that meets a Friday; the circulars do the same for a Saturday. This is applied to the fixed days only, not to the Islamic days. Islamic dates come from the legal Hijri days and may differ by one day.
+2025: 01-01 ~03-30 ~03-31 ~04-01 05-01 ~06-05 ~06-06 ~06-07 ~06-08 ~06-26 ~07-04 ~07-05 ~09-04 12-16 12-17
+2026: 01-01 ~03-20 ~03-21 ~03-22 05-03 ~05-26 ~05-27 ~05-28 ~05-29 ~06-17 ~06-25 ~06-26 ~08-26 12-16 12-17
+2027: 01-03 ~03-10 ~03-11 ~03-12 05-02 06-01 ~05-15 ~05-16 ~05-17 ~05-18 ~06-06 ~06-14 ~06-15 ~08-15 12-16 12-19

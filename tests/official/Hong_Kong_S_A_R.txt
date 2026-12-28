@@ -1,0 +1,14 @@
+# source: https://www.labour.gov.hk/eng/news/latest_holidays2026.htm (Labour Department, statutory holidays; same page for each year 2020-2027)
+# source: https://www.gov.hk/en/about/abouthk/holiday/2026.htm (general holidays; same page for 2023, 2024, 2025 and 2027)
+# read: direct
+# optional: https://www.labour.gov.hk/eng/public/wcp/ConciseGuide/04.pdf "An employee, irrespective of his length of service, is entitled to the following statutory holidays" (a general holiday outside that list binds no employer; list grows: Buddha's Birthday 2022, first weekday after Christmas 2024, Easter Monday 2026, Good Friday 2028, the day following Good Friday 2030)
+# note: 2023 to 2027 are the published lists (general holidays and statutory holidays). For 2021 and 2022 the statutory list is the published one and the other general holidays (Easter, day after Christmas, Buddha's Birthday 2021) are derived from the rules. The next changes, 2028 and 2030, are not published and not listed.
+# note: the employer may give the Chinese Winter Solstice instead of Christmas Day; one of the two is due, so Christmas Day is mandatory.
+# note: a statutory holiday that falls on a Sunday is listed on the day of its general holiday substitute, which is also the day due when Sunday is the rest day.
+2021: 01-01 02-12 02-13 02-15 04-02? 04-03? 04-05? 04-06 05-01 05-19? 06-14 07-01 09-22 10-01 10-14 12-25 12-27?
+2022: 01-01 02-01 02-02 02-03 04-05 04-15? 04-16? 04-18? 05-02 05-09 06-03 07-01 09-12 10-01 10-04 12-26? 12-27
+2023: 01-02 01-23 01-24 01-25 04-05 04-07? 04-08? 04-10? 05-01 05-26 06-22 07-01 09-30 10-02 10-23 12-25 12-26?
+2024: 01-01 02-10 02-12 02-13 03-29? 03-30? 04-01? 04-04 05-01 05-15 06-10 07-01 09-18 10-01 10-11 12-25 12-26
+2025: 01-01 01-29 01-30 01-31 04-04 04-18? 04-19? 04-21? 05-01 05-05 05-31 07-01 10-01 10-07 10-29 12-25 12-26
+2026: 01-01 02-17 02-18 02-19 04-03? 04-04? 04-06 04-07 05-01 05-25 06-19 07-01 09-26 10-01 10-19 12-25 12-26
+2027: 01-01 02-06 02-08 02-09 03-26? 03-27? 03-29 04-05 05-01 05-13 06-09 07-01 09-16 10-01 10-08 12-25 12-27

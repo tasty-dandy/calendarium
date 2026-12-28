@@ -11,7 +11,13 @@
       "RuleDate": "1-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -20,7 +26,13 @@
       "RuleObserved": "? SUNDAY : + 2",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year" },
+        { "Language": "French", "Name": "Nouvel An lunaire" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar" },
+        { "Language": "German", "Name": "Mondneujahr" },
+        { "Language": "Italian", "Name": "Capodanno lunare" }
+      ],
       "Tags": []
     },
     {
@@ -29,14 +41,26 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Chinese New Year 2nd Day" },
+        { "Language": "French", "Name": "Nouvel An lunaire (2e jour)" },
+        { "Language": "Spanish", "Name": "Año Nuevo lunar (2.º día)" },
+        { "Language": "German", "Name": "Mondneujahr (2. Tag)" },
+        { "Language": "Italian", "Name": "Capodanno lunare (2º giorno)" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
@@ -45,7 +69,13 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Puasa" },
+        { "Language": "French", "Name": "Aïd al-Fitr" },
+        { "Language": "Spanish", "Name": "Eid al-Fitr" },
+        { "Language": "German", "Name": "Fest des Fastenbrechens" },
+        { "Language": "Italian", "Name": "Eid al-Fitr" }
+      ],
       "Tags": [
         "gazetted",
         "tabular Islamic calendar; may differ by one day"
@@ -56,7 +86,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -65,7 +101,13 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Chinese",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Vesak Day" },
+        { "Language": "French", "Name": "Vesak, naissance de Bouddha" },
+        { "Language": "Spanish", "Name": "Vesak, nacimiento de Buda" },
+        { "Language": "German", "Name": "Vesakh, Buddhas Geburtstag" },
+        { "Language": "Italian", "Name": "Vesak, nascita di Buddha" }
+      ],
       "Tags": []
     },
     {
@@ -74,7 +116,13 @@
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
       "Calendar": "Hijri",
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Hari Raya Haji" },
+        { "Language": "French", "Name": "Aïd al-Adha" },
+        { "Language": "Spanish", "Name": "Eid al-Adha" },
+        { "Language": "German", "Name": "Opferfest" },
+        { "Language": "Italian", "Name": "Eid al-Adha" }
+      ],
       "Tags": [
         "gazetted",
         "tabular Islamic calendar; may differ by one day"
@@ -85,7 +133,13 @@
       "RuleDate": "8-9",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "National Day" },
+        { "Language": "French", "Name": "Fête nationale" },
+        { "Language": "Spanish", "Name": "Fiesta Nacional" },
+        { "Language": "German", "Name": "Nationalfeiertag" },
+        { "Language": "Italian", "Name": "Festa nazionale" }
+      ],
       "Tags": []
     },
     {
@@ -93,7 +147,13 @@
       "RuleDate": "[DEEPAVALI]",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Deepavali" },
+        { "Language": "French", "Name": "Divali" },
+        { "Language": "Spanish", "Name": "Diwali" },
+        { "Language": "German", "Name": "Diwali" },
+        { "Language": "Italian", "Name": "Diwali" }
+      ],
       "Tags": [
         "gazetted dates; table encoded through 2027"
       ],
@@ -105,8 +165,65 @@
       "RuleDate": "12-25",
       "RuleObserved": "? SUNDAY : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
+    },
+    {
+      "Name": "Polling Day",
+      "RuleDate": "7-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Polling Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Polling Day",
+      "RuleDate": "9-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Polling Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Polling Day",
+      "RuleDate": "5-3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Polling Day" },
+        { "Language": "French", "Name": "Jour des élections" },
+        { "Language": "Spanish", "Name": "Día de las elecciones" },
+        { "Language": "German", "Name": "Wahltag" },
+        { "Language": "Italian", "Name": "Giorno delle elezioni" }
+      ],
+      "Tags": [
+        "election day"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
     }
   ]
 }

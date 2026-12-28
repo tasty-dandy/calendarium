@@ -8,9 +8,12 @@ date;name;observed;free;regions
 2024-04-01;Easter Monday;2024-04-01;true;
 2024-04-10;Eid al-Fitr;2024-04-10;true;
 2024-05-01;Labour Day;2024-05-01;true;
+2024-05-10;National Tree Growing Day;2024-05-10;true;
 2024-06-01;Madaraka Day;2024-06-01;true;
+2024-06-17;Eid al-Adha;2024-06-17;true;
 2024-10-10;Mazingira Day;2024-10-10;true;
 2024-10-20;Mashujaa Day;2024-10-21;true;
+2024-11-01;Inauguration of the Deputy President;2024-11-01;true;
 2024-12-12;Jamhuri Day;2024-12-12;true;
 2024-12-25;Christmas Day;2024-12-25;true;
 2024-12-26;Boxing Day;2024-12-26;true;
@@ -20,7 +23,9 @@ date;name;observed;free;regions
 2025-04-21;Easter Monday;2025-04-21;true;
 2025-05-01;Labour Day;2025-05-01;true;
 2025-06-01;Madaraka Day;2025-06-02;true;
+2025-06-07;Eid al-Adha;2025-06-07;true;
 2025-10-10;Mazingira Day;2025-10-10;true;
+2025-10-17;Public holiday in honour of Raila Odinga;2025-10-17;true;
 2025-10-20;Mashujaa Day;2025-10-20;true;
 2025-12-12;Jamhuri Day;2025-12-12;true;
 2025-12-25;Christmas Day;2025-12-25;true;
@@ -30,6 +35,7 @@ date;name;observed;free;regions
 2026-04-03;Good Friday;2026-04-03;true;
 2026-04-06;Easter Monday;2026-04-06;true;
 2026-05-01;Labour Day;2026-05-01;true;
+2026-05-27;Eid al-Adha;2026-05-27;true;
 2026-06-01;Madaraka Day;2026-06-01;true;
 2026-10-10;Mazingira Day;2026-10-10;true;
 2026-10-20;Mashujaa Day;2026-10-20;true;

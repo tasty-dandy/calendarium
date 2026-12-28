@@ -3,29 +3,1658 @@
   "Country": "Canada",
   "Culture": "en-CA",
   "Calendar": "Gregorian",
-  "Url": "https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html",
-  "Regions": [],
+  "Url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+  "Regions": [
+    {
+      "Key": "AB",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Family Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Family Day" },
+            { "Language": "French", "Name": "Jour de la famille" },
+            { "Language": "Spanish", "Name": "Día de la Familia" },
+            { "Language": "German", "Name": "Familientag" },
+            { "Language": "Italian", "Name": "Giornata della famiglia" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": [
+            "employers may choose to give it"
+          ]
+        },
+        {
+          "Name": "Heritage Day",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Heritage Day" },
+            { "Language": "French", "Name": "Jour du patrimoine" },
+            { "Language": "Spanish", "Name": "Día del Patrimonio" },
+            { "Language": "German", "Name": "Tag des Kulturerbes" },
+            { "Language": "Italian", "Name": "Giornata del patrimonio" }
+          ],
+          "Tags": [
+            "employers may choose to give it"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "employers may choose to give it"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "employers may choose to give it"
+          ],
+          "YearStart": 2021
+        }
+      ]
+    },
+    {
+      "Key": "BC",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [],
+          "YearStart": 2023
+        },
+        {
+          "Name": "Family Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Family Day" },
+            { "Language": "French", "Name": "Jour de la famille" },
+            { "Language": "Spanish", "Name": "Día de la Familia" },
+            { "Language": "German", "Name": "Familientag" },
+            { "Language": "Italian", "Name": "Giornata della famiglia" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        },
+        {
+          "Name": "British Columbia Day",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "British Columbia Day" },
+            { "Language": "French", "Name": "Fête de la Colombie-Britannique" },
+            { "Language": "Spanish", "Name": "Día de Columbia Británica" },
+            { "Language": "German", "Name": "Tag von British Columbia" },
+            { "Language": "Italian", "Name": "Festa della Columbia Britannica" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "MB",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [],
+          "YearStart": 2024
+        },
+        {
+          "Name": "Louis Riel Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Louis Riel Day" },
+            { "Language": "French", "Name": "Journée Louis Riel" },
+            { "Language": "Spanish", "Name": "Día de Louis Riel" },
+            { "Language": "German", "Name": "Louis-Riel-Tag" },
+            { "Language": "Italian", "Name": "Giorno di Louis Riel" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NB",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Victoria Day",
+          "RuleDate": "(5-24) << MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Victoria Day" },
+            { "Language": "French", "Name": "Fête de la Reine" },
+            { "Language": "Spanish", "Name": "Día de Victoria" },
+            { "Language": "German", "Name": "Victoria-Tag" },
+            { "Language": "Italian", "Name": "Giorno di Vittoria" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Thanksgiving",
+          "RuleDate": "(10-8) >> MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Thanksgiving" },
+            { "Language": "French", "Name": "Action de grâces" },
+            { "Language": "Spanish", "Name": "Acción de Gracias" },
+            { "Language": "German", "Name": "Erntedankfest" },
+            { "Language": "Italian", "Name": "Festa del Ringraziamento" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Family Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Family Day" },
+            { "Language": "French", "Name": "Jour de la famille" },
+            { "Language": "Spanish", "Name": "Día de la Familia" },
+            { "Language": "German", "Name": "Familientag" },
+            { "Language": "Italian", "Name": "Giornata della famiglia" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        },
+        {
+          "Name": "New Brunswick Day",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Brunswick Day" },
+            { "Language": "French", "Name": "Fête du Nouveau-Brunswick" },
+            { "Language": "Spanish", "Name": "Día de Nuevo Brunswick" },
+            { "Language": "German", "Name": "Tag von New Brunswick" },
+            { "Language": "Italian", "Name": "Festa del Nuovo Brunswick" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NL",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Victoria Day",
+          "RuleDate": "(5-24) << MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Victoria Day" },
+            { "Language": "French", "Name": "Fête de la Reine" },
+            { "Language": "Spanish", "Name": "Día de Victoria" },
+            { "Language": "German", "Name": "Victoria-Tag" },
+            { "Language": "Italian", "Name": "Giorno di Vittoria" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Thanksgiving",
+          "RuleDate": "(10-8) >> MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Thanksgiving" },
+            { "Language": "French", "Name": "Action de grâces" },
+            { "Language": "Spanish", "Name": "Acción de Gracias" },
+            { "Language": "German", "Name": "Erntedankfest" },
+            { "Language": "Italian", "Name": "Festa del Ringraziamento" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NS",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Victoria Day",
+          "RuleDate": "(5-24) << MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Victoria Day" },
+            { "Language": "French", "Name": "Fête de la Reine" },
+            { "Language": "Spanish", "Name": "Día de Victoria" },
+            { "Language": "German", "Name": "Victoria-Tag" },
+            { "Language": "Italian", "Name": "Giorno di Vittoria" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Thanksgiving",
+          "RuleDate": "(10-8) >> MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Thanksgiving" },
+            { "Language": "French", "Name": "Action de grâces" },
+            { "Language": "Spanish", "Name": "Acción de Gracias" },
+            { "Language": "German", "Name": "Erntedankfest" },
+            { "Language": "Italian", "Name": "Festa del Ringraziamento" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Heritage Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Heritage Day" },
+            { "Language": "French", "Name": "Jour du patrimoine" },
+            { "Language": "Spanish", "Name": "Día del Patrimonio" },
+            { "Language": "German", "Name": "Tag des Kulturerbes" },
+            { "Language": "Italian", "Name": "Giornata del patrimonio" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NT",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [],
+          "YearStart": 2022
+        },
+        {
+          "Name": "National Indigenous Peoples Day",
+          "RuleDate": "6-21",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Indigenous Peoples Day" },
+            { "Language": "French", "Name": "Journée nationale des peuples autochtones" },
+            { "Language": "Spanish", "Name": "Día Nacional de los Pueblos Indígenas" },
+            { "Language": "German", "Name": "Nationaler Tag der indigenen Völker" },
+            { "Language": "Italian", "Name": "Giornata nazionale dei popoli indigeni" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "August Civic Holiday",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "August Civic Holiday" },
+            { "Language": "French", "Name": "Congé civique" },
+            { "Language": "Spanish", "Name": "Festivo cívico" },
+            { "Language": "German", "Name": "Bürgerfeiertag" },
+            { "Language": "Italian", "Name": "Festività civica" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NU",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [],
+          "YearStart": 2022
+        },
+        {
+          "Name": "Nunavut Day",
+          "RuleDate": "7-9",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Nunavut Day" },
+            { "Language": "French", "Name": "Fête du Nunavut" },
+            { "Language": "Spanish", "Name": "Día de Nunavut" },
+            { "Language": "German", "Name": "Nunavut-Tag" },
+            { "Language": "Italian", "Name": "Festa del Nunavut" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "August Civic Holiday",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "August Civic Holiday" },
+            { "Language": "French", "Name": "Congé civique" },
+            { "Language": "Spanish", "Name": "Festivo cívico" },
+            { "Language": "German", "Name": "Bürgerfeiertag" },
+            { "Language": "Italian", "Name": "Festività civica" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "ON",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Family Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Family Day" },
+            { "Language": "French", "Name": "Jour de la famille" },
+            { "Language": "Spanish", "Name": "Día de la Familia" },
+            { "Language": "German", "Name": "Familientag" },
+            { "Language": "Italian", "Name": "Giornata della famiglia" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "PE",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Victoria Day",
+          "RuleDate": "(5-24) << MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Victoria Day" },
+            { "Language": "French", "Name": "Fête de la Reine" },
+            { "Language": "Spanish", "Name": "Día de Victoria" },
+            { "Language": "German", "Name": "Victoria-Tag" },
+            { "Language": "Italian", "Name": "Giorno di Vittoria" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Thanksgiving",
+          "RuleDate": "(10-8) >> MONDAY",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Thanksgiving" },
+            { "Language": "French", "Name": "Action de grâces" },
+            { "Language": "Spanish", "Name": "Acción de Gracias" },
+            { "Language": "German", "Name": "Erntedankfest" },
+            { "Language": "Italian", "Name": "Festa del Ringraziamento" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [],
+          "YearStart": 2022
+        },
+        {
+          "Name": "Islander Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Islander Day" },
+            { "Language": "French", "Name": "Fête des insulaires" },
+            { "Language": "Spanish", "Name": "Día de los Isleños" },
+            { "Language": "German", "Name": "Tag der Inselbewohner" },
+            { "Language": "Italian", "Name": "Festa degli isolani" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "QC",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Holiday of Quebec",
+          "RuleDate": "6-24",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Holiday of Quebec" },
+            { "Language": "French", "Name": "Fête nationale du Québec" },
+            { "Language": "Spanish", "Name": "Fiesta Nacional de Quebec" },
+            { "Language": "German", "Name": "Nationalfeiertag von Québec" },
+            { "Language": "Italian", "Name": "Festa nazionale del Québec" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Good Friday",
+          "RuleDate": "([EASTER]) - 2",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Good Friday" },
+            { "Language": "French", "Name": "Vendredi saint" },
+            { "Language": "Spanish", "Name": "Viernes Santo" },
+            { "Language": "German", "Name": "Karfreitag" },
+            { "Language": "Italian", "Name": "Venerdì santo" }
+          ],
+          "Tags": [
+            "Good Friday or Easter Monday, at the employer's choice"
+          ]
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": [
+            "Good Friday or Easter Monday, at the employer's choice"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "SK",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "RuleObserved": "? SUNDAY : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "Family Day",
+          "RuleDate": "(2-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Family Day" },
+            { "Language": "French", "Name": "Jour de la famille" },
+            { "Language": "Spanish", "Name": "Día de la Familia" },
+            { "Language": "German", "Name": "Familientag" },
+            { "Language": "Italian", "Name": "Giornata della famiglia" }
+          ],
+          "Tags": [
+            "third Monday of February"
+          ]
+        },
+        {
+          "Name": "Saskatchewan Day",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Saskatchewan Day" },
+            { "Language": "French", "Name": "Fête de la Saskatchewan" },
+            { "Language": "Spanish", "Name": "Día de Saskatchewan" },
+            { "Language": "German", "Name": "Saskatchewan-Tag" },
+            { "Language": "Italian", "Name": "Festa del Saskatchewan" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "YT",
+      "Periods": [
+        {
+          "Name": "New Year's Day",
+          "RuleDate": "1-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "New Year's Day" },
+            { "Language": "French", "Name": "Jour de l'An" },
+            { "Language": "Spanish", "Name": "Año Nuevo" },
+            { "Language": "German", "Name": "Neujahr" },
+            { "Language": "Italian", "Name": "Capodanno" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Canada Day",
+          "RuleDate": "7-1",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Canada Day" },
+            { "Language": "French", "Name": "Fête du Canada" },
+            { "Language": "Spanish", "Name": "Día de Canadá" },
+            { "Language": "German", "Name": "Kanada-Tag" },
+            { "Language": "Italian", "Name": "Festa del Canada" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Christmas Day",
+          "RuleDate": "12-25",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Christmas Day" },
+            { "Language": "French", "Name": "Noël" },
+            { "Language": "Spanish", "Name": "Navidad" },
+            { "Language": "German", "Name": "Weihnachten" },
+            { "Language": "Italian", "Name": "Natale" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Remembrance Day",
+          "RuleDate": "11-11",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Remembrance Day" },
+            { "Language": "French", "Name": "Jour du souvenir" },
+            { "Language": "Spanish", "Name": "Día del Recuerdo" },
+            { "Language": "German", "Name": "Gedenktag" },
+            { "Language": "Italian", "Name": "Giorno del ricordo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Boxing Day",
+          "RuleDate": "12-26",
+          "Free": false,
+          "Translations": [
+            { "Language": "English", "Name": "Boxing Day" },
+            { "Language": "French", "Name": "Lendemain de Noël" },
+            { "Language": "Spanish", "Name": "Día de San Esteban" },
+            { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+            { "Language": "Italian", "Name": "Santo Stefano" }
+          ],
+          "Tags": [
+            "not a statutory holiday here"
+          ]
+        },
+        {
+          "Name": "National Day for Truth and Reconciliation",
+          "RuleDate": "9-30",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+            { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+            { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+            { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+            { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
+          ],
+          "Tags": [],
+          "YearStart": 2023
+        },
+        {
+          "Name": "National Indigenous Peoples Day",
+          "RuleDate": "6-21",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "National Indigenous Peoples Day" },
+            { "Language": "French", "Name": "Journée nationale des peuples autochtones" },
+            { "Language": "Spanish", "Name": "Día Nacional de los Pueblos Indígenas" },
+            { "Language": "German", "Name": "Nationaler Tag der indigenen Völker" },
+            { "Language": "Italian", "Name": "Giornata nazionale dei popoli indigeni" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Discovery Day",
+          "RuleDate": "(8-15) >> MONDAY",
+          "Free": true,
+          "Translations": [
+            { "Language": "English", "Name": "Discovery Day" },
+            { "Language": "French", "Name": "Jour de la découverte" },
+            { "Language": "Spanish", "Name": "Día del Descubrimiento" },
+            { "Language": "German", "Name": "Tag der Entdeckung" },
+            { "Language": "Italian", "Name": "Giorno della scoperta" }
+          ],
+          "Tags": [
+            "third Monday of August"
+          ]
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Monday",
       "RuleDate": "([EASTER]) + 1",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Easter Monday" },
+        { "Language": "French", "Name": "Lundi de Pâques" },
+        { "Language": "Spanish", "Name": "Lunes de Pascua" },
+        { "Language": "German", "Name": "Ostermontag" },
+        { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+      ],
       "Tags": [
         "federal public service only"
       ]
@@ -34,26 +1663,40 @@
       "Name": "Victoria Day",
       "RuleDate": "(5-24) << MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "Monday preceding 25 May; not NS/NL/PE/NB statutory"
-      ]
+      "Translations": [
+        { "Language": "English", "Name": "Victoria Day" },
+        { "Language": "French", "Name": "Fête de la Reine" },
+        { "Language": "Spanish", "Name": "Día de Victoria" },
+        { "Language": "German", "Name": "Victoria-Tag" },
+        { "Language": "Italian", "Name": "Giorno di Vittoria" }
+      ],
+      "Tags": []
     },
     {
       "Name": "Canada Day",
       "RuleDate": "7-1",
-      "RuleObserved": "? SUNDAY : >> MONDAY",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "moves to 2 July when 1 July is a Sunday"
-      ]
+      "Translations": [
+        { "Language": "English", "Name": "Canada Day" },
+        { "Language": "French", "Name": "Fête du Canada" },
+        { "Language": "Spanish", "Name": "Día de Canadá" },
+        { "Language": "German", "Name": "Kanada-Tag" },
+        { "Language": "Italian", "Name": "Festa del Canada" }
+      ],
+      "Tags": []
     },
     {
       "Name": "Civic Holiday",
       "RuleDate": "(8-1) >> MONDAY",
       "Free": false,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Civic Holiday" },
+        { "Language": "French", "Name": "Congé civique" },
+        { "Language": "Spanish", "Name": "Festivo cívico" },
+        { "Language": "German", "Name": "Bürgerfeiertag" },
+        { "Language": "Italian", "Name": "Festività civica" }
+      ],
       "Tags": [
         "first Monday of August; statutory only in some provinces"
       ]
@@ -62,7 +1705,13 @@
       "Name": "Labour Day",
       "RuleDate": "(9-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Labour Day" },
+        { "Language": "French", "Name": "Fête du Travail" },
+        { "Language": "Spanish", "Name": "Día del Trabajo" },
+        { "Language": "German", "Name": "Tag der Arbeit" },
+        { "Language": "Italian", "Name": "Festa del lavoro" }
+      ],
       "Tags": [
         "first Monday of September"
       ]
@@ -70,37 +1719,57 @@
     {
       "Name": "National Day for Truth and Reconciliation",
       "RuleDate": "9-30",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "federal holiday since 2021; adopted by several provinces"
+      "Translations": [
+        { "Language": "English", "Name": "National Day for Truth and Reconciliation" },
+        { "Language": "French", "Name": "Journée nationale de la vérité et de la réconciliation" },
+        { "Language": "Spanish", "Name": "Día Nacional de la Verdad y la Reconciliación" },
+        { "Language": "German", "Name": "Nationaler Tag für Wahrheit und Versöhnung" },
+        { "Language": "Italian", "Name": "Giornata nazionale per la verità e la riconciliazione" }
       ],
+      "Tags": [],
       "YearStart": 2021
     },
     {
       "Name": "Thanksgiving",
       "RuleDate": "(10-8) >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "second Monday of October; not statutory in Atlantic provinces"
-      ]
+      "Translations": [
+        { "Language": "English", "Name": "Thanksgiving" },
+        { "Language": "French", "Name": "Action de grâces" },
+        { "Language": "Spanish", "Name": "Acción de Gracias" },
+        { "Language": "German", "Name": "Erntedankfest" },
+        { "Language": "Italian", "Name": "Festa del Ringraziamento" }
+      ],
+      "Tags": []
     },
     {
       "Name": "Remembrance Day",
       "RuleDate": "11-11",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "federal; not statutory in ON and QC"
-      ]
+      "Translations": [
+        { "Language": "English", "Name": "Remembrance Day" },
+        { "Language": "French", "Name": "Jour du souvenir" },
+        { "Language": "Spanish", "Name": "Día del Recuerdo" },
+        { "Language": "German", "Name": "Gedenktag" },
+        { "Language": "Italian", "Name": "Giorno del ricordo" }
+      ],
+      "Tags": []
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -108,10 +1777,14 @@
       "RuleDate": "12-26",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": [
-        "federal and Ontario"
-      ]
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
+      "Tags": []
     }
   ]
 }

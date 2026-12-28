@@ -1,0 +1,14 @@
+# source: https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays (public holidays, official government portal, Cabinet Resolution 27 of 2024)
+# source: https://www.mohre.gov.ae/en/media-center/news/17/11/2025/54th-eid-al-etihad-1-and-2-december-2025-declared-as-official-holiday-for-the-private-sector (1 and 2 December 2025, seen through search)
+# source: https://www.mohre.gov.ae/en/media-center/news/13/11/2026/2-and-3-december-2026-declared-as-official-holiday-for-the-private-sector (2 and 3 December 2026, seen through search)
+# source: https://www.mohre.gov.ae/en/media-center/news/23/2/2026/eid-al-fitr-holiday-announced-for-private-sector (Eid al-Fitr 2026, seen through search)
+# read: direct
+# note: 30 Ramadan is a holiday only when the month has 30 days: yes in 2026, no in 2025. For 2027 it is assumed.
+# note: 2026: the Islamic New Year (Monday 15 June) and the Prophet's Birthday (Friday 28 August) were moved by the Cabinet; these two dates were only seen in press reports of the official announcements.
+# note: 2023 is left out: the Eid al-Fitr holiday began on 29 Ramadan and that month had 29 days, while the tabular calendar always counts 30.
+# note: before 2025 the lists are derived from the ministry announcements; 2027 is derived from the resolution. Islamic dates come from the legal Hijri days and may differ by one day.
+2022: 01-01 ~04-30 ~05-01 ~05-02 ~05-03 ~05-04 ~07-08 ~07-09 ~07-10 ~07-11 ~07-30 ~10-08 12-01 12-02 12-03
+2024: 01-01 ~04-08 ~04-09 ~04-10 ~04-11 ~04-12 ~06-15 ~06-16 ~06-17 ~06-18 ~07-07 ~09-15 12-02 12-03
+2025: 01-01 ~03-30 ~03-31 ~04-01 ~06-05 ~06-06 ~06-07 ~06-08 ~06-27 09-05 12-01 12-02
+2026: 01-01 ~03-19 ~03-20 ~03-21 ~03-22 ~05-26 ~05-27 ~05-28 ~05-29 06-15 08-28 12-02 12-03
+2027: 01-01 ~03-09 ~03-10 ~03-11 ~03-12 ~05-15 ~05-16 ~05-17 ~05-18 ~06-06 ~08-15 12-02 12-03

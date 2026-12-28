@@ -6,13 +6,20 @@
   "Country": "Russia",
   "Culture": "ru",
   "Calendar": "Gregorian",
+  "Url": "http://government.ru/docs/56309/",
   "Regions": [],
   "Periods": [
     {
       "Name": "Christmas",
       "RuleDate": "1-7",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Christmas" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -20,56 +27,135 @@
       "RuleDate": "3-8",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
+      "Tags": [],
+      "YearEnd": 2024
+    },
+    {
+      "Name": "International Women's Day",
+      "RuleDate": "3-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "International Women's Day",
+      "RuleDate": "3-8",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "International Women's Day" },
+        { "Language": "French", "Name": "Journée internationale des droits des femmes" },
+        { "Language": "Spanish", "Name": "Día Internacional de la Mujer" },
+        { "Language": "German", "Name": "Internationaler Frauentag" },
+        { "Language": "Italian", "Name": "Giornata internazionale della donna" }
+      ],
+      "Tags": [],
+      "YearStart": 2026
     },
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Holiday Week",
       "RuleDate": "1-2",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Holiday Week" },
+        { "Language": "French", "Name": "Congés du Nouvel An" },
+        { "Language": "Spanish", "Name": "Fiestas de Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrsferien" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Holiday Week",
       "RuleDate": "1-4",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Holiday Week" },
+        { "Language": "French", "Name": "Congés du Nouvel An" },
+        { "Language": "Spanish", "Name": "Fiestas de Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrsferien" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Holiday Week",
       "RuleDate": "1-5",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Holiday Week" },
+        { "Language": "French", "Name": "Congés du Nouvel An" },
+        { "Language": "Spanish", "Name": "Fiestas de Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrsferien" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Holiday Week",
       "RuleDate": "1-3",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Holiday Week" },
+        { "Language": "French", "Name": "Congés du Nouvel An" },
+        { "Language": "Spanish", "Name": "Fiestas de Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrsferien" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Holiday Week",
       "RuleDate": "1-8",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Holiday Week" },
+        { "Language": "French", "Name": "Congés du Nouvel An" },
+        { "Language": "Spanish", "Name": "Fiestas de Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrsferien" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "New Year's Holiday Week",
       "RuleDate": "1-6",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Holiday Week" },
+        { "Language": "French", "Name": "Congés du Nouvel An" },
+        { "Language": "Spanish", "Name": "Fiestas de Año Nuevo" },
+        { "Language": "German", "Name": "Neujahrsferien" },
+        { "Language": "Italian", "Name": "Festività di Capodanno" }
+      ],
       "Tags": []
     },
     {
@@ -77,7 +163,13 @@
       "RuleDate": "5-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Spring and Labor Day" },
+        { "Language": "French", "Name": "Fête du printemps et du travail" },
+        { "Language": "Spanish", "Name": "Día de la Primavera y del Trabajo" },
+        { "Language": "German", "Name": "Tag des Frühlings und der Arbeit" },
+        { "Language": "Italian", "Name": "Festa della primavera e del lavoro" }
+      ],
       "Tags": []
     },
     {
@@ -85,7 +177,13 @@
       "RuleDate": "5-9",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Victory Day" },
+        { "Language": "French", "Name": "Jour de la Victoire" },
+        { "Language": "Spanish", "Name": "Día de la Victoria" },
+        { "Language": "German", "Name": "Tag des Sieges" },
+        { "Language": "Italian", "Name": "Giorno della vittoria" }
+      ],
       "Tags": []
     },
     {
@@ -93,7 +191,13 @@
       "RuleDate": "6-12",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Russia Day" },
+        { "Language": "French", "Name": "Jour de la Russie" },
+        { "Language": "Spanish", "Name": "Día de Rusia" },
+        { "Language": "German", "Name": "Tag Russlands" },
+        { "Language": "Italian", "Name": "Giorno della Russia" }
+      ],
       "Tags": []
     },
     {
@@ -101,30 +205,412 @@
       "RuleDate": "2-23",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Motherland Defender's Day" },
+        { "Language": "French", "Name": "Jour du défenseur de la patrie" },
+        { "Language": "Spanish", "Name": "Día del Defensor de la Patria" },
+        { "Language": "German", "Name": "Tag des Verteidigers des Vaterlandes" },
+        { "Language": "Italian", "Name": "Giorno del difensore della patria" }
+      ],
+      "Tags": [],
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Motherland Defender's Day",
+      "RuleDate": "2-23",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Motherland Defender's Day" },
+        { "Language": "French", "Name": "Jour du défenseur de la patrie" },
+        { "Language": "Spanish", "Name": "Día del Defensor de la Patria" },
+        { "Language": "German", "Name": "Tag des Verteidigers des Vaterlandes" },
+        { "Language": "Italian", "Name": "Giorno del difensore della patria" }
+      ],
+      "Tags": [],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Motherland Defender's Day",
+      "RuleDate": "2-23",
+      "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Motherland Defender's Day" },
+        { "Language": "French", "Name": "Jour du défenseur de la patrie" },
+        { "Language": "Spanish", "Name": "Día del Defensor de la Patria" },
+        { "Language": "German", "Name": "Tag des Verteidigers des Vaterlandes" },
+        { "Language": "Italian", "Name": "Giorno del difensore della patria" }
+      ],
+      "Tags": [],
+      "YearStart": 2026
     },
     {
       "Name": "Day of the National Unity",
       "RuleDate": "11-4",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Translations": [
+        { "Language": "English", "Name": "Day of the National Unity" },
+        { "Language": "French", "Name": "Jour de l'unité nationale" },
+        { "Language": "Spanish", "Name": "Día de la Unidad Nacional" },
+        { "Language": "German", "Name": "Tag der Einheit des Volkes" },
+        { "Language": "Italian", "Name": "Giornata dell'unità nazionale" }
+      ],
       "Tags": []
     },
     {
       "Name": "Easter Day",
       "RuleDate": "[ORTHODOX_EASTER]",
-      "Free": true,
-      "Translations": [],
+      "Free": false,
+      "Translations": [
+        { "Language": "English", "Name": "Easter Day" },
+        { "Language": "French", "Name": "Dimanche de Pâques" },
+        { "Language": "Spanish", "Name": "Domingo de Pascua" },
+        { "Language": "German", "Name": "Ostersonntag" },
+        { "Language": "Italian", "Name": "Pasqua" }
+      ],
       "Tags": []
     },
     {
-      "Name": "New Year's Eve",
+      "Name": "Day off moved from 4 January",
+      "RuleDate": "5-4",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 4 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 4 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 4 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 4. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 4 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Day off moved from 5 January",
+      "RuleDate": "5-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 5 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 5 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 5 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 5. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 5 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Day off moved from 2 January",
+      "RuleDate": "11-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 2 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 2 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 2 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 2. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 2 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Day off moved from 3 January",
       "RuleDate": "12-31",
       "Free": true,
-      "Translations": [],
-      "Tags": []
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 3 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 3 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 3 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 3. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 3 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2021,
+      "YearEnd": 2021
+    },
+    {
+      "Name": "Day off moved from 1 January",
+      "RuleDate": "5-3",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 1 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 1er janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 1 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 1. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 1º gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Day off moved from 2 January",
+      "RuleDate": "5-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 2 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 2 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 2 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 2. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 2 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Day off moved from 1 January",
+      "RuleDate": "2-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 1 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 1er janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 1 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 1. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 1º gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Day off moved from 8 January",
+      "RuleDate": "5-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 8 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 8 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 8 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 8. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dall'8 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2023,
+      "YearEnd": 2023
+    },
+    {
+      "Name": "Day off moved from 6 January",
+      "RuleDate": "5-10",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 6 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 6 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 6 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 6. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 6 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Day off moved from 7 January",
+      "RuleDate": "12-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 7 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 7 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 7 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 7. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 7 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2024,
+      "YearEnd": 2024
+    },
+    {
+      "Name": "Day off moved from 4 January",
+      "RuleDate": "5-2",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 4 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 4 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 4 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 4. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 4 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Day off moved from 5 January",
+      "RuleDate": "12-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 5 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 5 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 5 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 5. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 5 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Day off moved from 23 February",
+      "RuleDate": "5-8",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 23 February" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 23 février" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 23 de febrero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 23. Februar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 23 febbraio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Day off moved from 8 March",
+      "RuleDate": "6-13",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 8 March" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 8 mars" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 8 de marzo" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 8. März" },
+        { "Language": "Italian", "Name": "Riposo spostato dall'8 marzo" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2025,
+      "YearEnd": 2025
+    },
+    {
+      "Name": "Day off moved from 3 January",
+      "RuleDate": "1-9",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 3 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 3 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 3 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 3. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 3 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Day off moved from 4 January",
+      "RuleDate": "12-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 4 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 4 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 4 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 4. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 4 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2026,
+      "YearEnd": 2026
+    },
+    {
+      "Name": "Day off moved from 2 January",
+      "RuleDate": "11-5",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 2 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 2 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 2 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 2. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 2 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Day off moved from 3 January",
+      "RuleDate": "12-31",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Day off moved from 3 January" },
+        { "Language": "French", "Name": "Jour de repos déplacé du 3 janvier" },
+        { "Language": "Spanish", "Name": "Descanso trasladado del 3 de enero" },
+        { "Language": "German", "Name": "Verlegter freier Tag vom 3. Januar" },
+        { "Language": "Italian", "Name": "Riposo spostato dal 3 gennaio" }
+      ],
+      "Tags": [
+        "moved by government decree"
+      ],
+      "YearStart": 2027,
+      "YearEnd": 2027
+    },
+    {
+      "Name": "Victory Parade Day",
+      "RuleDate": "6-24",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Victory Parade Day" },
+        { "Language": "French", "Name": "Jour du défilé de la Victoire" },
+        { "Language": "Spanish", "Name": "Día del Desfile de la Victoria" },
+        { "Language": "German", "Name": "Tag der Siegesparade" },
+        { "Language": "Italian", "Name": "Giorno della parata della vittoria" }
+      ],
+      "Tags": [
+        "one-off, presidential decree 345"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Constitutional Vote Day",
+      "RuleDate": "7-1",
+      "Free": true,
+      "Translations": [
+        { "Language": "English", "Name": "Constitutional Vote Day" },
+        { "Language": "French", "Name": "Jour du vote sur la Constitution" },
+        { "Language": "Spanish", "Name": "Día de la votación constitucional" },
+        { "Language": "German", "Name": "Tag der Verfassungsabstimmung" },
+        { "Language": "Italian", "Name": "Giorno del voto costituzionale" }
+      ],
+      "Tags": [
+        "one-off, law 1-FKZ of 14 March 2020"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
     }
   ]
 }

@@ -1,0 +1,14 @@
+# source: https://www.impo.com.uy/bases/decretos-ley/14977-1979 (decree-law 14.977, list of holidays)
+# source: https://www.impo.com.uy/bases/leyes/16805-1996 (law 16.805, holidays moved to Monday)
+# source: https://www.impo.com.uy/bases/leyes/12590-1958 (law 12.590 art. 18, the five paid holidays)
+# read: direct; search for the labour ministry page
+# optional: https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados "Si se trabaja, el jornalero cobrará por ese día, pero al mensual no se le paga más de la cantidad fija."
+# optional: https://www.impo.com.uy/bases/decretos-ley/14977-1979 "no modifican el régimen vigente en materia de actividades laborales realizadas en días feriados, ni el sistema de feriados pagos previstos por el artículo 18 de la ley 12.590"
+# note: all years are derived from the laws. Only 1 January, 1 May, 18 July, 25 August and 25 December are paid holidays, plus 1 March when a president takes office (law 7.556 and decree 120/985).
+# note: the law makes the whole Tourism Week a holiday; Monday to Friday are listed, not its Saturday and Sunday.
+# note: holidays of a single town are not covered.
+2020: 01-01 01-06? 02-24? 02-25? 03-01 04-06? 04-07? 04-08? 04-09? 04-10? 04-19? 05-01 05-18? 06-19? 07-18 08-25 10-12? 11-02? 12-25
+2024: 01-01 01-06? 02-12? 02-13? 03-25? 03-26? 03-27? 03-28? 03-29? 04-22? 05-01 05-18? 06-19? 07-18 08-25 10-12? 11-02? 12-25
+2025: 01-01 01-06? 03-01 03-03? 03-04? 04-14? 04-15? 04-16? 04-17? 04-18? 04-19? 05-01 05-18? 06-19? 07-18 08-25 10-12? 11-02? 12-25
+2026: 01-01 01-06? 02-16? 02-17? 03-30? 03-31? 04-01? 04-02? 04-03? 04-19? 05-01 05-18? 06-19? 07-18 08-25 10-12? 11-02? 12-25
+2027: 01-01 01-06? 02-08? 02-09? 03-22? 03-23? 03-24? 03-25? 03-26? 04-19? 05-01 05-17? 06-19? 07-18 08-25 10-11? 11-02? 12-25

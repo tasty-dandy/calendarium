@@ -1,0 +1,49 @@
+# source: https://www.fairwork.gov.au/employment-conditions/public-holidays/2026-public-holidays (Fair Work Ombudsman; same address for 2021, 2025 and 2027)
+# source: https://www.wa.gov.au/service/employment/workplace-arrangements/public-holidays-western-australia (WA, with the changes of 2028)
+# source: https://www.weare.sa.gov.au/news/2027-south-australian-public-and-school-holiday-dates and https://www.safework.sa.gov.au/resources/public-holidays (SA, Public Holidays Act 2023)
+# source: https://worksafe.tas.gov.au/topics/laws-and-compliance/public-holidays (TAS)
+# source: https://www.act.gov.au/living-in-the-act/public-holidays-school-terms-and-daylight-saving (ACT)
+# source: https://www.nsw.gov.au/about-nsw/public-holidays (NSW)
+# source: https://www.qld.gov.au/recreation/travel/holidays/public (QLD)
+# source: https://nt.gov.au/nt-public-holidays (NT)
+# source: https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2026 (VIC)
+# read: search
+# note: 2025 to 2027 come from the published lists, read in extracts; the days of a fixed Monday not seen in an extract were completed from the rule. 2023 and 2024 (SA) are derived from the law.
+# note: the line without region gives the holidays of the national employment standards (Fair Work Act, section 115) common to all states.
+# note: a weekend New Year, Christmas or Boxing Day keeps its date and gives an additional weekday; both are days off. In Tasmania Boxing Day is replaced, not doubled. Australia Day is replaced by the Monday.
+# note: 26 December is Proclamation Day in South Australia. Before its act of 2024 the weekend rule of South Australia was different and was not checked.
+# note: Victoria: the Friday before the AFL Grand Final is 1 October 2027 according to the city of Melbourne; the years after are not known and left out. The dates of 2020 and 2023 are from general knowledge.
+# note: WA from 2028: Labour Day, WA Day and King's Birthday move and Easter Saturday is added (act of 2026). The new Show Day, set by proclamation (25 September 2028 announced, to be confirmed), is not in the data nor in the 2028 list.
+# note: WA King's Birthday is proclaimed each year (23 September in 2024, from general knowledge).
+# note: Easter Sunday: SA since 2024, WA and NT since 2023, TAS since 2027. The NT list of 2024 was not seen.
+# note: part-day holidays (evenings of 24 and 31 December), regional shows, cups and the Hobart Regatta or Recreation Day are not free for the whole state.
+2023 [SA]: 01-01 01-02 01-26 03-13 04-07 04-08 04-10 04-25 06-12 10-02 12-25 12-26
+2024 [SA]: 01-01 01-26 03-11 03-29 03-30 03-31 04-01 04-25 06-10 10-07 12-25 12-26
+2025: 01-01 01-27 04-18 04-21 04-25 12-25 12-26
+2025 [ACT]: 01-01 01-27 03-10 04-18 04-19 04-20 04-21 04-25 06-02 06-09 10-06 12-25 12-26
+2025 [NSW]: 01-01 01-27 04-18 04-19 04-20 04-21 04-25 06-09 10-06 12-25 12-26
+2025 [NT]: 01-01 01-27 04-18 04-19 04-20 04-21 04-25 05-05 06-09 08-04 12-25 12-26
+2025 [QLD]: 01-01 01-27 04-18 04-19 04-20 04-21 04-25 05-05 10-06 12-25 12-26
+2025 [SA]: 01-01 01-27 03-10 04-18 04-19 04-20 04-21 04-25 06-09 10-06 12-25 12-26
+2025 [TAS]: 01-01 01-27 03-10 04-18 04-21 04-25 06-09 12-25 12-26
+2025 [VIC]: 01-01 01-27 03-10 04-18 04-19 04-20 04-21 04-25 06-09 09-26 11-04 12-25 12-26
+2025 [WA]: 01-01 01-27 03-03 04-18 04-20 04-21 04-25 06-02 09-29 12-25 12-26
+2026: 01-01 01-26 04-03 04-06 04-25 12-25 12-26 12-28
+2026 [ACT]: 01-01 01-26 03-09 04-03 04-04 04-05 04-06 04-25 04-27 06-01 06-08 10-05 12-25 12-26 12-28
+2026 [NSW]: 01-01 01-26 04-03 04-04 04-05 04-06 04-25 04-27 06-08 10-05 12-25 12-26 12-28
+2026 [NT]: 01-01 01-26 04-03 04-04 04-05 04-06 04-25 05-04 06-08 08-03 12-25 12-26 12-28
+2026 [QLD]: 01-01 01-26 04-03 04-04 04-05 04-06 04-25 05-04 10-05 12-25 12-26 12-28
+2026 [SA]: 01-01 01-26 03-09 04-03 04-04 04-05 04-06 04-25 06-08 10-05 12-25 12-26 12-28
+2026 [TAS]: 01-01 01-26 03-09 04-03 04-06 04-25 06-08 12-25 12-28
+2026 [VIC]: 01-01 01-26 03-09 04-03 04-04 04-05 04-06 04-25 06-08 09-25 11-03 12-25 12-26 12-28
+2026 [WA]: 01-01 01-26 03-02 04-03 04-05 04-06 04-25 04-27 06-01 09-28 12-25 12-26 12-28
+2027: 01-01 01-26 03-26 03-29 04-25 12-25 12-26 12-27 12-28
+2027 [ACT]: 01-01 01-26 03-08 03-26 03-27 03-28 03-29 04-25 04-26 05-31 06-14 10-04 12-25 12-26 12-27 12-28
+2027 [NSW]: 01-01 01-26 03-26 03-27 03-28 03-29 04-25 04-26 06-14 10-04 12-25 12-26 12-27 12-28
+2027 [NT]: 01-01 01-26 03-26 03-27 03-28 03-29 04-26 05-03 06-14 08-02 12-25 12-26 12-27 12-28
+2027 [QLD]: 01-01 01-26 03-26 03-27 03-28 03-29 04-26 05-03 10-04 12-25 12-26 12-27 12-28
+2027 [SA]: 01-01 01-26 03-08 03-26 03-27 03-28 03-29 04-25 06-14 10-04 12-25 12-26 12-27 12-28
+2027 [TAS]: 01-01 01-26 03-08 03-26 03-28 03-29 04-25 06-14 12-25 12-27 12-28
+2027 [VIC]: 01-01 01-26 03-08 03-26 03-27 03-28 03-29 04-25 06-14 10-01 11-02 12-25 12-26 12-27 12-28
+2027 [WA]: 01-01 01-26 03-01 03-26 03-28 03-29 04-25 04-26 06-07 09-27 12-25 12-26 12-27 12-28
+2028 [WA]: 01-01 01-03 01-26 03-13 04-14 04-15 04-16 04-17 04-25 06-12 11-13 12-25 12-26

@@ -4,63 +4,407 @@
   "Culture": "en-GB",
   "Calendar": "Gregorian",
   "Url": "https://www.gov.uk/bank-holidays",
-  "Regions": [],
+  "Regions": [
+    {
+      "Key": "ENG",
+      "Periods": [
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Summer Bank Holiday",
+          "RuleDate": "(8-31) << MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Summer Bank Holiday" },
+            { "Language": "French", "Name": "Jour férié d'été" },
+            { "Language": "Spanish", "Name": "Festivo de verano" },
+            { "Language": "German", "Name": "Sommerfeiertag" },
+            { "Language": "Italian", "Name": "Festività d'estate" }
+          ],
+          "Tags": [
+            "last Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "NIR",
+      "Periods": [
+        {
+          "Name": "St Patrick's Day",
+          "RuleDate": "3-17",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "St Patrick's Day" },
+            { "Language": "French", "Name": "Saint-Patrick" },
+            { "Language": "Spanish", "Name": "San Patricio" },
+            { "Language": "German", "Name": "St. Patricks Tag" },
+            { "Language": "Italian", "Name": "San Patrizio" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Battle of the Boyne",
+          "RuleDate": "7-12",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Battle of the Boyne" },
+            { "Language": "French", "Name": "Bataille de la Boyne" },
+            { "Language": "Spanish", "Name": "Batalla del Boyne" },
+            { "Language": "German", "Name": "Schlacht am Boyne" },
+            { "Language": "Italian", "Name": "Battaglia del Boyne" }
+          ],
+          "Tags": [
+            "Orangemen's Day"
+          ]
+        },
+        {
+          "Name": "Summer Bank Holiday",
+          "RuleDate": "(8-31) << MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Summer Bank Holiday" },
+            { "Language": "French", "Name": "Jour férié d'été" },
+            { "Language": "Spanish", "Name": "Festivo de verano" },
+            { "Language": "German", "Name": "Sommerfeiertag" },
+            { "Language": "Italian", "Name": "Festività d'estate" }
+          ],
+          "Tags": [
+            "last Monday of August"
+          ]
+        }
+      ]
+    },
+    {
+      "Key": "SCT",
+      "Periods": [
+        {
+          "Name": "2nd January",
+          "RuleDate": "1-2",
+          "RuleObserved": "? SATURDAY : >> MONDAY ; ? (SUNDAY | MONDAY) : >> TUESDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "2nd January" },
+            { "Language": "French", "Name": "Lendemain du jour de l'An" },
+            { "Language": "Spanish", "Name": "2 de enero" },
+            { "Language": "German", "Name": "2. Januar" },
+            { "Language": "Italian", "Name": "2 gennaio" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "World Cup Bank Holiday",
+          "RuleDate": "6-15",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "World Cup Bank Holiday" },
+            { "Language": "French", "Name": "Jour férié pour la Coupe du monde" },
+            { "Language": "Spanish", "Name": "Festivo por el Mundial" },
+            { "Language": "German", "Name": "Feiertag zur Fußball-Weltmeisterschaft" },
+            { "Language": "Italian", "Name": "Festività per i mondiali" }
+          ],
+          "Tags": [],
+          "YearStart": 2026,
+          "YearEnd": 2026
+        },
+        {
+          "Name": "Summer Bank Holiday",
+          "RuleDate": "(8-1) >> MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Summer Bank Holiday" },
+            { "Language": "French", "Name": "Jour férié d'été" },
+            { "Language": "Spanish", "Name": "Festivo de verano" },
+            { "Language": "German", "Name": "Sommerfeiertag" },
+            { "Language": "Italian", "Name": "Festività d'estate" }
+          ],
+          "Tags": [
+            "first Monday of August"
+          ]
+        },
+        {
+          "Name": "St Andrew's Day",
+          "RuleDate": "11-30",
+          "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "St Andrew's Day" },
+            { "Language": "French", "Name": "Saint-André" },
+            { "Language": "Spanish", "Name": "San Andrés" },
+            { "Language": "German", "Name": "Andreastag" },
+            { "Language": "Italian", "Name": "Sant'Andrea" }
+          ],
+          "Tags": []
+        }
+      ]
+    },
+    {
+      "Key": "WLS",
+      "Periods": [
+        {
+          "Name": "Easter Monday",
+          "RuleDate": "([EASTER]) + 1",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Easter Monday" },
+            { "Language": "French", "Name": "Lundi de Pâques" },
+            { "Language": "Spanish", "Name": "Lunes de Pascua" },
+            { "Language": "German", "Name": "Ostermontag" },
+            { "Language": "Italian", "Name": "Lunedì dell'Angelo" }
+          ],
+          "Tags": []
+        },
+        {
+          "Name": "Summer Bank Holiday",
+          "RuleDate": "(8-31) << MONDAY",
+          "Free": true,
+          "Optional": true,
+          "Translations": [
+            { "Language": "English", "Name": "Summer Bank Holiday" },
+            { "Language": "French", "Name": "Jour férié d'été" },
+            { "Language": "Spanish", "Name": "Festivo de verano" },
+            { "Language": "German", "Name": "Sommerfeiertag" },
+            { "Language": "Italian", "Name": "Festività d'estate" }
+          ],
+          "Tags": [
+            "last Monday of August"
+          ]
+        }
+      ]
+    }
+  ],
   "Periods": [
     {
       "Name": "New Year's Day",
       "RuleDate": "1-1",
       "RuleObserved": "? (SATURDAY | SUNDAY) : >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "New Year's Day" },
+        { "Language": "French", "Name": "Jour de l'An" },
+        { "Language": "Spanish", "Name": "Año Nuevo" },
+        { "Language": "German", "Name": "Neujahr" },
+        { "Language": "Italian", "Name": "Capodanno" }
+      ],
       "Tags": []
     },
     {
       "Name": "Good Friday",
       "RuleDate": "([EASTER]) - 2",
       "Free": true,
-      "Translations": [],
-      "Tags": []
-    },
-    {
-      "Name": "Easter Monday",
-      "RuleDate": "([EASTER]) + 1",
-      "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Good Friday" },
+        { "Language": "French", "Name": "Vendredi saint" },
+        { "Language": "Spanish", "Name": "Viernes Santo" },
+        { "Language": "German", "Name": "Karfreitag" },
+        { "Language": "Italian", "Name": "Venerdì santo" }
+      ],
       "Tags": []
     },
     {
       "Name": "Early May Bank Holiday",
       "RuleDate": "(5-1) >> MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Early May Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de début mai" },
+        { "Language": "Spanish", "Name": "Festivo de principios de mayo" },
+        { "Language": "German", "Name": "Feiertag Anfang Mai" },
+        { "Language": "Italian", "Name": "Festività di inizio maggio" }
+      ],
       "Tags": [
         "first Monday of May"
-      ]
+      ],
+      "YearEnd": 2019
+    },
+    {
+      "Name": "Early May Bank Holiday",
+      "RuleDate": "5-8",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Early May Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de début mai" },
+        { "Language": "Spanish", "Name": "Festivo de principios de mayo" },
+        { "Language": "German", "Name": "Feiertag Anfang Mai" },
+        { "Language": "Italian", "Name": "Festività di inizio maggio" }
+      ],
+      "Tags": [
+        "moved for the 75th anniversary of VE Day"
+      ],
+      "YearStart": 2020,
+      "YearEnd": 2020
+    },
+    {
+      "Name": "Early May Bank Holiday",
+      "RuleDate": "(5-1) >> MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Early May Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de début mai" },
+        { "Language": "Spanish", "Name": "Festivo de principios de mayo" },
+        { "Language": "German", "Name": "Feiertag Anfang Mai" },
+        { "Language": "Italian", "Name": "Festività di inizio maggio" }
+      ],
+      "Tags": [
+        "first Monday of May"
+      ],
+      "YearStart": 2021
     },
     {
       "Name": "Spring Bank Holiday",
       "RuleDate": "(5-31) << MONDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spring Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de printemps" },
+        { "Language": "Spanish", "Name": "Festivo de primavera" },
+        { "Language": "German", "Name": "Frühlingsfeiertag" },
+        { "Language": "Italian", "Name": "Festività di primavera" }
+      ],
       "Tags": [
         "last Monday of May"
-      ]
+      ],
+      "YearEnd": 2021
     },
     {
-      "Name": "Summer Bank Holiday",
-      "RuleDate": "(8-31) << MONDAY",
+      "Name": "Spring Bank Holiday",
+      "RuleDate": "6-2",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spring Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de printemps" },
+        { "Language": "Spanish", "Name": "Festivo de primavera" },
+        { "Language": "German", "Name": "Frühlingsfeiertag" },
+        { "Language": "Italian", "Name": "Festività di primavera" }
+      ],
       "Tags": [
-        "last Monday of August"
-      ]
+        "moved for the Platinum Jubilee"
+      ],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Spring Bank Holiday",
+      "RuleDate": "(5-31) << MONDAY",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Spring Bank Holiday" },
+        { "Language": "French", "Name": "Jour férié de printemps" },
+        { "Language": "Spanish", "Name": "Festivo de primavera" },
+        { "Language": "German", "Name": "Frühlingsfeiertag" },
+        { "Language": "Italian", "Name": "Festività di primavera" }
+      ],
+      "Tags": [
+        "last Monday of May"
+      ],
+      "YearStart": 2023
+    },
+    {
+      "Name": "Platinum Jubilee Bank Holiday",
+      "RuleDate": "6-3",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Platinum Jubilee Bank Holiday" },
+        { "Language": "French", "Name": "Jubilé de platine d'Élisabeth II" },
+        { "Language": "Spanish", "Name": "Jubileo de platino de Isabel II" },
+        { "Language": "German", "Name": "Platin-Thronjubiläum von Elisabeth II." },
+        { "Language": "Italian", "Name": "Giubileo di platino di Elisabetta II" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "State Funeral of Queen Elizabeth II",
+      "RuleDate": "9-19",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "State Funeral of Queen Elizabeth II" },
+        { "Language": "French", "Name": "Funérailles nationales de la reine Élisabeth II" },
+        { "Language": "Spanish", "Name": "Funeral de Estado de la reina Isabel II" },
+        { "Language": "German", "Name": "Staatsbegräbnis von Königin Elisabeth II." },
+        { "Language": "Italian", "Name": "Funerali di Stato della regina Elisabetta II" }
+      ],
+      "Tags": [],
+      "YearStart": 2022,
+      "YearEnd": 2022
+    },
+    {
+      "Name": "Coronation of King Charles III",
+      "RuleDate": "5-8",
+      "Free": true,
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Coronation of King Charles III" },
+        { "Language": "French", "Name": "Couronnement du roi Charles III" },
+        { "Language": "Spanish", "Name": "Coronación del rey Carlos III" },
+        { "Language": "German", "Name": "Krönung von König Charles III." },
+        { "Language": "Italian", "Name": "Incoronazione di re Carlo III" }
+      ],
+      "Tags": [],
+      "YearStart": 2023,
+      "YearEnd": 2023
     },
     {
       "Name": "Christmas Day",
       "RuleDate": "12-25",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Christmas Day" },
+        { "Language": "French", "Name": "Noël" },
+        { "Language": "Spanish", "Name": "Navidad" },
+        { "Language": "German", "Name": "Weihnachten" },
+        { "Language": "Italian", "Name": "Natale" }
+      ],
       "Tags": []
     },
     {
@@ -68,7 +412,14 @@
       "RuleDate": "12-26",
       "RuleObserved": "? SATURDAY : >> MONDAY ; ? SUNDAY : >> TUESDAY",
       "Free": true,
-      "Translations": [],
+      "Optional": true,
+      "Translations": [
+        { "Language": "English", "Name": "Boxing Day" },
+        { "Language": "French", "Name": "Lendemain de Noël" },
+        { "Language": "Spanish", "Name": "Día de San Esteban" },
+        { "Language": "German", "Name": "Zweiter Weihnachtsfeiertag" },
+        { "Language": "Italian", "Name": "Santo Stefano" }
+      ],
       "Tags": []
     }
   ]

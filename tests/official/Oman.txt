@@ -1,0 +1,13 @@
+# source: https://qanoon.om/p/2022/l2022088/ (Royal Decree 88/2022 on official holidays, consolidated with Royal Decree 15/2025)
+# source: https://qanoon.om/p/2020/rd2020056/ (Royal Decree 56/2020, the previous list)
+# source: https://omannews.gov.om/topics/en/79/show/132727/ona (dates of the 2027 holidays, Oman News Agency, seen through search)
+# read: direct
+# note: 2027 is a published calendar. For 2022 to 2026 the National Day dates, and for 2025 and 2026 the Accession Day dates, are those announced (seen through search); the Islamic New Year and Prophet's Birthday of 2026 were only seen in press reports of the ministry announcement.
+# note: the rest is derived from the decree. 1 January is not an official holiday. Moves of the Islamic days before 2026, and the extra day when an Eid begins on a Friday, are not modelled.
+# note: 2024 is left out: Ramadan had 29 days, while the tabular calendar always counts 30.
+# note: 2020 and 2021 keep the legal National Day dates (18 and 19 November): the days really given were not found in an official source. Islamic dates come from the legal Hijri days and may differ by one day.
+2022: ~03-01 ~04-30 ~05-01 ~05-02 ~05-03 ~05-04 ~07-08 ~07-09 ~07-10 ~07-11 ~07-30 ~10-08 11-30 12-01
+2023: 01-11 ~02-18 ~04-20 ~04-21 ~04-22 ~04-23 ~04-24 ~06-27 ~06-28 ~06-29 ~06-30 ~07-19 ~09-27 11-22 11-23
+2025: 01-12 ~01-27 ~03-29 ~03-30 ~03-31 ~04-01 ~04-02 ~06-05 ~06-06 ~06-07 ~06-08 ~06-27 ~09-05 11-26 11-27
+2026: 01-15 01-18 ~03-23 ~03-22 ~03-21 ~03-20 ~03-19 ~05-26 ~05-27 ~05-28 ~05-29 06-18 08-27 11-25 11-26
+2027: 01-13 01-14 ~03-08 ~03-09 ~03-10 ~03-11 ~03-12 ~05-16 ~05-17 ~05-18 ~05-19 06-06 08-15 11-24 11-25 12-26

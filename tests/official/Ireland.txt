@@ -1,0 +1,13 @@
+# source: https://www.irishstatutebook.ie/eli/1997/act/20/schedule/2/enacted/en/html (Organisation of Working Time Act 1997, Second Schedule)
+# source: https://www.irishstatutebook.ie/eli/2022/si/50/made/en/pdf (S.I. 50 of 2022: 18 March 2022, and St Brigid's Day from 2023)
+# read: search
+# note: a public holiday at the weekend is not moved: "you do not have any automatic legal entitlement to have the next working day off work" (citizensinformation.ie). The employer then chooses another paid day off, a day of leave or a day of pay.
+# note: St Brigid's Day is the first Monday of February, except when 1 February is a Friday (2030): then that Friday.
+# note: 2 February 2026 is announced by citizensinformation.ie; the other dates are derived from the law.
+2021: 01-01 03-17 04-05 05-03 06-07 08-02 10-25 12-25 12-26
+2022: 01-01 03-17 03-18 04-18 05-02 06-06 08-01 10-31 12-25 12-26
+2023: 01-01 02-06 03-17 04-10 05-01 06-05 08-07 10-30 12-25 12-26
+2025: 01-01 02-03 03-17 04-21 05-05 06-02 08-04 10-27 12-25 12-26
+2026: 01-01 02-02 03-17 04-06 05-04 06-01 08-03 10-26 12-25 12-26
+2027: 01-01 02-01 03-17 03-29 05-03 06-07 08-02 10-25 12-25 12-26
+2030: 01-01 02-01 03-17 04-22 05-06 06-03 08-05 10-28 12-25 12-26

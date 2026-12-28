@@ -1,0 +1,7 @@
+# source: https://www.manpower.gov.kw/docs/LaborLaw/Labor_Law_Eng.pdf (Labour Law 6 of 2010, article 68, Public Authority for Manpower)
+# read: search
+# note: all years are derived from the law. The Council of Ministers often moves an Islamic day (for example Isra and Miraj 2026); this is not modelled.
+# note: two Isra and Miraj days fall in 2027. Islamic dates come from the legal Hijri days and may differ by one day.
+2025: 01-01 ~01-27 02-25 02-26 ~03-30 ~03-31 ~04-01 ~06-05 ~06-06 ~06-07 ~06-08 ~06-26 ~09-04
+2026: 01-01 ~01-16 02-25 02-26 ~03-20 ~03-21 ~03-22 ~05-26 ~05-27 ~05-28 ~05-29 ~06-16 ~08-25
+2027: 01-01 ~01-05 02-25 02-26 ~03-10 ~03-11 ~03-12 ~05-15 ~05-16 ~05-17 ~05-18 ~06-06 ~08-15 ~12-26
