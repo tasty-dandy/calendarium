@@ -16,6 +16,9 @@ page in French, running the engine compiled to WebAssembly).
 
 ## Installation
 
+Download the binary of your platform from the
+[releases](https://github.com/tasty-dandy/calendarium/releases), or build it:
+
 ```bash
 cargo install --git https://github.com/tasty-dandy/calendarium calendarium
 ```
@@ -399,6 +402,12 @@ cargo xtask build-site
 Serve that folder over HTTP to try it (`file://` does not load WebAssembly).
 `.github/workflows/pages.yml` publishes it on GitHub Pages at each push on the
 `dev` branch.
+
+## Delivery
+
+* `dev`: each push publishes the static page (`pages.yml`);
+* `main`: each push creates a GitHub release `v<version>-build.<n>` with the
+  binaries for Linux, macOS and Windows (`package.yml`).
 
 ## Releasing to crates.io
 
