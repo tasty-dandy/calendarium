@@ -407,23 +407,19 @@ Serve that folder over HTTP to try it (`file://` does not load WebAssembly).
 
 * `dev`: each push publishes the static page (`pages.yml`);
 * `main`: each push creates a GitHub release `v<version>-build.<n>` with the
-  binaries for Linux, macOS and Windows (`package.yml`).
+  binaries for Linux, macOS and Windows (`package.yml`), and publishes the crate
+  on crates.io if its version is new (`release.yml`).
 
 ## Releasing to crates.io
 
-Releases are published by `.github/workflows/release.yml` when a `v*` tag is
-pushed, or manually from the **Actions** tab on `main`. Bump `version` in
-`Cargo.toml` first.
+Bump `version` in `Cargo.toml` (and run `cargo check` to update `Cargo.lock`),
+then deliver to `main`: `.github/workflows/release.yml` publishes the crate when
+its version is not on crates.io yet, and does nothing otherwise. It can also be
+run from the **Actions** tab on `main`.
 
-The workflow uses crates.io **trusted publishing** (no stored token). It only
-works once the crate exists, so the first version is published with a token:
-
-1. store a crates.io token limited to `publish-new` as the secret
-   `CARGO_REGISTRY_TOKEN` of the GitHub environment `crates-io`;
-2. run the workflow on `main`;
-3. register the publisher in the settings of the crate with repository
-   `tasty-dandy/calendarium`, workflow `release.yml` and environment `crates-io`;
-4. delete the secret and revoke the token.
+The workflow uses crates.io **trusted publishing** (no stored token), registered
+in the settings of the crate with repository `tasty-dandy/calendarium`, workflow
+`release.yml` and environment `crates-io`.
 
 ## License
 
