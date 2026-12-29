@@ -1,0 +1,47 @@
+name: Package build
+
+# Builds the archive of the command line tool for one platform.
+
+on:
+  workflow_call:
+    inputs:
+      os:
+        type: string
+        required: true
+      platform:
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ${{ inputs.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo test --workspace --locked
+      - run: cargo build --release --locked
+      - name: Archive
+        run: |
+          name=calendarium-${{ inputs.platform }}
+          mkdir "$name"
+          cp README.md LICENSE "$name"
+          if [ "$RUNNER_OS" = Windows ]; then
+            cp target/release/calendarium.exe "$name"
+            7z a "$name.zip" "$name"
+          else
+            cp target/release/calendarium "$name"
+            tar -czf "$name.tar.gz" "$name"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.platform }}
+          path: |
+            calendarium-*.zip
+            calendarium-*.tar.gz
+          if-no-files-found: error

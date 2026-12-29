@@ -448,8 +448,9 @@ Serve that folder over HTTP to try it (`file://` does not load WebAssembly).
 
 * `dev`: each push publishes the static page (`pages.yml`);
 * `main`: each push creates a GitHub release `v<version>-build.<n>` with the
-  binaries for Linux, macOS and Windows (`package.yml`), and publishes the crate
-  on crates.io if its version is new (`release.yml`).
+  binaries for Linux and Windows, then macOS as soon as a runner is free
+  (`package.yml`), and publishes the crate on crates.io if its version is new
+  (`release.yml`).
 
 ## Releasing to crates.io
 
